@@ -30,3 +30,6 @@ Thumbs.db
 # If raw source files should remain local, uncomment:
 # Data/Raw/**
 # !Data/Raw/.gitkeep
+
+# Downloaded website JavaScript assets (may contain embedded third-party credentials)
+*.js.download
