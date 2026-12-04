@@ -1,0 +1,39 @@
+table 'core dim_season'
+	lineageTag: 954e7742-dc30-433f-ab03-8f24308dab64
+
+	column season
+		dataType: string
+		lineageTag: e4a6a2f3-ecec-4926-9c0a-926a133957a5
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column season_role
+		dataType: string
+		lineageTag: b0ec40a5-93fd-4fce-b490-87d069e7a3d1
+		summarizeBy: none
+		sourceColumn: season_role
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_baseline
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 0da20f2f-41ef-4bbf-adfd-8990b5e54e6c
+		summarizeBy: none
+		sourceColumn: is_baseline
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core dim_season' = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("ep-rapid-voice-az4ehb2b.c-3.ap-southeast-1.aws.neon.tech:5432", "real_madrid_analytics"),
+				    core_dim_season = Source{[Schema="core",Item="dim_season"]}[Data]
+				in
+				    core_dim_season
+
+	annotation PBI_ResultType = Table
+

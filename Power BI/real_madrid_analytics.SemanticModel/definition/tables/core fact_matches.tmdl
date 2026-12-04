@@ -1,0 +1,459 @@
+table 'core fact_matches'
+	lineageTag: cf93aeca-ed83-442b-9490-e23dbdfd1a1d
+
+	column match_id
+		dataType: string
+		lineageTag: e410008c-f5dc-47cd-b83f-16933fe54520
+		summarizeBy: none
+		sourceColumn: match_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column season
+		dataType: string
+		lineageTag: 72ea256e-0ab7-475e-a813-917d76619839
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column season_role
+		dataType: string
+		lineageTag: 1290c652-4d30-4fdf-904f-f33698ed6744
+		summarizeBy: none
+		sourceColumn: season_role
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 67f2d958-7ab5-4779-8c39-df9a31f5b7cb
+		summarizeBy: none
+		sourceColumn: match_date
+
+		variation Variation
+			isDefault
+			relationship: 5bc39a1e-9798-45ad-aa6c-977f46d02e1e
+			defaultHierarchy: LocalDateTable_b563dfa4-0aa6-448f-a935-6dba439f5bb0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column competition
+		dataType: string
+		lineageTag: facc59c4-6f97-41c9-9b54-d85ec45c16bc
+		summarizeBy: none
+		sourceColumn: competition
+
+		annotation SummarizationSetBy = Automatic
+
+	column competition_edition
+		dataType: string
+		lineageTag: 7d413229-49a1-44ba-a41b-eb1b3f251991
+		summarizeBy: none
+		sourceColumn: competition_edition
+
+		annotation SummarizationSetBy = Automatic
+
+	column round
+		dataType: string
+		lineageTag: 07ad951a-a7ac-4f37-83c4-f2b8bc2ca22a
+		summarizeBy: none
+		sourceColumn: round
+
+		annotation SummarizationSetBy = Automatic
+
+	column matchday
+		dataType: int64
+		formatString: 0
+		lineageTag: 3464fed4-da28-411f-93af-21e1fdae3f25
+		summarizeBy: sum
+		sourceColumn: matchday
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_team
+		dataType: string
+		lineageTag: 24778975-4739-4b38-8db9-d0e847562980
+		summarizeBy: none
+		sourceColumn: home_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column away_team
+		dataType: string
+		lineageTag: db990b66-b121-4884-8a2f-eb2077096a95
+		summarizeBy: none
+		sourceColumn: away_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column opponent
+		dataType: string
+		lineageTag: 75c7e5c6-54cf-4682-93ca-fb22d0af8428
+		summarizeBy: none
+		sourceColumn: opponent
+
+		annotation SummarizationSetBy = Automatic
+
+	column real_madrid_venue
+		dataType: string
+		lineageTag: b35ed784-08d6-425d-9569-06984d7011b8
+		summarizeBy: none
+		sourceColumn: real_madrid_venue
+
+		annotation SummarizationSetBy = Automatic
+
+	column real_madrid_goals_for
+		dataType: int64
+		formatString: 0
+		lineageTag: ed8e9ea8-42ac-4b91-95cd-6eea0473f37b
+		summarizeBy: sum
+		sourceColumn: real_madrid_goals_for
+
+		annotation SummarizationSetBy = Automatic
+
+	column real_madrid_goals_against
+		dataType: int64
+		formatString: 0
+		lineageTag: 22e54484-38c2-49f7-a46e-cbb1db5927ef
+		summarizeBy: sum
+		sourceColumn: real_madrid_goals_against
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_goals
+		dataType: int64
+		formatString: 0
+		lineageTag: d0fe7a7a-958f-4d0d-935d-cb8bc6115145
+		summarizeBy: sum
+		sourceColumn: home_goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column away_goals
+		dataType: int64
+		formatString: 0
+		lineageTag: a2c4b4d2-b51b-4b15-8c77-8e20df82e243
+		summarizeBy: sum
+		sourceColumn: away_goals
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_goals_90
+		dataType: int64
+		formatString: 0
+		lineageTag: 83945dbe-9d15-4a28-85f8-e0ce1661807e
+		summarizeBy: sum
+		sourceColumn: home_goals_90
+
+		annotation SummarizationSetBy = Automatic
+
+	column away_goals_90
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a890392-480f-4ba3-8ccb-2035b9b133f4
+		summarizeBy: sum
+		sourceColumn: away_goals_90
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_goals_after_extra_time
+		dataType: int64
+		formatString: 0
+		lineageTag: 55e6cc8c-0e5f-422d-8f39-757221a0c978
+		summarizeBy: sum
+		sourceColumn: home_goals_after_extra_time
+
+		annotation SummarizationSetBy = Automatic
+
+	column away_goals_after_extra_time
+		dataType: int64
+		formatString: 0
+		lineageTag: 30d34796-a0c4-453a-90de-c7d04926427c
+		summarizeBy: sum
+		sourceColumn: away_goals_after_extra_time
+
+		annotation SummarizationSetBy = Automatic
+
+	column home_penalties
+		dataType: int64
+		formatString: 0
+		lineageTag: 057a0d93-dcf5-46e0-bf95-143485ba5e51
+		summarizeBy: sum
+		sourceColumn: home_penalties
+
+		annotation SummarizationSetBy = Automatic
+
+	column away_penalties
+		dataType: int64
+		formatString: 0
+		lineageTag: d8216f51-15a3-4962-a587-fa41615ea1b6
+		summarizeBy: sum
+		sourceColumn: away_penalties
+
+		annotation SummarizationSetBy = Automatic
+
+	column result_code_source
+		dataType: string
+		lineageTag: 1bff615a-fb27-4389-8c25-d42334c27a49
+		summarizeBy: none
+		sourceColumn: result_code_source
+
+		annotation SummarizationSetBy = Automatic
+
+	column penalty_goals_for
+		dataType: int64
+		formatString: 0
+		lineageTag: 83a45322-8826-47d2-95fa-03698e6dfb61
+		summarizeBy: sum
+		sourceColumn: penalty_goals_for
+
+		annotation SummarizationSetBy = Automatic
+
+	column penalty_goals_against
+		dataType: int64
+		formatString: 0
+		lineageTag: 11b35b51-d993-40cd-bb8c-e60ac553c545
+		summarizeBy: sum
+		sourceColumn: penalty_goals_against
+
+		annotation SummarizationSetBy = Automatic
+
+	column extra_time_played
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: dcc82545-fd59-4a2a-865a-49ccc5dc2a36
+		summarizeBy: none
+		sourceColumn: extra_time_played
+
+		annotation SummarizationSetBy = Automatic
+
+	column penalty_shootout
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 3db82e6f-63b8-4945-8681-5698c0c563d6
+		summarizeBy: none
+		sourceColumn: penalty_shootout
+
+		annotation SummarizationSetBy = Automatic
+
+	column decision_note
+		dataType: string
+		lineageTag: 01ed801e-69fe-4bc3-b427-09d0662d7e65
+		summarizeBy: none
+		sourceColumn: decision_note
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_status
+		dataType: string
+		lineageTag: dbd7b65f-98d2-45ac-ac04-df53030b4054
+		summarizeBy: none
+		sourceColumn: match_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column stadium
+		dataType: string
+		lineageTag: 16061d00-3a6b-42f6-939d-a3f151e5afbd
+		summarizeBy: none
+		sourceColumn: stadium
+
+		annotation SummarizationSetBy = Automatic
+
+	column attendance
+		dataType: int64
+		formatString: 0
+		lineageTag: ac860a95-efbd-434e-ac1e-9bce933271ed
+		summarizeBy: sum
+		sourceColumn: attendance
+
+		annotation SummarizationSetBy = Automatic
+
+	column possession_pct
+		dataType: double
+		lineageTag: d6b9d5da-62fb-4e08-9b90-0662f42ef420
+		summarizeBy: sum
+		sourceColumn: possession_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column captain
+		dataType: string
+		lineageTag: cbb0e2ae-11fb-4816-99e7-45f98cca3029
+		summarizeBy: none
+		sourceColumn: captain
+
+		annotation SummarizationSetBy = Automatic
+
+	column formation
+		dataType: string
+		lineageTag: 72acc7c1-2f4b-4959-ad74-dfba469e90af
+		summarizeBy: none
+		sourceColumn: formation
+
+		annotation SummarizationSetBy = Automatic
+
+	column opponent_formation
+		dataType: string
+		lineageTag: 5c589e52-d06f-4932-83b2-1eb8ec9912a5
+		summarizeBy: none
+		sourceColumn: opponent_formation
+
+		annotation SummarizationSetBy = Automatic
+
+	column referee
+		dataType: string
+		lineageTag: e0224ba2-0a98-4f4f-84b6-c717273393d2
+		summarizeBy: none
+		sourceColumn: referee
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_name
+		dataType: string
+		lineageTag: ae200ffc-fe6b-472c-a9f5-f3031f782d25
+		summarizeBy: none
+		sourceColumn: source_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_file
+		dataType: string
+		lineageTag: e07ef6d9-ebb6-4b5f-9af9-a1359d39e6d4
+		summarizeBy: none
+		sourceColumn: source_file
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_row
+		dataType: int64
+		formatString: 0
+		lineageTag: f80b30ac-1041-4e3a-88aa-4457964a408d
+		summarizeBy: sum
+		sourceColumn: source_row
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_notes
+		dataType: string
+		lineageTag: 81e30aa2-a196-4e58-9985-5d7fe49e8d35
+		summarizeBy: none
+		sourceColumn: source_notes
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_url
+		dataType: string
+		lineageTag: 9cfa0aad-ad1a-42a6-a287-a9cae966d05b
+		summarizeBy: none
+		sourceColumn: source_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column regulation_score_available
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: bd0572d9-24ee-476c-abba-5a1aa9556cf0
+		summarizeBy: none
+		sourceColumn: regulation_score_available
+
+		annotation SummarizationSetBy = Automatic
+
+	column penalty_winner
+		dataType: string
+		lineageTag: 6267f252-e5ee-45df-bc99-20a3312ad8cf
+		summarizeBy: none
+		sourceColumn: penalty_winner
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_time
+		dataType: string
+		lineageTag: d2d78d27-e626-4e23-a481-c5b91754d824
+		summarizeBy: none
+		sourceColumn: match_time
+
+		annotation SummarizationSetBy = Automatic
+
+	column day
+		dataType: string
+		lineageTag: 5c719a78-ddb1-413c-8483-482fdd8d7b13
+		summarizeBy: none
+		sourceColumn: day
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_report_label
+		dataType: string
+		lineageTag: 1fbcd023-492e-4bc6-a7c5-98013da7f2f6
+		summarizeBy: none
+		sourceColumn: match_report_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_log_available
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 11547922-4be6-46db-80d0-e4cdd23c6a85
+		summarizeBy: none
+		sourceColumn: match_log_available
+
+		annotation SummarizationSetBy = Automatic
+
+	column opponent_raw_phase_4_12
+		dataType: string
+		lineageTag: 65753d38-2c81-4a34-b1e7-5d02d921f178
+		summarizeBy: none
+		sourceColumn: opponent_raw_phase_4_12
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_reference_url
+		dataType: string
+		lineageTag: 4c176b2e-9883-434c-a72c-504940dc5cf2
+		summarizeBy: none
+		sourceColumn: source_reference_url
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_reference_scope
+		dataType: string
+		lineageTag: e97e0c97-64eb-4c7a-9919-aa8019d8ccdf
+		summarizeBy: none
+		sourceColumn: source_reference_scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_url_scope
+		dataType: string
+		lineageTag: 6a783db1-59b1-480a-9ad0-fd332dbccd64
+		summarizeBy: none
+		sourceColumn: source_url_scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column opponent_normalization_note
+		dataType: string
+		lineageTag: 4ce0302a-9bd1-4f70-88a0-b72acd629f63
+		summarizeBy: none
+		sourceColumn: opponent_normalization_note
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core fact_matches' = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("ep-rapid-voice-az4ehb2b.c-3.ap-southeast-1.aws.neon.tech:5432", "real_madrid_analytics"),
+				    core_fact_matches = Source{[Schema="core",Item="fact_matches"]}[Data]
+				in
+				    core_fact_matches
+
+	annotation PBI_ResultType = Table
+

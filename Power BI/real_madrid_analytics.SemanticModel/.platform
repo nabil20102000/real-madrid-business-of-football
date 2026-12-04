@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "real_madrid_analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "d089f3a4-8f34-48d1-8c05-2ae872dea9f2"
+  }
+}

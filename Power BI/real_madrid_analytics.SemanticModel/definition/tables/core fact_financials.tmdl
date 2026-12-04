@@ -1,0 +1,140 @@
+table 'core fact_financials'
+	lineageTag: 1fef1d49-e362-465a-a358-ec615dc7c45c
+
+	column reporting_period
+		dataType: string
+		lineageTag: 6c384c57-c85c-4a78-bf36-3bb5a1091464
+		summarizeBy: none
+		sourceColumn: reporting_period
+
+		annotation SummarizationSetBy = Automatic
+
+	column metric_name
+		dataType: string
+		lineageTag: 17d0ecb5-dc7b-41ae-9651-f4f324396b61
+		summarizeBy: none
+		sourceColumn: metric_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column segment
+		dataType: string
+		lineageTag: 86811029-5c3b-43a6-8d72-6dd06f0ecd60
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column value_original
+		dataType: double
+		lineageTag: dda32d76-0b65-46a2-916b-f1d699f89cfa
+		summarizeBy: sum
+		sourceColumn: value_original
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column original_unit
+		dataType: string
+		lineageTag: a1d906b3-a975-4913-8f5e-ff4465ea4acf
+		summarizeBy: none
+		sourceColumn: original_unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column value_eur_million
+		dataType: double
+		lineageTag: 1dc5c190-6451-494d-975c-ec750a3103aa
+		summarizeBy: sum
+		sourceColumn: value_eur_million
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column currency
+		dataType: string
+		lineageTag: 1077a9c1-a47c-4e07-b2fa-38886d19d599
+		summarizeBy: none
+		sourceColumn: currency
+
+		annotation SummarizationSetBy = Automatic
+
+	column data_type
+		dataType: string
+		lineageTag: 916e5f3d-0bb9-4b3d-bf39-5c7573dc1db0
+		summarizeBy: none
+		sourceColumn: data_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column entity_scope
+		dataType: string
+		lineageTag: f8084e03-aaf4-4bdd-b997-468c715f3f2e
+		summarizeBy: none
+		sourceColumn: entity_scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_document
+		dataType: string
+		lineageTag: 5c3e774c-df92-4cb8-a9cf-63dba72bc84a
+		summarizeBy: none
+		sourceColumn: source_document
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_pdf_page
+		dataType: int64
+		formatString: 0
+		lineageTag: 06185855-1e7c-473a-a0b9-e61c1258cc06
+		summarizeBy: sum
+		sourceColumn: source_pdf_page
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_note
+		dataType: string
+		lineageTag: 9601c12d-62d8-4cc5-b649-57b29520373a
+		summarizeBy: none
+		sourceColumn: source_note
+
+		annotation SummarizationSetBy = Automatic
+
+	column source_page_reference
+		dataType: string
+		lineageTag: ebc619d9-d456-43a7-95ea-9478678afac6
+		summarizeBy: none
+		sourceColumn: source_page_reference
+
+		annotation SummarizationSetBy = Automatic
+
+	column comparability_note
+		dataType: string
+		lineageTag: 996d770e-3ba1-4d23-8ef6-907114cf8d81
+		summarizeBy: none
+		sourceColumn: comparability_note
+
+		annotation SummarizationSetBy = Automatic
+
+	column financial_row_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 4a64e53c-6a32-4930-ab1c-a1b0beb064e7
+		summarizeBy: sum
+		sourceColumn: financial_row_id
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core fact_financials' = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("ep-rapid-voice-az4ehb2b.c-3.ap-southeast-1.aws.neon.tech:5432", "real_madrid_analytics"),
+				    core_fact_financials = Source{[Schema="core",Item="fact_financials"]}[Data]
+				in
+				    core_fact_financials
+
+	annotation PBI_ResultType = Table
+
