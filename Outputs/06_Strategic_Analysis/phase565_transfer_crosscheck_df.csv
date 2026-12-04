@@ -1,0 +1,12 @@
+Unnamed: 0,season,direction,transfer_type,classification,transfer_records
+0,2015-16,Incoming,Internal promotion,NO PLAYER SEASON RECORD,2
+1,2015-16,Incoming,Permanent,PLAYER EXISTS IN ANOTHER SEASON,2
+2,2015-16,Outgoing,Free,NO PLAYER SEASON RECORD,3
+3,2015-16,Outgoing,Loan,NO PLAYER SEASON RECORD,2
+4,2015-16,Outgoing,Loan,PLAYER EXISTS IN ANOTHER SEASON,3
+...,...,...,...,...,...
+72,2025-26,Incoming,Internal promotion,NO PLAYER SEASON RECORD,1
+73,2025-26,Outgoing,Free,NO PLAYER SEASON RECORD,1
+74,2025-26,Outgoing,Free,PLAYER EXISTS IN ANOTHER SEASON,3
+75,2025-26,Outgoing,Loan,PLAYER EXISTS IN ANOTHER SEASON,1
+76,2025-26,Outgoing,Permanent,PLAYER EXISTS IN ANOTHER SEASON,1

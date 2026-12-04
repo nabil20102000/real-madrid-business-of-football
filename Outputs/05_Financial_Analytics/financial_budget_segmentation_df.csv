@@ -1,0 +1,30 @@
+Unnamed: 0,metric_name,segment,entity_scope,value_original,original_unit,value_eur_million,comparability_note,source_document
+0,EBITDA,,Consolidated group,275971.0,EUR_thousand,275.971,Consolidated group reporting basis.,Budget 2025-2026.pdf
+1,EBITDA_before_disposals,,Consolidated group,222607.0,EUR_thousand,222.607,Consolidated group reporting basis.,Budget 2025-2026.pdf
+2,EBITDA_by_sports_segment,Basketball,Consolidated group,-37544.0,EUR_thousand,-37.544,Consolidated group reporting basis.,Budget 2025-2026.pdf
+3,EBITDA_by_sports_segment,Men’s football — first team and rest of club,Consolidated group,296251.0,EUR_thousand,296.251,Consolidated group reporting basis.,Budget 2025-2026.pdf
+4,EBITDA_by_sports_segment,Men’s football — youth team,Consolidated group,17939.0,EUR_thousand,17.939,Consolidated group reporting basis.,Budget 2025-2026.pdf
+5,EBITDA_by_sports_segment,Total,Consolidated group,275971.0,EUR_thousand,275.971,Consolidated group reporting basis.,Budget 2025-2026.pdf
+6,EBITDA_by_sports_segment,Women’s football — first team,Consolidated group,1828.0,EUR_thousand,1.828,Consolidated group reporting basis.,Budget 2025-2026.pdf
+7,EBITDA_by_sports_segment,Women’s football — youth team,Consolidated group,-2502.0,EUR_thousand,-2.502,Consolidated group reporting basis.,Budget 2025-2026.pdf
+8,broadcasting_revenue,,Consolidated group,164390.0,EUR_thousand,164.39,Consolidated group reporting basis.,Budget 2025-2026.pdf
+9,cost_of_sales,,Consolidated group,-79968.0,EUR_thousand,-79.968,Consolidated group reporting basis.,Budget 2025-2026.pdf
+10,depreciation_amortization,,Consolidated group,-211105.0,EUR_thousand,-211.105,Consolidated group reporting basis.,Budget 2025-2026.pdf
+11,finance_expenses_deferred_player_payments,,Consolidated group,-6997.0,EUR_thousand,-6.997,Consolidated group reporting basis.,Budget 2025-2026.pdf
+12,finance_expenses_loans_guarantees_other,,Consolidated group,-47633.0,EUR_thousand,-47.633,Consolidated group reporting basis.,Budget 2025-2026.pdf
+13,finance_income,,Consolidated group,4817.0,EUR_thousand,4.817,Consolidated group reporting basis.,Budget 2025-2026.pdf
+14,gains_losses_disposals_noncurrent_assets,,Consolidated group,53365.0,EUR_thousand,53.365,Consolidated group reporting basis.,Budget 2025-2026.pdf
+15,impairment_derecognition_noncurrent_assets,,Consolidated group,0.0,EUR_thousand,0.0,Consolidated group reporting basis.,Budget 2025-2026.pdf
+16,income_tax_expense,,Consolidated group,-4971.0,EUR_thousand,-4.971,Consolidated group reporting basis.,Budget 2025-2026.pdf
+17,international_friendly_revenue,,Consolidated group,141645.0,EUR_thousand,141.645,Consolidated group reporting basis.,Budget 2025-2026.pdf
+18,marketing_revenue,,Consolidated group,539680.0,EUR_thousand,539.68,Consolidated group reporting basis.,Budget 2025-2026.pdf
+19,net_finance_income_expense,,Consolidated group,-49813.0,EUR_thousand,-49.813,Consolidated group reporting basis.,Budget 2025-2026.pdf
+20,operating_expenses,,Consolidated group,-356000.0,EUR_thousand,-356.0,Consolidated group reporting basis.,Budget 2025-2026.pdf
+21,operating_income_before_disposals,,Consolidated group,1248168.0,EUR_thousand,1248.168,Consolidated group reporting basis.,Budget 2025-2026.pdf
+22,operating_profit,,Consolidated group,64866.0,EUR_thousand,64.866,Consolidated group reporting basis.,Budget 2025-2026.pdf
+23,personnel_expenses,,Consolidated group,-561993.0,EUR_thousand,-561.993,Consolidated group reporting basis.,Budget 2025-2026.pdf
+24,profit_after_tax,,Consolidated group,10082.0,EUR_thousand,10.082,Consolidated group reporting basis.,Budget 2025-2026.pdf
+25,profit_before_tax,,Consolidated group,15053.0,EUR_thousand,15.053,Consolidated group reporting basis.,Budget 2025-2026.pdf
+26,provision_for_uncollectible_receivables_and_li...,,Consolidated group,-27600.0,EUR_thousand,-27.6,Consolidated group reporting basis.,Budget 2025-2026.pdf
+27,stadium_membership_revenue,,Consolidated group,402453.0,EUR_thousand,402.453,Consolidated group reporting basis.,Budget 2025-2026.pdf
+28,total_operating_expenses_before_DA,,Consolidated group,-1025562.0,EUR_thousand,-1025.562,Consolidated group reporting basis.,Budget 2025-2026.pdf

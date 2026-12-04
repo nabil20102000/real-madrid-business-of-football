@@ -1,0 +1,29 @@
+Unnamed: 0,metric_name,announcement_records,announcement_scope,announcement_values,budget_records,budget_scope,budget_values,comparison_status
+0,EBITDA,1.0,Club/Group summary; metric-specific perimeter,287.4,1.0,Consolidated group,275.971000,BOTH AVAILABLE - REVIEW SCOPE
+1,EBITDA_before_disposals,1.0,Club/Group summary; metric-specific perimeter,243.0,1.0,Consolidated group,222.607000,BOTH AVAILABLE - REVIEW SCOPE
+2,EBITDA_by_sports_segment,,,,6.0,Consolidated group,-2.502000 | -37.544000 | 1.828000 | 17.939000 ...,BUDGET ONLY
+3,broadcasting_revenue,,,,1.0,Consolidated group,164.390000,BUDGET ONLY
+4,cash_and_cash_equivalents,1.0,Club/Group summary; metric-specific perimeter,82.8,,,,ANNOUNCEMENT ONLY
+5,cost_of_sales,,,,1.0,Consolidated group,-79.968000,BUDGET ONLY
+6,depreciation_amortization,,,,1.0,Consolidated group,-211.105000,BUDGET ONLY
+7,finance_expenses_deferred_player_payments,,,,1.0,Consolidated group,-6.997000,BUDGET ONLY
+8,finance_expenses_loans_guarantees_other,,,,1.0,Consolidated group,-47.633000,BUDGET ONLY
+9,finance_income,,,,1.0,Consolidated group,4.817000,BUDGET ONLY
+10,gains_losses_disposals_noncurrent_assets,,,,1.0,Consolidated group,53.365000,BUDGET ONLY
+11,impairment_derecognition_noncurrent_assets,,,,1.0,Consolidated group,0.000000,BUDGET ONLY
+12,income_tax_expense,,,,1.0,Consolidated group,-4.971000,BUDGET ONLY
+13,international_friendly_revenue,,,,1.0,Consolidated group,141.645000,BUDGET ONLY
+14,marketing_revenue,,,,1.0,Consolidated group,539.680000,BUDGET ONLY
+15,net_debt_excluding_stadium_renovation,1.0,Club/Group summary; metric-specific perimeter,8.7,,,,ANNOUNCEMENT ONLY
+16,net_equity,1.0,Club/Group summary; metric-specific perimeter,624.4,,,,ANNOUNCEMENT ONLY
+17,net_finance_income_expense,,,,1.0,Consolidated group,-49.813000,BUDGET ONLY
+18,net_profit_after_tax,1.0,Club/Group summary; metric-specific perimeter,26.3,,,,ANNOUNCEMENT ONLY
+19,operating_expenses,,,,1.0,Consolidated group,-356.000000,BUDGET ONLY
+20,operating_income_before_disposals,1.0,Club/Group summary; metric-specific perimeter,1221.3,1.0,Consolidated group,1248.168000,BOTH AVAILABLE - REVIEW SCOPE
+21,operating_profit,,,,1.0,Consolidated group,64.866000,BUDGET ONLY
+22,personnel_expenses,,,,1.0,Consolidated group,-561.993000,BUDGET ONLY
+23,profit_after_tax,,,,1.0,Consolidated group,10.082000,BUDGET ONLY
+24,profit_before_tax,,,,1.0,Consolidated group,15.053000,BUDGET ONLY
+25,provision_for_uncollectible_receivables_and_li...,,,,1.0,Consolidated group,-27.600000,BUDGET ONLY
+26,stadium_membership_revenue,,,,1.0,Consolidated group,402.453000,BUDGET ONLY
+27,total_operating_expenses_before_DA,,,,1.0,Consolidated group,-1025.562000,BUDGET ONLY

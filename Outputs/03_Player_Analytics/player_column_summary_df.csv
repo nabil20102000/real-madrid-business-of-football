@@ -1,0 +1,8 @@
+Unnamed: 0,table_name,column_count,columns
+0,dim_player,8,"player_key_candidate (text), player_id (text),..."
+1,fact_player_competition_stats,46,"player_id (text), player_key_candidate (text),..."
+2,fact_player_match_stats,33,"match_id (text), match_date (date), season (te..."
+3,fact_player_season_stats,29,"player_id (text), player_key_candidate (text),..."
+4,fact_transfers,25,"transfer_id (text), player_id (text), player_k..."
+5,player_name_alias_crosswalk,7,"player_id (text), player_key_candidate (text),..."
+6,v_player_season_summary,14,"player_key_candidate (text), display_name (tex..."

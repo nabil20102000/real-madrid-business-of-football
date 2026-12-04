@@ -1,0 +1,10 @@
+Unnamed: 0,table_name,column_count,available_columns
+0,fact_financials,15,"reporting_period, metric_name, segment, value_..."
+1,fact_match_team_stats,30,"match_id, season, season_role, match_date, com..."
+2,fact_matches,52,"match_id, season, season_role, match_date, com..."
+3,fact_player_competition_stats,46,"player_id, player_key_candidate, player_name, ..."
+4,fact_player_match_stats,33,"match_id, match_date, season, competition, pla..."
+5,fact_player_season_stats,29,"player_id, player_key_candidate, player_name, ..."
+6,fact_transfers,25,"transfer_id, player_id, player_key_candidate, ..."
+7,v_financial_metrics,12,"reporting_period, metric_name, segment, value_..."
+8,v_player_season_summary,14,"player_key_candidate, display_name, season, se..."

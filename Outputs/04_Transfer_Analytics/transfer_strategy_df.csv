@@ -1,0 +1,13 @@
+Unnamed: 0,direction,transfer_type,fee_status,transfer_records,populated_transfer_fees,reported_transfer_fees_eur,reported_loan_fees_eur
+0,Incoming,Permanent,Reported transfer fee,36,36,1182450000.0,0.0
+1,Incoming,Internal promotion,No fee shown; internal promotion,27,0,0.0,0.0
+2,Incoming,Loan return,End of loan; no fee shown,12,0,0.0,0.0
+3,Incoming,Free,Free transfer,4,4,0.0,0.0
+4,Incoming,Loan,Reported loan fee,3,0,0.0,3500000.0
+5,Outgoing,Loan,No fee shown,48,0,0.0,0.0
+6,Outgoing,Permanent,Reported transfer fee,40,40,740450000.0,0.0
+7,Outgoing,Free,Free transfer,23,23,0.0,0.0
+8,Outgoing,Loan,Reported loan fee,17,0,0.0,36950000.0
+9,Outgoing,Released,No fee shown,2,0,0.0,0.0
+10,Outgoing,Retired,No fee shown,1,0,0.0,0.0
+11,Outgoing,Loan return,End of loan; no fee shown,1,0,0.0,0.0

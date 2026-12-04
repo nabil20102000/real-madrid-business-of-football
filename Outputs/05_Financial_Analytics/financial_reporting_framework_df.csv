@@ -1,0 +1,13 @@
+Unnamed: 0,reporting_period,entity_scope,data_type,total_records,unique_metrics,unique_segments,segmented_records,records_with_comparability_notes
+0,2015-16,Club standalone,Actual,17,17,0,0,17
+1,2016-17,Club standalone,Actual,17,17,0,0,17
+2,2017-18,Club standalone,Actual,17,17,0,0,17
+3,2018-19,Club standalone,Actual,17,17,0,0,17
+4,2019-20,Club standalone,Actual,17,17,0,0,17
+5,2020-21,Club standalone,Actual,16,16,0,0,16
+6,2021-22,Consolidated group,Actual,16,16,0,0,16
+7,2022-23,Consolidated group,Actual,17,17,0,0,17
+8,2023-24,Consolidated group,Actual,17,17,0,0,17
+9,2024-25,Consolidated group,Actual,17,17,0,0,17
+10,2025-26,Club/Group summary; metric-specific perimeter,Actual announcement,7,7,0,0,7
+11,2025-26,Consolidated group,Budget,29,24,6,6,29

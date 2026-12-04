@@ -1,0 +1,3 @@
+Unnamed: 0,competition,competition_edition,competition_scope,competition_edition_basis,source_schema,data_status,player_records,unique_players,total_appearances,total_minutes,total_goals,total_assists,total_contributions
+0,Copa del Rey,2017,Competition-specific aggregate; not match-level,Existing source competition_edition value,FBref Copa del Rey (competition 569),Player competition aggregate available,25,25,82.0,5938.0,11.0,6.0,17.0
+1,Copa del Rey,2017,Competition-specific aggregate; not match-level,Existing source competition_edition value,FBref Copa del Rey (competition 569),Zero appearances; missing performance metrics ...,4,4,0.0,,,,

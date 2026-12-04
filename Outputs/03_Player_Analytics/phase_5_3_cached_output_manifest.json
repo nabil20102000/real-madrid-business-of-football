@@ -1,0 +1,967 @@
+{
+  "phase": "5.3",
+  "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+  "extraction_method": "Cached DataFrame HTML outputs embedded in supplied notebook; no database query rerun.",
+  "export_count": 48,
+  "exports": [
+    {
+      "file": "cols.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 3,
+      "rows": 3,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "actual_columns",
+        "required_columns_checked",
+        "missing_required_columns",
+        "status"
+      ]
+    },
+    {
+      "file": "player_tables_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 5,
+      "rows": 11,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_schema",
+        "table_name",
+        "ordinal_position",
+        "column_name",
+        "data_type",
+        "is_nullable"
+      ]
+    },
+    {
+      "file": "player_match_stats_check_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 6,
+      "rows": 1,
+      "columns": 3,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_records",
+        "unique_matches"
+      ]
+    },
+    {
+      "file": "player_table_counts_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 7,
+      "rows": 7,
+      "columns": 3,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "total_records"
+      ]
+    },
+    {
+      "file": "player_column_summary_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 8,
+      "rows": 7,
+      "columns": 4,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "column_count",
+        "columns"
+      ]
+    },
+    {
+      "file": "player_schema_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 9,
+      "rows": 129,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "ordinal_position",
+        "column_name",
+        "data_type",
+        "is_nullable"
+      ]
+    },
+    {
+      "file": "player_constraints_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 10,
+      "rows": 24,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "constraint_type",
+        "constraint_name",
+        "column_name",
+        "referenced_table",
+        "referenced_column"
+      ]
+    },
+    {
+      "file": "player_constraints_verified_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 11,
+      "rows": 15,
+      "columns": 5,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "constraint_name",
+        "constraint_type",
+        "constraint_definition"
+      ]
+    },
+    {
+      "file": "player_season_quality_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 12,
+      "rows": 1,
+      "columns": 17,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_records",
+        "unique_players",
+        "unique_seasons",
+        "unique_player_season_pairs",
+        "missing_player_ids",
+        "missing_player_names",
+        "missing_positions",
+        "missing_appearances",
+        "missing_starts",
+        "missing_minutes",
+        "missing_goals",
+        "missing_assists",
+        "missing_goal_contributions",
+        "zero_appearance_records",
+        "zero_minute_records",
+        "negative_metric_records"
+      ]
+    },
+    {
+      "file": "player_season_coverage_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 13,
+      "rows": 11,
+      "columns": 12,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "season_role",
+        "player_records",
+        "unique_players",
+        "total_appearances",
+        "total_starts",
+        "total_minutes",
+        "total_goals",
+        "total_assists",
+        "zero_appearance_players",
+        "missing_minute_records"
+      ]
+    },
+    {
+      "file": "zero_appearance_audit_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 14,
+      "rows": 1,
+      "columns": 12,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_records",
+        "zero_appearance_records",
+        "zero_apps_missing_minutes",
+        "zero_apps_missing_goals",
+        "zero_apps_missing_assists",
+        "zero_apps_missing_contributions",
+        "played_missing_minutes",
+        "played_missing_goals",
+        "played_missing_assists",
+        "starts_exceed_appearances",
+        "zero_apps_with_starts"
+      ]
+    },
+    {
+      "file": "zero_appearance_details_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 15,
+      "rows": 11,
+      "columns": 15,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_key_candidate",
+        "player_id",
+        "player_name",
+        "position",
+        "season",
+        "season_role",
+        "appearances",
+        "starts",
+        "minutes",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "source_name",
+        "source_file"
+      ]
+    },
+    {
+      "file": "player_per90_validation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 16,
+      "rows": 1,
+      "columns": 13,
+      "columns_list": [
+        "Unnamed: 0",
+        "active_player_records",
+        "missing_nineties",
+        "missing_goals_per90",
+        "missing_assists_per90",
+        "missing_contributions_per90",
+        "nineties_mismatches",
+        "goals_per90_mismatches",
+        "assists_per90_mismatches",
+        "contributions_per90_mismatches",
+        "contribution_total_mismatches",
+        "non_penalty_goals_per90_mismatches",
+        "non_penalty_contributions_per90_mismatches"
+      ]
+    },
+    {
+      "file": "player_per90_diagnostics_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 17,
+      "rows": 1,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "active_records",
+        "nineties_mismatches",
+        "nineties_matches_appearances",
+        "nineties_matches_starts",
+        "nineties_matches_minutes",
+        "contribution_mismatches",
+        "assists_per90_mismatches",
+        "contributions_per90_mismatches"
+      ]
+    },
+    {
+      "file": "player_per90_mismatch_details_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 18,
+      "rows": 50,
+      "columns": 21,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_key_candidate",
+        "season",
+        "appearances",
+        "starts",
+        "minutes",
+        "nineties",
+        "calculated_nineties",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "calculated_contributions",
+        "penalties_scored",
+        "goals_per90",
+        "calculated_goals_per90",
+        "assists_per90",
+        "calculated_assists_per90",
+        "goal_contributions_per90",
+        "calculated_contributions_per90",
+        "source_name"
+      ]
+    },
+    {
+      "file": "player_per90_corrected_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 19,
+      "rows": 1,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "active_records",
+        "corrected_nineties_mismatches",
+        "corrected_goals_per90_mismatches",
+        "corrected_assists_per90_mismatches",
+        "corrected_contributions_per90_mismatches",
+        "contribution_total_mismatches",
+        "corrected_non_penalty_goals_mismatches",
+        "corrected_non_penalty_contributions_mismatches"
+      ]
+    },
+    {
+      "file": "player_remaining_mismatches_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 20,
+      "rows": 14,
+      "columns": 16,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "season",
+        "minutes",
+        "nineties",
+        "expected_nineties",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "expected_contributions",
+        "assists_per90",
+        "expected_assists_per90",
+        "goal_contributions_per90",
+        "expected_contributions_per90",
+        "source_name",
+        "source_file"
+      ]
+    },
+    {
+      "file": "player_2017_18_audit_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 21,
+      "rows": 29,
+      "columns": 21,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_key_candidate",
+        "season",
+        "appearances",
+        "starts",
+        "minutes",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "expected_contributions",
+        "penalties_scored",
+        "non_penalty_goals",
+        "assists_per90",
+        "expected_assists_per90",
+        "goal_contributions_per90",
+        "expected_contributions_per90",
+        "goal_contributions_minus_penalties_per90",
+        "expected_non_penalty_contributions_per90",
+        "source_name",
+        "source_file"
+      ]
+    },
+    {
+      "file": "player_view_definition_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 22,
+      "rows": 1,
+      "columns": 2,
+      "columns_list": [
+        "Unnamed: 0",
+        "view_definition"
+      ]
+    },
+    {
+      "file": "player_fact_view_check_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 24,
+      "rows": 3,
+      "columns": 11,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_key_candidate",
+        "player_name",
+        "season",
+        "fact_goals",
+        "view_goals",
+        "fact_assists",
+        "view_assists",
+        "fact_contributions",
+        "view_contributions",
+        "calculated_contributions"
+      ]
+    },
+    {
+      "file": "player_source_schema_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 25,
+      "rows": 29,
+      "columns": 5,
+      "columns_list": [
+        "Unnamed: 0",
+        "ordinal_position",
+        "column_name",
+        "data_type",
+        "is_nullable"
+      ]
+    },
+    {
+      "file": "player_source_provenance_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 26,
+      "rows": 14,
+      "columns": 10,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "season",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "assists_per90",
+        "goal_contributions_per90",
+        "source_name",
+        "source_file"
+      ]
+    },
+    {
+      "file": "player_source_row_trace_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 27,
+      "rows": 14,
+      "columns": 20,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_key_candidate",
+        "season",
+        "source_name",
+        "source_file",
+        "source_row",
+        "appearances",
+        "starts",
+        "minutes",
+        "nineties",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "penalties_scored",
+        "non_penalty_goals",
+        "assists_per90",
+        "recalculated_assists_per90",
+        "goal_contributions_per90",
+        "recalculated_contributions_per90"
+      ]
+    },
+    {
+      "file": "player_competition_schema_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 28,
+      "rows": 46,
+      "columns": 5,
+      "columns_list": [
+        "Unnamed: 0",
+        "ordinal_position",
+        "column_name",
+        "data_type",
+        "is_nullable"
+      ]
+    },
+    {
+      "file": "player_competition_detail_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 29,
+      "rows": 12,
+      "columns": 22,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_key_candidate",
+        "season",
+        "competition",
+        "competition_edition",
+        "competition_scope",
+        "competition_edition_basis",
+        "appearances",
+        "starts",
+        "minutes",
+        "...",
+        "goal_contributions",
+        "penalties_scored",
+        "non_penalty_goals",
+        "assists_per90",
+        "goal_contributions_per90",
+        "data_status",
+        "source_schema",
+        "source_name",
+        "source_file",
+        "source_files"
+      ]
+    },
+    {
+      "file": "competition_full_coverage_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 30,
+      "rows": 26,
+      "columns": 15,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "competition",
+        "competition_edition",
+        "competition_scope",
+        "source_schema",
+        "data_status",
+        "player_records",
+        "unique_players",
+        "zero_appearance_records",
+        "total_appearances",
+        "total_minutes",
+        "total_goals",
+        "total_assists",
+        "total_contributions"
+      ]
+    },
+    {
+      "file": "player_season_scope_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 31,
+      "rows": 1,
+      "columns": 12,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "season_role",
+        "competition_scope",
+        "source_name",
+        "source_file",
+        "player_records",
+        "total_appearances",
+        "total_minutes",
+        "total_goals",
+        "total_assists",
+        "total_contributions"
+      ]
+    },
+    {
+      "file": "copa_player_presence_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 32,
+      "rows": 14,
+      "columns": 12,
+      "columns_list": [
+        "Unnamed: 0",
+        "display_name",
+        "player_key_candidate",
+        "competition",
+        "competition_edition",
+        "appearances",
+        "minutes",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "data_status",
+        "presence_status"
+      ]
+    },
+    {
+      "file": "player_competition_coverage_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 33,
+      "rows": 2,
+      "columns": 14,
+      "columns_list": [
+        "Unnamed: 0",
+        "competition",
+        "competition_edition",
+        "competition_scope",
+        "competition_edition_basis",
+        "source_schema",
+        "data_status",
+        "player_records",
+        "unique_players",
+        "total_appearances",
+        "total_minutes",
+        "total_goals",
+        "total_assists",
+        "total_contributions"
+      ]
+    },
+    {
+      "file": "player_contribution_all_seasons_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 34,
+      "rows": 11,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "active_player_records",
+        "contribution_mismatch_records",
+        "total_goals",
+        "total_assists",
+        "expected_contributions",
+        "stored_contributions",
+        "contribution_difference"
+      ]
+    },
+    {
+      "file": "player_copa_reconciliation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 35,
+      "rows": 32,
+      "columns": 14,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_key_candidate",
+        "season_appearances",
+        "copa_appearances",
+        "season_minutes",
+        "copa_minutes",
+        "season_goals",
+        "copa_goals",
+        "season_assists",
+        "copa_assists",
+        "season_contributions",
+        "copa_contributions",
+        "competition_status"
+      ]
+    },
+    {
+      "file": "player_per90_definition_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 36,
+      "rows": 11,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "active_records",
+        "assists_match_minutes",
+        "assists_match_nineties",
+        "contributions_match_minutes",
+        "contributions_match_nineties",
+        "contributions_match_goals_plus_assists"
+      ]
+    },
+    {
+      "file": "player_per90_mismatch_detail_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 37,
+      "rows": 14,
+      "columns": 22,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_key_candidate",
+        "season",
+        "appearances",
+        "minutes",
+        "nineties",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "assists_per90",
+        "...",
+        "expected_assists_per90",
+        "nineties_assists_per90",
+        "expected_contributions_per90",
+        "goals_plus_assists_per90",
+        "source_name",
+        "source_file",
+        "source_row",
+        "assists_per90_mismatch",
+        "contributions_per90_mismatch",
+        "goals_plus_assists_per90_mismatch"
+      ]
+    },
+    {
+      "file": "player_raw_tables_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 38,
+      "rows": 15,
+      "columns": 4,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_schema",
+        "table_name",
+        "relevant_columns"
+      ]
+    },
+    {
+      "file": "player_source_reference_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 39,
+      "rows": 1,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "source_name",
+        "source_file",
+        "affected_records",
+        "unique_source_rows",
+        "first_source_row",
+        "last_source_row"
+      ]
+    },
+    {
+      "file": "raw_player_season_schema_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 40,
+      "rows": 29,
+      "columns": 5,
+      "columns_list": [
+        "Unnamed: 0",
+        "ordinal_position",
+        "column_name",
+        "data_type",
+        "is_nullable"
+      ]
+    },
+    {
+      "file": "raw_player_season_2017_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 41,
+      "rows": 32,
+      "columns": 22,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_id",
+        "player_key_candidate",
+        "player_name",
+        "nation",
+        "position",
+        "age",
+        "season",
+        "season_role",
+        "competition_scope",
+        "appearances",
+        "...",
+        "yellow_cards",
+        "red_cards",
+        "goals_per90",
+        "assists_per90",
+        "goal_contributions_per90",
+        "non_penalty_goals_per90",
+        "goal_contributions_minus_penalties_per90",
+        "source_name",
+        "source_file",
+        "source_row"
+      ]
+    },
+    {
+      "file": "player_reconciliation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 42,
+      "rows": 1,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "raw_records",
+        "fact_records",
+        "matched_records",
+        "raw_without_fact",
+        "fact_without_raw"
+      ]
+    },
+    {
+      "file": "raw_fact_mismatches_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 42,
+      "rows": 0,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_key_candidate",
+        "player_name",
+        "field_name",
+        "raw_value",
+        "fact_value"
+      ]
+    },
+    {
+      "file": "raw_quality_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 43,
+      "rows": 1,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_records",
+        "missing_player_keys",
+        "missing_player_names",
+        "missing_seasons",
+        "duplicate_player_season_groups",
+        "duplicate_source_row_groups",
+        "invalid_numeric_values"
+      ]
+    },
+    {
+      "file": "player_global_raw_validation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 44,
+      "rows": 1,
+      "columns": 11,
+      "columns_list": [
+        "Unnamed: 0",
+        "raw_records",
+        "fact_records",
+        "matched_records",
+        "raw_without_fact",
+        "fact_without_raw",
+        "duplicate_raw_player_season_groups",
+        "duplicate_fact_player_season_groups",
+        "missing_player_keys",
+        "missing_player_names",
+        "missing_seasons"
+      ]
+    },
+    {
+      "file": "global_numeric_quality_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 45,
+      "rows": 19,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "field_name",
+        "total_values",
+        "missing_values",
+        "invalid_numeric_values",
+        "negative_values"
+      ]
+    },
+    {
+      "file": "missing_metric_validation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 46,
+      "rows": 15,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "field_name",
+        "missing_zero_appearance",
+        "missing_active_players",
+        "populated_zero_appearance",
+        "populated_active_players"
+      ]
+    },
+    {
+      "file": "player_logical_validation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 47,
+      "rows": 11,
+      "columns": 12,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "active_records",
+        "zero_appearance_records",
+        "starts_exceed_appearances",
+        "zero_appearance_with_starts",
+        "nineties_mismatches",
+        "goal_composition_mismatches",
+        "contribution_mismatches",
+        "goals_per90_mismatches",
+        "assists_per90_mismatches",
+        "contributions_per90_mismatches"
+      ]
+    },
+    {
+      "file": "player_exception_register_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 48,
+      "rows": 14,
+      "columns": 20,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_key_candidate",
+        "season",
+        "source_row",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "expected_contributions",
+        "contribution_difference",
+        "assists_per90",
+        "expected_assists_per90",
+        "goal_contributions_per90",
+        "expected_contributions_per90",
+        "expected_goals_plus_assists_per90",
+        "contribution_mismatch",
+        "assists_per90_mismatch",
+        "contributions_per90_mismatch",
+        "source_name",
+        "source_file"
+      ]
+    },
+    {
+      "file": "per90_methodology_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 49,
+      "rows": 1,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "active_records",
+        "assists_match_minutes",
+        "assists_match_nineties",
+        "contributions_match_stored_minutes",
+        "contributions_match_stored_nineties",
+        "contributions_match_goals_assists_minutes",
+        "contributions_match_goals_assists_nineties"
+      ]
+    },
+    {
+      "file": "per90_player_diagnosis_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 50,
+      "rows": 29,
+      "columns": 21,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_key_candidate",
+        "source_row",
+        "minutes",
+        "nineties",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "source_assists_per90",
+        "assists_minutes",
+        "assists_nineties",
+        "source_contributions_per90",
+        "stored_contributions_minutes",
+        "stored_contributions_nineties",
+        "goals_assists_minutes",
+        "goals_assists_nineties",
+        "assists_match_minutes",
+        "assists_match_nineties",
+        "contributions_match_stored",
+        "contributions_match_goals_assists"
+      ]
+    },
+    {
+      "file": "source_exception_reconciliation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_3_Player_Analytics.ipynb",
+      "source_cell": 51,
+      "rows": 14,
+      "columns": 18,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_key_candidate",
+        "source_row",
+        "source_file",
+        "goals",
+        "assists",
+        "goal_contributions",
+        "expected_contributions",
+        "source_assists_per90",
+        "expected_assists_per90",
+        "source_contributions_per90",
+        "expected_stored_contributions_per90",
+        "expected_goals_assists_per90",
+        "contribution_total_mismatch",
+        "assists_per90_mismatch",
+        "stored_contribution_rate_mismatch",
+        "goals_assists_rate_mismatch"
+      ]
+    }
+  ]
+}

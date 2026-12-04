@@ -1,0 +1,51 @@
+Unnamed: 0,transfer_fee,fee_currency,fee_status,loan_fee,market_value_eur,reported_fee_text,record_count
+0,,,No fee shown,,,loan transfer,48
+1,,,No fee shown; internal promotion,,,-,27
+2,0.0,EUR,Free transfer,,,free transfer,27
+3,,,End of loan; no fee shown,,,End of loan,10
+4,30000000.0,EUR,Reported transfer fee,,,€30.00m,5
+5,,,Reported loan fee,2000000.0,,Loan fee: €2.00m,5
+6,,,Reported loan fee,1000000.0,,Loan fee: €1.00m,4
+7,45000000.0,EUR,Reported transfer fee,,,€45.00m,4
+8,10000000.0,EUR,Reported transfer fee,,,€10.00m,3
+9,,,No fee shown,,,-,3
+10,2500000.0,EUR,Reported transfer fee,,,€2.50m,3
+11,,,End of loan; no fee shown,,,End of loan 30/06/2015,3
+12,1500000.0,EUR,Reported transfer fee,,,€1.50m,3
+13,1000000.0,EUR,Reported transfer fee,,,€1.00m,3
+14,2000000.0,EUR,Reported transfer fee,,,€2.00m,3
+15,3000000.0,EUR,Reported transfer fee,,,€3.00m,3
+16,50000000.0,EUR,Reported transfer fee,,,€50.00m,2
+17,35000000.0,EUR,Reported transfer fee,,,€35.00m,2
+18,6000000.0,EUR,Reported transfer fee,,,€6.00m,2
+19,11000000.0,EUR,Reported transfer fee,,,€11.00m,2
+20,,,Reported loan fee,1250000.0,,Loan fee: €1.25m,2
+21,,,Reported loan fee,3000000.0,,Loan fee: €3.00m,2
+22,15000000.0,EUR,Reported transfer fee,,,€15.00m,2
+23,4000000.0,EUR,Reported transfer fee,,,€4.00m,2
+24,,,Reported loan fee,500000.0,,Loan fee: €500k,2
+25,5000000.0,EUR,Reported transfer fee,,,€5.00m,2
+26,120800000.0,EUR,Reported transfer fee,,,€120.80m,1
+27,40000000.0,EUR,Reported transfer fee,,,€40.00m,1
+28,66000000.0,EUR,Reported transfer fee,,,€66.00m,1
+29,48000000.0,EUR,Reported transfer fee,,,€48.00m,1
+30,6500000.0,EUR,Reported transfer fee,,,€6.50m,1
+31,3900000.0,EUR,Reported transfer fee,,,€3.90m,1
+32,24000000.0,EUR,Reported transfer fee,,,€24.00m,1
+33,,,Reported loan fee,13000000.0,,Loan fee: €13.00m,1
+34,127000000.0,EUR,Reported transfer fee,,,€127.00m,1
+35,7500000.0,EUR,Reported transfer fee,,,€7.50m,1
+36,17000000.0,EUR,Reported transfer fee,,,€17.00m,1
+37,63000000.0,EUR,Reported transfer fee,,,€63.00m,1
+38,13500000.0,EUR,Reported transfer fee,,,€13.50m,1
+39,,,Reported loan fee,650000.0,,Loan fee: €650k,1
+40,8500000.0,EUR,Reported transfer fee,,,€8.50m,1
+41,70650000.0,EUR,Reported transfer fee,,,€70.65m,1
+42,25000000.0,EUR,Reported transfer fee,,,€25.00m,1
+43,62500000.0,EUR,Reported transfer fee,,,€62.50m,1
+44,31500000.0,EUR,Reported transfer fee,,,€31.50m,1
+45,32000000.0,EUR,Reported transfer fee,,,€32.00m,1
+46,8000000.0,EUR,Reported transfer fee,,,€8.00m,1
+47,47500000.0,EUR,Reported transfer fee,,,€47.50m,1
+48,7000000.0,EUR,Reported transfer fee,,,€7.00m,1
+49,38000000.0,EUR,Reported transfer fee,,,€38.00m,1

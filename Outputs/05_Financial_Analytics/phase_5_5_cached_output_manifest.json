@@ -1,0 +1,363 @@
+{
+  "phase": "5.5",
+  "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+  "extraction_method": "Cached DataFrame HTML outputs embedded in supplied notebook; no database query rerun.",
+  "export_count": 20,
+  "exports": [
+    {
+      "file": "database_check.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 1,
+      "rows": 1,
+      "columns": 3,
+      "columns_list": [
+        "Unnamed: 0",
+        "database_name",
+        "postgres_version"
+      ]
+    },
+    {
+      "file": "financial_inventory_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 2,
+      "rows": 18,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_schema",
+        "table_name",
+        "table_type",
+        "relevant_column_count",
+        "relevant_columns"
+      ]
+    },
+    {
+      "file": "financial_schema_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 3,
+      "rows": 41,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_schema",
+        "table_name",
+        "ordinal_position",
+        "column_name",
+        "data_type",
+        "is_nullable"
+      ]
+    },
+    {
+      "file": "financial_counts_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 4,
+      "rows": 3,
+      "columns": 3,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "total_records"
+      ]
+    },
+    {
+      "file": "financial_source_preview_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 5,
+      "rows": 20,
+      "columns": 15,
+      "columns_list": [
+        "Unnamed: 0",
+        "reporting_period",
+        "metric_name",
+        "segment",
+        "value_original",
+        "original_unit",
+        "value_eur_million",
+        "currency",
+        "data_type",
+        "entity_scope",
+        "source_document",
+        "source_pdf_page",
+        "source_note",
+        "source_page_reference",
+        "comparability_note"
+      ]
+    },
+    {
+      "file": "financial_period_profile_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 6,
+      "rows": 11,
+      "columns": 10,
+      "columns_list": [
+        "Unnamed: 0",
+        "reporting_period",
+        "total_records",
+        "unique_metrics",
+        "entity_scopes",
+        "reporting_bases",
+        "currencies",
+        "original_units",
+        "missing_original_values",
+        "missing_eur_values"
+      ]
+    },
+    {
+      "file": "financial_metric_profile_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 7,
+      "rows": 30,
+      "columns": 11,
+      "columns_list": [
+        "Unnamed: 0",
+        "metric_name",
+        "total_records",
+        "reporting_periods",
+        "first_period",
+        "last_period",
+        "original_units",
+        "currencies",
+        "entity_scopes",
+        "data_types",
+        "missing_values"
+      ]
+    },
+    {
+      "file": "financial_classification_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 8,
+      "rows": 6,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "entity_scope",
+        "data_type",
+        "currency",
+        "original_unit",
+        "total_records",
+        "reporting_periods",
+        "unique_metrics"
+      ]
+    },
+    {
+      "file": "financial_duplicates_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 9,
+      "rows": 0,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "reporting_period",
+        "metric_name",
+        "segment",
+        "entity_scope",
+        "data_type",
+        "duplicate_count"
+      ]
+    },
+    {
+      "file": "financial_reconciliation_summary_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 10,
+      "rows": 1,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "raw_records",
+        "fact_records",
+        "matched_records",
+        "raw_without_fact",
+        "fact_without_raw",
+        "matched_records_with_discrepancies",
+        "invalid_raw_numeric_records"
+      ]
+    },
+    {
+      "file": "financial_reconciliation_details_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 11,
+      "rows": 0,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "reporting_period",
+        "metric_name",
+        "segment",
+        "entity_scope",
+        "data_type",
+        "record_status",
+        "discrepancy_fields"
+      ]
+    },
+    {
+      "file": "financial_conversion_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 12,
+      "rows": 11,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "reporting_period",
+        "metric_name",
+        "original_unit",
+        "value_original",
+        "value_eur_million",
+        "expected_eur_million",
+        "conversion_difference",
+        "validation_status"
+      ]
+    },
+    {
+      "file": "financial_sign_analysis_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 13,
+      "rows": 48,
+      "columns": 10,
+      "columns_list": [
+        "Unnamed: 0",
+        "metric_name",
+        "data_type",
+        "total_records",
+        "negative_records",
+        "zero_records",
+        "positive_records",
+        "minimum_value",
+        "maximum_value",
+        "average_value"
+      ]
+    },
+    {
+      "file": "financial_revenue_reconciliation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 14,
+      "rows": 11,
+      "columns": 14,
+      "columns_list": [
+        "Unnamed: 0",
+        "reporting_period",
+        "segment",
+        "entity_scope",
+        "data_type",
+        "broadcasting_revenue",
+        "international_friendly_revenue",
+        "marketing_revenue",
+        "stadium_membership_revenue",
+        "reported_revenue_total",
+        "available_components",
+        "calculated_revenue_total",
+        "revenue_difference",
+        "reconciliation_status"
+      ]
+    },
+    {
+      "file": "financial_integrity_summary_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 15,
+      "rows": 1,
+      "columns": 11,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_records",
+        "missing_original_values",
+        "missing_eur_values",
+        "non_eur_records",
+        "unrecognized_units",
+        "negative_original_values",
+        "negative_eur_values",
+        "zero_original_values",
+        "zero_eur_values",
+        "missing_classification_records"
+      ]
+    },
+    {
+      "file": "financial_reporting_framework_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 16,
+      "rows": 12,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "reporting_period",
+        "entity_scope",
+        "data_type",
+        "total_records",
+        "unique_metrics",
+        "unique_segments",
+        "segmented_records",
+        "records_with_comparability_notes"
+      ]
+    },
+    {
+      "file": "financial_metric_comparability_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 17,
+      "rows": 17,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "metric_name",
+        "reporting_periods",
+        "first_reporting_period",
+        "last_reporting_period",
+        "reporting_scope_count",
+        "reporting_scopes",
+        "total_records",
+        "segment_count"
+      ]
+    },
+    {
+      "file": "financial_basis_transition_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 18,
+      "rows": 11,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "reporting_period",
+        "metric_name",
+        "segment",
+        "entity_scope",
+        "data_type",
+        "value_eur_million",
+        "comparability_note",
+        "source_document"
+      ]
+    },
+    {
+      "file": "financial_announcement_budget_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 19,
+      "rows": 28,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "metric_name",
+        "announcement_records",
+        "announcement_scope",
+        "announcement_values",
+        "budget_records",
+        "budget_scope",
+        "budget_values",
+        "comparison_status"
+      ]
+    },
+    {
+      "file": "financial_budget_segmentation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_5_Financial_Analytics.ipynb",
+      "source_cell": 20,
+      "rows": 29,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "metric_name",
+        "segment",
+        "entity_scope",
+        "value_original",
+        "original_unit",
+        "value_eur_million",
+        "comparability_note",
+        "source_document"
+      ]
+    }
+  ]
+}

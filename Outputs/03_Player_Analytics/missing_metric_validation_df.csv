@@ -1,0 +1,16 @@
+Unnamed: 0,field_name,missing_zero_appearance,missing_active_players,populated_zero_appearance,populated_active_players
+0,assists,63,0,0,323
+1,assists_per90,63,0,0,323
+2,goal_contributions,63,0,0,323
+3,goal_contributions_minus_penalties_per90,63,0,0,323
+4,goal_contributions_per90,63,0,0,323
+5,goals,63,0,0,323
+6,goals_per90,63,0,0,323
+7,minutes,63,0,0,323
+8,nineties,63,0,0,323
+9,non_penalty_goals,63,0,0,323
+10,non_penalty_goals_per90,63,0,0,323
+11,penalties_attempted,63,0,0,323
+12,penalties_scored,63,0,0,323
+13,red_cards,63,0,0,323
+14,yellow_cards,63,0,0,323

@@ -1,0 +1,12 @@
+Unnamed: 0,reporting_period,metric_name,original_unit,value_original,value_eur_million,expected_eur_million,conversion_difference,validation_status
+0,2015-16,EBITDA,EUR_million,163.0,163.000,163.000,0.0,PASS
+1,2015-16,EBITDA_before_disposals,EUR_million,163.0,163.000,163.000,0.0,PASS
+2,2015-16,broadcasting_revenue,EUR_thousand,167577.0,167.577,167.577,0.0,PASS
+3,2015-16,depreciation_amortization,EUR_thousand,-123574.0,-123.574,-123.574,0.0,PASS
+4,2015-16,income_tax_expense,EUR_thousand,-13063.0,-13.063,-13.063,0.0,PASS
+...,...,...,...,...,...,...,...,...
+199,2025-26,profit_after_tax,EUR_thousand,10082.0,10.082,10.082,0.0,PASS
+200,2025-26,profit_before_tax,EUR_thousand,15053.0,15.053,15.053,0.0,PASS
+201,2025-26,provision_for_uncollectible_receivables_and_li...,EUR_thousand,-27600.0,-27.600,-27.600,0.0,PASS
+202,2025-26,stadium_membership_revenue,EUR_thousand,402453.0,402.453,402.453,0.0,PASS
+203,2025-26,total_operating_expenses_before_DA,EUR_thousand,-1025562.0,-1025.562,-1025.562,0.0,PASS

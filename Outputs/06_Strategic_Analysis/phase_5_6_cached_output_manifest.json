@@ -1,0 +1,394 @@
+{
+  "phase": "5.6",
+  "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+  "extraction_method": "Cached DataFrame HTML outputs embedded in supplied notebook; no database query rerun.",
+  "export_count": 23,
+  "exports": [
+    {
+      "file": "phase_5_6_cell_02_table_01.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 2,
+      "rows": 1,
+      "columns": 3,
+      "columns_list": [
+        "Unnamed: 0",
+        "database_name",
+        "postgres_version"
+      ]
+    },
+    {
+      "file": "phase56_schema_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 3,
+      "rows": 11,
+      "columns": 5,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "ordinal_position",
+        "column_name",
+        "data_type"
+      ]
+    },
+    {
+      "file": "phase_5_6_cell_04_table_01.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 4,
+      "rows": 9,
+      "columns": 4,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "column_count",
+        "available_columns"
+      ]
+    },
+    {
+      "file": "phase_5_6_cell_04_table_02.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 4,
+      "rows": 11,
+      "columns": 4,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "column_name",
+        "data_type"
+      ]
+    },
+    {
+      "file": "phase_5_6_cell_05_table_01.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 5,
+      "rows": 50,
+      "columns": 5,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "ordinal_position",
+        "column_name",
+        "data_type"
+      ]
+    },
+    {
+      "file": "phase_5_6_cell_05_table_02.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 5,
+      "rows": 9,
+      "columns": 4,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "available_key_count",
+        "available_keys"
+      ]
+    },
+    {
+      "file": "phase563_key_audit_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 6,
+      "rows": 9,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "candidate_key",
+        "total_records",
+        "missing_key_records",
+        "eligible_records",
+        "distinct_keys",
+        "duplicate_key_groups",
+        "records_in_duplicate_groups"
+      ]
+    },
+    {
+      "file": "phase563_player_match_counts_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 7,
+      "rows": 2,
+      "columns": 3,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_name",
+        "total_records"
+      ]
+    },
+    {
+      "file": "phase563_player_match_columns_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 7,
+      "rows": 11,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_schema",
+        "table_name",
+        "ordinal_position",
+        "column_name",
+        "data_type"
+      ]
+    },
+    {
+      "file": "phase564_match_coverage_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 8,
+      "rows": 1,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_matches",
+        "unique_match_ids",
+        "total_team_stat_records",
+        "unique_team_stat_match_ids",
+        "matches_with_team_statistics",
+        "matches_without_team_statistics",
+        "team_statistics_without_match"
+      ]
+    },
+    {
+      "file": "phase564_player_coverage_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 9,
+      "rows": 1,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "season_player_records",
+        "competition_player_records",
+        "matched_player_seasons_by_id",
+        "matched_player_seasons_by_candidate",
+        "season_records_without_competition_match",
+        "competition_records_without_season_match"
+      ]
+    },
+    {
+      "file": "phase564_transfer_coverage_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 10,
+      "rows": 1,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_transfers",
+        "transfers_missing_player_id",
+        "transfers_missing_season",
+        "transfers_matched_by_player_id",
+        "transfers_matched_by_player_candidate",
+        "transfers_without_player_season_match"
+      ]
+    },
+    {
+      "file": "phase564_period_coverage_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 11,
+      "rows": 1,
+      "columns": 4,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_sporting_periods",
+        "periods_with_financial_data",
+        "sporting_periods_without_financial_data"
+      ]
+    },
+    {
+      "file": "phase565_player_exceptions_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 12,
+      "rows": 20,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "season_role",
+        "competition_scope",
+        "record_class",
+        "records",
+        "total_appearances"
+      ]
+    },
+    {
+      "file": "phase565_competition_exceptions_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 13,
+      "rows": 4,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_id",
+        "player_key_candidate",
+        "season",
+        "competition",
+        "competition_edition",
+        "appearances",
+        "data_status"
+      ]
+    },
+    {
+      "file": "phase565_transfer_exceptions_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 14,
+      "rows": 55,
+      "columns": 5,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "direction",
+        "transfer_type",
+        "unmatched_transfers"
+      ]
+    },
+    {
+      "file": "phase565_player_crosscheck_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 15,
+      "rows": 11,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_id",
+        "player_key_candidate",
+        "season",
+        "season_role",
+        "appearances",
+        "classification",
+        "competition_seasons"
+      ]
+    },
+    {
+      "file": "phase565_orphan_crosscheck_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 16,
+      "rows": 4,
+      "columns": 10,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "player_id",
+        "player_key_candidate",
+        "season",
+        "competition",
+        "competition_edition",
+        "appearances",
+        "classification",
+        "player_seasons"
+      ]
+    },
+    {
+      "file": "phase565_transfer_crosscheck_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 17,
+      "rows": 11,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "direction",
+        "transfer_type",
+        "classification",
+        "transfer_records"
+      ]
+    },
+    {
+      "file": "phase565_transfer_detail_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 18,
+      "rows": 11,
+      "columns": 22,
+      "columns_list": [
+        "Unnamed: 0",
+        "transfer_id",
+        "player_id",
+        "player_key_candidate",
+        "player_name",
+        "season",
+        "transfer_date",
+        "direction",
+        "from_club",
+        "to_club",
+        "transfer_type",
+        "...",
+        "source_name",
+        "source_file",
+        "source_url",
+        "source_access_date",
+        "notes",
+        "reported_fee_text",
+        "counterparty_club_as_listed",
+        "original_season_label",
+        "integration_classification",
+        "available_player_seasons"
+      ]
+    },
+    {
+      "file": "phase565_transfer_detail_df_cell_19_01.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 19,
+      "rows": 11,
+      "columns": 22,
+      "columns_list": [
+        "Unnamed: 0",
+        "transfer_id",
+        "player_id",
+        "player_key_candidate",
+        "player_name",
+        "season",
+        "transfer_date",
+        "direction",
+        "from_club",
+        "to_club",
+        "transfer_type",
+        "...",
+        "source_name",
+        "source_file",
+        "source_url",
+        "source_access_date",
+        "notes",
+        "reported_fee_text",
+        "counterparty_club_as_listed",
+        "original_season_label",
+        "integration_classification",
+        "available_player_seasons"
+      ]
+    },
+    {
+      "file": "phase565_transfer_final_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 20,
+      "rows": 25,
+      "columns": 6,
+      "columns_list": [
+        "Unnamed: 0",
+        "integration_classification",
+        "direction",
+        "transfer_type",
+        "transfer_records",
+        "unique_players"
+      ]
+    },
+    {
+      "file": "phase566_final_validation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_6_Strategic_Synthesis.ipynb",
+      "source_cell": 21,
+      "rows": 1,
+      "columns": 14,
+      "columns_list": [
+        "Unnamed: 0",
+        "raw_records",
+        "fact_records",
+        "unique_transfer_ids",
+        "duplicate_transfer_id_groups",
+        "missing_transfer_ids",
+        "missing_player_ids",
+        "missing_seasons",
+        "classified_records",
+        "same_season_id_matches",
+        "same_season_key_matches",
+        "other_season_matches",
+        "no_player_season_matches",
+        "raw_fact_key_mismatches"
+      ]
+    }
+  ]
+}

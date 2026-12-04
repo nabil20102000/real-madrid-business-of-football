@@ -1,0 +1,18 @@
+Unnamed: 0,metric_name,reporting_periods,first_reporting_period,last_reporting_period,reporting_scope_count,reporting_scopes,total_records,segment_count
+0,EBITDA,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+1,EBITDA_before_disposals,8,2015-16,2024-25,2,Club standalone | Consolidated group,8,0
+2,broadcasting_revenue,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+3,depreciation_amortization,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+4,income_tax_expense,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+5,international_friendly_revenue,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+6,marketing_revenue,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+7,net_finance_income_expense,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+8,net_profit_after_tax,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+9,operating_income_before_disposals,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+10,operating_profit,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+11,other_operating_income,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+12,personnel_expenses,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+13,profit_after_tax,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+14,profit_before_tax,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+15,revenue_total_reported_components,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0
+16,stadium_membership_revenue,10,2015-16,2024-25,2,Club standalone | Consolidated group,10,0

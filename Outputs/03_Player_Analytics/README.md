@@ -1,3 +1,5 @@
-# 03 Player Analytics
+# Phase 5.3 — Player Analytics
 
-Phase 5.3 notebook contains player analysis, but no separate export archive was supplied for this folder. Do not copy notebook outputs here as though they were standalone exports. Add verified CSV/chart exports when generated.
+Contains 48 CSV tables extracted from cached outputs embedded in `Real_Madrid_Phase_5_3_Player_Analytics.ipynb`.
+
+**Provenance:** Saved notebook display results, not freshly queried results. No connection to or changes in Neon were made. Source cell numbers and columns are recorded in `phase_5_3_cached_output_manifest.json`.

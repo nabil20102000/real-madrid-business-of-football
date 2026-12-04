@@ -1,0 +1,4 @@
+Unnamed: 0,table_name,actual_columns,required_columns_checked,missing_required_columns,status
+0,fact_matches,52,13,,PASS
+1,fact_match_team_stats,30,10,,PASS
+2,fact_laliga_standings,20,12,,PASS

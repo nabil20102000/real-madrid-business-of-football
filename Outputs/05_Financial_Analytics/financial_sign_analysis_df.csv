@@ -1,0 +1,49 @@
+Unnamed: 0,metric_name,data_type,total_records,negative_records,zero_records,positive_records,minimum_value,maximum_value,average_value
+0,EBITDA,Actual,10,0,0,10,138.0,243.0,174.1
+1,EBITDA,Actual announcement,1,0,0,1,287.4,287.4,287.4
+2,EBITDA,Budget,1,0,0,1,275.971,275.971,275.971
+3,EBITDA_before_disposals,Actual,8,0,0,8,50.0,208.0,119.0
+4,EBITDA_before_disposals,Actual announcement,1,0,0,1,243.0,243.0,243.0
+5,EBITDA_before_disposals,Budget,1,0,0,1,222.607,222.607,222.607
+6,EBITDA_by_sports_segment,Budget,6,2,0,4,-37.544,296.251,91.9905
+7,broadcasting_revenue,Actual,10,0,0,10,148.57,207.709,174.7655
+8,broadcasting_revenue,Budget,1,0,0,1,164.39,164.39,164.39
+9,cash_and_cash_equivalents,Actual announcement,1,0,0,1,82.8,82.8,82.8
+10,cost_of_sales,Budget,1,1,0,0,-79.968,-79.968,-79.968
+11,depreciation_amortization,Actual,10,10,0,0,-179.702,-102.415,-144.5664
+12,depreciation_amortization,Budget,1,1,0,0,-211.105,-211.105,-211.105
+13,finance_expenses_deferred_player_payments,Budget,1,1,0,0,-6.997,-6.997,-6.997
+14,finance_expenses_loans_guarantees_other,Budget,1,1,0,0,-47.633,-47.633,-47.633
+15,finance_income,Budget,1,0,0,1,4.817,4.817,4.817
+16,gains_losses_disposals_noncurrent_assets,Budget,1,0,0,1,53.365,53.365,53.365
+17,impairment_derecognition_noncurrent_assets,Budget,1,0,1,0,0.0,0.0,0.0
+18,income_tax_expense,Actual,10,9,0,1,-15.088,3.249,-6.2594
+19,income_tax_expense,Budget,1,1,0,0,-4.971,-4.971,-4.971
+20,international_friendly_revenue,Actual,10,0,0,10,85.858,189.566,122.3299
+21,international_friendly_revenue,Budget,1,0,0,1,141.645,141.645,141.645
+22,marketing_revenue,Actual,10,0,0,10,212.364,481.164,319.0953
+23,marketing_revenue,Budget,1,0,0,1,539.68,539.68,539.68
+24,net_debt_excluding_stadium_renovation,Actual announcement,1,0,0,1,8.7,8.7,8.7
+25,net_equity,Actual announcement,1,0,0,1,624.4,624.4,624.4
+26,net_finance_income_expense,Actual,10,7,0,3,-43.79,5.588,-4.5148
+27,net_finance_income_expense,Budget,1,1,0,0,-49.813,-49.813,-49.813
+28,net_profit_after_tax,Actual,10,0,0,10,0.313,38.394,18.7117
+29,net_profit_after_tax,Actual announcement,1,0,0,1,26.3,26.3,26.3
+30,operating_expenses,Budget,1,1,0,0,-356.0,-356.0,-356.0
+31,operating_income_before_disposals,Actual,10,0,0,10,620.0,1185.0,799.4
+32,operating_income_before_disposals,Actual announcement,1,0,0,1,1221.3,1221.3,1221.3
+33,operating_income_before_disposals,Budget,1,0,0,1,1248.168,1248.168,1248.168
+34,operating_profit,Actual,10,0,0,10,0.398,75.143,29.4859
+35,operating_profit,Budget,1,0,0,1,64.866,64.866,64.866
+36,other_operating_income,Actual,10,0,0,10,0.229,26.715,7.3709
+37,personnel_expenses,Actual,10,10,0,0,-519.03,-306.877,-434.2893
+38,personnel_expenses,Budget,1,1,0,0,-561.993,-561.993,-561.993
+39,profit_after_tax,Actual,10,0,0,10,0.313,38.394,18.7117
+40,profit_after_tax,Budget,1,0,0,1,10.082,10.082,10.082
+41,profit_before_tax,Actual,10,0,0,10,1.739,53.482,24.9711
+42,profit_before_tax,Budget,1,0,0,1,15.053,15.053,15.053
+43,provision_for_uncollectible_receivables_and_li...,Budget,1,1,0,0,-27.6,-27.6,-27.6
+44,revenue_total_reported_components,Actual,10,0,0,10,619.71,1158.908,785.5566
+45,stadium_membership_revenue,Actual,10,0,0,10,10.257,326.092,169.3659
+46,stadium_membership_revenue,Budget,1,0,0,1,402.453,402.453,402.453
+47,total_operating_expenses_before_DA,Budget,1,1,0,0,-1025.562,-1025.562,-1025.562

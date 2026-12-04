@@ -1,0 +1,51 @@
+Unnamed: 0,player_name,player_key_candidate,season,appearances,starts,minutes,nineties,calculated_nineties,goals,assists,goal_contributions,calculated_contributions,penalties_scored,goals_per90,calculated_goals_per90,assists_per90,calculated_assists_per90,goal_contributions_per90,calculated_contributions_per90,source_name
+0,Borja Mayoral,borja-mayoral,2015-16,6,3,282,3.1,3.133,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+1,Casemiro,casemiro,2015-16,35,28,2544,28.3,28.267,1,4,5,5,0,0.04,0.035,0.14,0.142,0.18,0.177,FBref / Sports Reference
+2,Cristiano Ronaldo,cristiano-ronaldo,2015-16,48,48,4292,47.7,47.689,51,13,64,64,8,1.07,1.069,0.27,0.273,1.34,1.342,FBref / Sports Reference
+3,Dani Carvajal,dani-carvajal,2015-16,30,27,2314,25.7,25.711,1,5,6,6,0,0.04,0.039,0.19,0.194,0.23,0.233,FBref / Sports Reference
+4,Danilo,danilo,2015-16,31,28,2620,29.1,29.111,2,6,8,8,0,0.07,0.069,0.21,0.206,0.27,0.275,FBref / Sports Reference
+5,Isco,isco,2015-16,43,30,2623,29.1,29.144,5,8,13,13,0,0.17,0.172,0.27,0.274,0.45,0.446,FBref / Sports Reference
+6,James Rodríguez,james-rodriguez,2015-16,32,21,1856,20.6,20.622,8,10,18,18,0,0.39,0.388,0.48,0.485,0.87,0.873,FBref / Sports Reference
+7,Jesé,jese,2015-16,38,11,1268,14.1,14.089,6,6,12,12,0,0.43,0.426,0.43,0.426,0.85,0.852,FBref / Sports Reference
+8,Keylor Navas,keylor-navas,2015-16,45,45,4080,45.3,45.333,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+9,Lucas Vázquez,lucas-vazquez,2015-16,33,13,1658,18.4,18.422,4,8,12,12,0,0.22,0.217,0.43,0.434,0.65,0.651,FBref / Sports Reference
+10,Luka Modrić,luka-modric,2015-16,44,41,3523,39.1,39.144,3,4,7,7,0,0.08,0.077,0.1,0.102,0.18,0.179,FBref / Sports Reference
+11,Marcelo,marcelo,2015-16,41,38,3382,37.6,37.578,2,5,7,7,0,0.05,0.053,0.13,0.133,0.19,0.186,FBref / Sports Reference
+12,Marcos Llorente,marcos-llorente,2015-16,3,1,115,1.3,1.278,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+13,Nacho,nacho,2015-16,22,16,1606,17.8,17.844,1,0,1,1,0,0.06,0.056,0.0,0.0,0.06,0.056,FBref / Sports Reference
+14,Pepe,pepe,2015-16,31,30,2731,30.3,30.344,1,1,2,2,0,0.03,0.033,0.03,0.033,0.07,0.066,FBref / Sports Reference
+15,Philipp Lienhart,philipp-lienhart,2015-16,1,0,14,0.2,0.156,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+16,Raphaël Varane,raphael-varane,2015-16,33,29,2620,29.1,29.111,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+17,Sergio Ramos,sergio-ramos,2015-16,33,33,2840,31.6,31.556,3,2,5,5,0,0.1,0.095,0.06,0.063,0.16,0.158,FBref / Sports Reference
+18,Toni Kroos,toni-kroos,2015-16,44,43,3733,41.5,41.478,1,11,12,12,0,0.02,0.024,0.27,0.265,0.29,0.289,FBref / Sports Reference
+19,Álvaro Arbeloa,alvaro-arbeloa,2015-16,9,5,532,5.9,5.911,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+20,Álvaro Tejero,alvaro-tejero,2015-16,1,0,2,0.0,0.022,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+21,Casemiro,casemiro,2016-17,40,35,3101,34.5,34.456,6,3,9,9,0,0.17,0.174,0.09,0.087,0.26,0.261,FBref / Sports Reference
+22,Cristiano Ronaldo,cristiano-ronaldo,2016-17,44,44,3919,43.5,43.544,38,12,50,50,6,0.87,0.873,0.28,0.276,1.15,1.148,FBref / Sports Reference
+23,Dani Carvajal,dani-carvajal,2016-17,39,36,3342,37.1,37.133,1,9,10,10,0,0.03,0.027,0.24,0.242,0.27,0.269,FBref / Sports Reference
+24,Danilo,danilo,2016-17,25,24,2083,23.1,23.144,1,2,3,3,0,0.04,0.043,0.09,0.086,0.13,0.13,FBref / Sports Reference
+25,Fábio Coentrão,fabio-coentrao,2016-17,6,3,300,3.3,3.333,0,1,1,1,0,0.0,0.0,0.3,0.3,0.3,0.3,FBref / Sports Reference
+26,Gareth Bale,gareth-bale,2016-17,27,24,1927,21.4,21.411,9,4,13,13,0,0.42,0.42,0.19,0.187,0.61,0.607,FBref / Sports Reference
+27,James Rodríguez,james-rodriguez,2016-17,32,20,1805,20.1,20.056,11,8,19,19,1,0.55,0.548,0.4,0.399,0.95,0.947,FBref / Sports Reference
+28,Karim Benzema,karim-benzema,2016-17,46,36,3031,33.7,33.678,17,8,25,25,0,0.5,0.505,0.24,0.238,0.74,0.742,FBref / Sports Reference
+29,Keylor Navas,keylor-navas,2016-17,39,39,3540,39.3,39.333,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+30,Kiko Casilla,kiko-casilla,2016-17,19,19,1725,19.2,19.167,0,1,1,1,0,0.0,0.0,0.05,0.052,0.05,0.052,FBref / Sports Reference
+31,Lucas Vázquez,lucas-vazquez,2016-17,48,18,2127,23.6,23.633,4,8,12,12,0,0.17,0.169,0.34,0.339,0.51,0.508,FBref / Sports Reference
+32,Marcelo,marcelo,2016-17,45,41,3670,40.8,40.778,3,14,17,17,0,0.07,0.074,0.34,0.343,0.42,0.417,FBref / Sports Reference
+33,Marco Asensio,marco-asensio,2016-17,38,19,1918,21.3,21.311,10,4,14,14,0,0.47,0.469,0.19,0.188,0.66,0.657,FBref / Sports Reference
+34,Mariano,mariano,2016-17,14,2,314,3.5,3.489,5,1,6,6,0,1.43,1.433,0.29,0.287,1.72,1.72,FBref / Sports Reference
+35,Mateo Kovačić,mateo-kovacic,2016-17,38,23,2233,24.8,24.811,2,3,5,5,0,0.08,0.081,0.12,0.121,0.2,0.202,FBref / Sports Reference
+36,Nacho,nacho,2016-17,37,32,3098,34.4,34.422,3,3,6,6,0,0.09,0.087,0.09,0.087,0.17,0.174,FBref / Sports Reference
+37,Raphaël Varane,raphael-varane,2016-17,37,36,3169,35.2,35.211,4,2,6,6,0,0.11,0.114,0.06,0.057,0.17,0.17,FBref / Sports Reference
+38,Rubén Yáñez,ruben-yanez,2016-17,1,0,15,0.2,0.167,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+39,Sergio Ramos,sergio-ramos,2016-17,43,43,3878,43.1,43.089,10,3,13,13,1,0.23,0.232,0.07,0.07,0.3,0.302,FBref / Sports Reference
+40,Toni Kroos,toni-kroos,2016-17,46,44,3974,44.2,44.156,4,14,18,18,0,0.09,0.091,0.32,0.317,0.41,0.408,FBref / Sports Reference
+41,Álvaro Morata,alvaro-morata,2016-17,41,19,1857,20.6,20.633,20,7,27,27,0,0.97,0.969,0.34,0.339,1.31,1.309,FBref / Sports Reference
+42,Álvaro Tejero,alvaro-tejero,2016-17,2,1,93,1.0,1.033,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+43,Achraf Hakimi,achraf-hakimi,2017-18,16,13,1225,13.6,13.611,2,1,3,3,0,0.15,0.147,0.07,0.073,0.22,0.22,FBref / Sports Reference
+44,Casemiro,casemiro,2017-18,46,43,3763,41.8,41.811,7,3,10,10,0,0.17,0.167,0.07,0.072,0.25,0.239,FBref / Sports Reference
+45,Cristiano Ronaldo,cristiano-ronaldo,2017-18,42,40,3487,38.7,38.744,42,7,48,49,7,1.08,1.084,0.18,0.181,1.25,1.239,FBref / Sports Reference
+46,Dani Carvajal,dani-carvajal,2017-18,40,39,3384,37.6,37.6,0,7,7,7,0,0.0,0.0,0.2,0.186,0.2,0.186,FBref / Sports Reference
+47,Dani Ceballos,dani-ceballos,2017-18,22,9,903,10.0,10.033,2,0,2,2,0,0.2,0.199,0.0,0.0,0.2,0.199,FBref / Sports Reference
+48,Franchu Feuillassier,franchu-feuillassier,2017-18,2,1,71,0.8,0.789,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,0.0,FBref / Sports Reference
+49,Gareth Bale,gareth-bale,2017-18,37,26,2338,26.0,25.978,20,6,26,26,2,0.77,0.77,0.24,0.231,1.04,1.001,FBref / Sports Reference

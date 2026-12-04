@@ -1,0 +1,313 @@
+{
+  "phase": "5.4",
+  "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+  "extraction_method": "Cached DataFrame HTML outputs embedded in supplied notebook; no database query rerun.",
+  "export_count": 18,
+  "exports": [
+    {
+      "file": "connection_test_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 3,
+      "rows": 1,
+      "columns": 3,
+      "columns_list": [
+        "Unnamed: 0",
+        "database_name",
+        "postgres_version"
+      ]
+    },
+    {
+      "file": "transfer_schema_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 4,
+      "rows": 50,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "table_schema",
+        "table_name",
+        "ordinal_position",
+        "column_name",
+        "data_type",
+        "is_nullable"
+      ]
+    },
+    {
+      "file": "transfer_count_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 4,
+      "rows": 1,
+      "columns": 7,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_records",
+        "unique_transfer_ids",
+        "duplicate_transfer_id_rows",
+        "missing_player_keys",
+        "missing_player_ids",
+        "missing_seasons"
+      ]
+    },
+    {
+      "file": "transfer_season_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 4,
+      "rows": 11,
+      "columns": 4,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "transfer_records",
+        "unique_players"
+      ]
+    },
+    {
+      "file": "transfer_reconciliation_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 5,
+      "rows": 1,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "raw_records",
+        "fact_records",
+        "matched_transfer_ids",
+        "raw_without_fact",
+        "fact_without_raw",
+        "duplicate_raw_rows",
+        "duplicate_fact_rows"
+      ]
+    },
+    {
+      "file": "transfer_completeness_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 5,
+      "rows": 18,
+      "columns": 5,
+      "columns_list": [
+        "Unnamed: 0",
+        "field_name",
+        "total_records",
+        "missing_values",
+        "populated_values"
+      ]
+    },
+    {
+      "file": "transfer_categories_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 5,
+      "rows": 17,
+      "columns": 4,
+      "columns_list": [
+        "Unnamed: 0",
+        "field_name",
+        "field_value",
+        "records"
+      ]
+    },
+    {
+      "file": "transfer_fee_samples_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 5,
+      "rows": 50,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "transfer_fee",
+        "fee_currency",
+        "fee_status",
+        "loan_fee",
+        "market_value_eur",
+        "reported_fee_text",
+        "record_count"
+      ]
+    },
+    {
+      "file": "transfer_financial_summary_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 6,
+      "rows": 11,
+      "columns": 14,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "total_transfers",
+        "incoming_transfers",
+        "outgoing_transfers",
+        "permanent_transfers",
+        "loan_transfers",
+        "free_transfers",
+        "reported_fee_transfers",
+        "reported_loan_fees",
+        "incoming_transfer_fees_eur",
+        "outgoing_transfer_fees_eur",
+        "incoming_loan_fees_eur",
+        "outgoing_loan_fees_eur"
+      ]
+    },
+    {
+      "file": "top_incoming_transfers_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 6,
+      "rows": 15,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "player_name",
+        "from_club",
+        "to_club",
+        "transfer_fee",
+        "fee_currency",
+        "fee_status",
+        "source_name"
+      ]
+    },
+    {
+      "file": "top_outgoing_transfers_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 6,
+      "rows": 15,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "player_name",
+        "from_club",
+        "to_club",
+        "transfer_fee",
+        "fee_currency",
+        "fee_status",
+        "source_name"
+      ]
+    },
+    {
+      "file": "top_loan_fees_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 6,
+      "rows": 15,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "player_name",
+        "direction",
+        "from_club",
+        "to_club",
+        "loan_fee",
+        "fee_currency",
+        "reported_fee_text"
+      ]
+    },
+    {
+      "file": "recruitment_sources_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 7,
+      "rows": 20,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "recruitment_source",
+        "players_acquired",
+        "permanent_acquisitions",
+        "loan_acquisitions",
+        "reported_fee_records",
+        "reported_spending_eur",
+        "reported_loan_fees_eur"
+      ]
+    },
+    {
+      "file": "destination_clubs_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 7,
+      "rows": 20,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "destination_club",
+        "players_sent",
+        "permanent_departures",
+        "loan_departures",
+        "reported_fee_records",
+        "reported_income_eur",
+        "reported_loan_income_eur"
+      ]
+    },
+    {
+      "file": "transfer_strategy_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 7,
+      "rows": 12,
+      "columns": 8,
+      "columns_list": [
+        "Unnamed: 0",
+        "direction",
+        "transfer_type",
+        "fee_status",
+        "transfer_records",
+        "populated_transfer_fees",
+        "reported_transfer_fees_eur",
+        "reported_loan_fees_eur"
+      ]
+    },
+    {
+      "file": "repeated_loan_players_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 7,
+      "rows": 13,
+      "columns": 9,
+      "columns_list": [
+        "Unnamed: 0",
+        "player_name",
+        "incoming_records",
+        "outgoing_records",
+        "incoming_loans",
+        "outgoing_loans",
+        "total_loan_records",
+        "total_reported_loan_fees_eur",
+        "seasons_involved"
+      ]
+    },
+    {
+      "file": "transfer_final_quality_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 8,
+      "rows": 1,
+      "columns": 10,
+      "columns_list": [
+        "Unnamed: 0",
+        "total_records",
+        "missing_seasons",
+        "missing_player_names",
+        "invalid_directions",
+        "missing_transfer_types",
+        "negative_fee_records",
+        "missing_reported_transfer_amounts",
+        "missing_reported_loan_amounts",
+        "duplicate_candidate_groups"
+      ]
+    },
+    {
+      "file": "transfer_final_season_df.csv",
+      "source_notebook": "Real_Madrid_Phase_5_4_Transfer_Intelligence.ipynb",
+      "source_cell": 8,
+      "rows": 11,
+      "columns": 13,
+      "columns_list": [
+        "Unnamed: 0",
+        "season",
+        "total_transfers",
+        "incoming_transfers",
+        "outgoing_transfers",
+        "incoming_permanent",
+        "outgoing_permanent",
+        "incoming_loans",
+        "outgoing_loans",
+        "incoming_fees_eur",
+        "outgoing_fees_eur",
+        "incoming_loan_fees_eur",
+        "outgoing_loan_fees_eur"
+      ]
+    }
+  ]
+}

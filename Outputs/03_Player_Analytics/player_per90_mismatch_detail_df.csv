@@ -1,0 +1,15 @@
+Unnamed: 0,player_name,player_key_candidate,season,appearances,minutes,nineties,goals,assists,goal_contributions,assists_per90,...,expected_assists_per90,nineties_assists_per90,expected_contributions_per90,goals_plus_assists_per90,source_name,source_file,source_row,assists_per90_mismatch,contributions_per90_mismatch,goals_plus_assists_per90_mismatch
+0,Casemiro,casemiro,2017-18,46,3763,41.8,7,3,10,0.07,...,0.07,0.07,0.24,0.24,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,2,False,True,True
+1,Cristiano Ronaldo,cristiano-ronaldo,2017-18,42,3487,38.7,42,7,48,0.18,...,0.18,0.18,1.24,1.26,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,6,False,True,True
+2,Dani Carvajal,dani-carvajal,2017-18,40,3384,37.6,0,7,7,0.2,...,0.19,0.19,0.19,0.19,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,8,True,True,True
+3,Gareth Bale,gareth-bale,2017-18,37,2338,26.0,20,6,26,0.24,...,0.23,0.23,1.0,1.0,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,15,True,True,True
+4,Isco,isco,2017-18,47,2812,31.2,9,9,18,0.3,...,0.29,0.29,0.58,0.58,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,13,True,True,True
+5,Karim Benzema,karim-benzema,2017-18,45,3069,34.1,12,10,21,0.31,...,0.29,0.29,0.62,0.65,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,11,True,True,False
+6,Lucas Vázquez,lucas-vazquez,2017-18,51,2789,31.0,8,10,18,0.33,...,0.32,0.32,0.58,0.58,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,14,True,True,True
+7,Luka Modrić,luka-modric,2017-18,41,3154,35.0,2,7,9,0.21,...,0.2,0.2,0.26,0.26,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,10,True,False,False
+8,Marcelo,marcelo,2017-18,42,3488,38.8,5,9,14,0.24,...,0.23,0.23,0.36,0.36,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,5,True,True,True
+9,Marco Asensio,marco-asensio,2017-18,52,2846,31.6,11,7,16,0.23,...,0.22,0.22,0.51,0.57,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,12,True,True,True
+10,Mateo Kovačić,mateo-kovacic,2017-18,35,1757,19.5,0,2,2,0.11,...,0.1,0.1,0.1,0.1,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,16,True,True,True
+11,Sergio Ramos,sergio-ramos,2017-18,41,3639,40.4,5,1,6,0.03,...,0.02,0.02,0.15,0.15,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,3,True,True,True
+12,Theo Hernández,theo-hernandez,2017-18,23,1650,18.3,0,1,1,0.06,...,0.05,0.05,0.05,0.05,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,17,True,True,True
+13,Toni Kroos,toni-kroos,2017-18,42,3472,38.6,5,8,13,0.22,...,0.21,0.21,0.34,0.34,FBref / Sports Reference,all sportsref excel.zip::sportsref_download st...,7,True,True,True

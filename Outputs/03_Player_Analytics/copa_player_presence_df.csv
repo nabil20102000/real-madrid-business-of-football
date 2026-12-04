@@ -1,0 +1,15 @@
+Unnamed: 0,display_name,player_key_candidate,competition,competition_edition,appearances,minutes,goals,assists,goal_contributions,data_status,presence_status
+0,Casemiro,casemiro,Copa del Rey,2017.0,1.0,14.0,0.0,0.0,0.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+1,Cristiano Ronaldo,cristiano-ronaldo,,,,,,,,,NO COMPETITION RECORD
+2,Dani Carvajal,dani-carvajal,Copa del Rey,2017.0,4.0,248.0,0.0,1.0,1.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+3,Gareth Bale,gareth-bale,Copa del Rey,2017.0,2.0,89.0,1.0,1.0,2.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+4,Isco,isco,Copa del Rey,2017.0,4.0,139.0,1.0,0.0,1.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+5,Karim Benzema,karim-benzema,Copa del Rey,2017.0,1.0,90.0,1.0,0.0,1.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+6,Lucas Vázquez,lucas-vazquez,Copa del Rey,2017.0,5.0,450.0,3.0,1.0,4.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+7,Luka Modrić,luka-modric,Copa del Rey,2017.0,2.0,46.0,0.0,0.0,0.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+8,Marcelo,marcelo,,,,,,,,,NO COMPETITION RECORD
+9,Marco Asensio,marco-asensio,Copa del Rey,2017.0,5.0,416.0,2.0,0.0,2.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+10,Mateo Kovačić,mateo-kovacic,Copa del Rey,2017.0,5.0,380.0,0.0,0.0,0.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+11,Sergio Ramos,sergio-ramos,Copa del Rey,2017.0,1.0,90.0,0.0,0.0,0.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+12,Theo Hernández,theo-hernandez,Copa del Rey,2017.0,6.0,540.0,0.0,1.0,1.0,Player competition aggregate available,ACTIVE COMPETITION RECORD
+13,Toni Kroos,toni-kroos,Copa del Rey,2017.0,0.0,,,,,Zero appearances; missing performance metrics ...,ZERO APPEARANCES

@@ -1,0 +1,12 @@
+Unnamed: 0,table_name,column_name,data_type
+0,fact_financials,reporting_period,text
+1,fact_financials,metric_name,text
+2,fact_financials,data_type,text
+3,fact_financials,entity_scope,text
+4,fact_match_team_stats,season,text
+...,...,...,...
+83,v_player_season_summary,player_key_candidate,text
+84,v_player_season_summary,season,text
+85,v_player_season_summary,season_role,text
+86,v_player_season_summary,goals,bigint
+87,v_player_season_summary,competition_scope,text

@@ -1,0 +1,12 @@
+Unnamed: 0,table_schema,table_name,ordinal_position,column_name,data_type,is_nullable
+0,core,dim_player,1,player_key_candidate,text,NO
+1,core,dim_player,2,player_id,text,NO
+2,core,dim_player,3,display_name,text,YES
+3,core,dim_player,4,source_name_variants,text,YES
+4,core,dim_player,5,source_presence,text,YES
+...,...,...,...,...,...,...
+135,core,v_player_season_summary,10,goal_contributions,bigint,YES
+136,core,v_player_season_summary,11,yellow_cards,bigint,YES
+137,core,v_player_season_summary,12,red_cards,bigint,YES
+138,core,v_player_season_summary,13,competition_scope,text,YES
+139,core,v_player_season_summary,14,source_name,text,YES

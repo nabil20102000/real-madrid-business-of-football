@@ -1,0 +1,12 @@
+Unnamed: 0,player_name,player_id,player_key_candidate,season,season_role,appearances,classification,competition_seasons
+0,Cristiano Ronaldo,RMPLR-cristiano-ronaldo,cristiano-ronaldo,2015-16,Baseline,48,PLAYER EXISTS IN OTHER COMPETITION RECORDS,2016-17
+1,Dani Carvajal,RMPLR-dani-carvajal,dani-carvajal,2015-16,Baseline,30,PLAYER EXISTS IN OTHER COMPETITION RECORDS,"2016-17, 2017-18, 2018-19, 2019-20, 2021-22, 2..."
+2,Danilo,RMPLR-danilo,danilo,2015-16,Baseline,31,PLAYER EXISTS IN OTHER COMPETITION RECORDS,2016-17
+3,Gareth Bale,RMPLR-gareth-bale,gareth-bale,2015-16,Baseline,31,PLAYER EXISTS IN OTHER COMPETITION RECORDS,"2017-18, 2018-19, 2019-20, 2021-22"
+4,José Carlos Lazo,RMPLR-jose-carlos-lazo,jose-carlos-lazo,2015-16,Baseline,0,NO COMPETITION RECORD FOR PLAYER,
+...,...,...,...,...,...,...,...,...
+87,Pol Fortuny,RMPLR-pol-fortuny,pol-fortuny,2025-26,Main,0,NO COMPETITION RECORD FOR PLAYER,
+88,Thibaut Courtois,RMPLR-thibaut-courtois,thibaut-courtois,2025-26,Main,45,PLAYER EXISTS IN OTHER COMPETITION RECORDS,"2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2..."
+89,Trent Alexander-Arnold,RMPLR-trent-alexander-arnold,trent-alexander-arnold,2025-26,Main,30,PLAYER EXISTS IN OTHER COMPETITION RECORDS,2024-25
+90,Álvaro Leiva,RMPLR-alvaro-leiva,alvaro-leiva,2025-26,Main,1,NO COMPETITION RECORD FOR PLAYER,
+91,Éder Militão,RMPLR-eder-militao,eder-militao,2025-26,Main,21,PLAYER EXISTS IN OTHER COMPETITION RECORDS,"2019-20, 2020-21, 2021-22, 2022-23, 2024-25"

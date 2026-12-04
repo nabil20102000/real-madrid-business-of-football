@@ -1,0 +1,19 @@
+Unnamed: 0,field_name,total_records,missing_values,populated_values
+0,counterparty_club_as_listed,214,0,214
+1,direction,214,0,214
+2,fee_currency,214,111,103
+3,fee_status,214,0,214
+4,from_club,214,0,214
+5,loan_fee,214,194,20
+6,market_value_eur,214,214,0
+7,player_name,214,0,214
+8,purchase_option,214,214,0
+9,reported_fee_text,214,0,214
+10,season,214,0,214
+11,source_file,214,0,214
+12,source_name,214,0,214
+13,source_url,214,0,214
+14,to_club,214,0,214
+15,transfer_date,214,214,0
+16,transfer_fee,214,111,103
+17,transfer_type,214,0,214

@@ -1,0 +1,8 @@
+Unnamed: 0,table_name,total_records
+0,dim_player,157
+1,fact_player_competition_stats,343
+2,fact_player_match_stats,0
+3,fact_player_season_stats,386
+4,fact_transfers,214
+5,player_name_alias_crosswalk,159
+6,v_player_season_summary,386

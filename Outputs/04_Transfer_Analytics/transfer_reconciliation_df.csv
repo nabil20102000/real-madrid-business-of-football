@@ -1,0 +1,2 @@
+Unnamed: 0,raw_records,fact_records,matched_transfer_ids,raw_without_fact,fact_without_raw,duplicate_raw_rows,duplicate_fact_rows
+0,214,214,214,0,0,0.0,0.0

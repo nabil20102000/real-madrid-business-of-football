@@ -1,0 +1,31 @@
+Unnamed: 0,metric_name,total_records,reporting_periods,first_period,last_period,original_units,currencies,entity_scopes,data_types,missing_values
+0,EBITDA,12,11,2015-16,2025-26,"EUR_million, EUR_thousand",EUR,"Club standalone, Club/Group summary; metric-sp...","Actual, Actual announcement, Budget",0
+1,EBITDA_before_disposals,10,9,2015-16,2025-26,"EUR_million, EUR_thousand",EUR,"Club standalone, Club/Group summary; metric-sp...","Actual, Actual announcement, Budget",0
+2,EBITDA_by_sports_segment,6,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0
+3,broadcasting_revenue,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+4,cash_and_cash_equivalents,1,1,2025-26,2025-26,EUR_million,EUR,Club/Group summary; metric-specific perimeter,Actual announcement,0
+5,cost_of_sales,1,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0
+6,depreciation_amortization,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+7,finance_expenses_deferred_player_payments,1,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0
+8,finance_expenses_loans_guarantees_other,1,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0
+9,finance_income,1,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0
+10,gains_losses_disposals_noncurrent_assets,1,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0
+11,impairment_derecognition_noncurrent_assets,1,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0
+12,income_tax_expense,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+13,international_friendly_revenue,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+14,marketing_revenue,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+15,net_debt_excluding_stadium_renovation,1,1,2025-26,2025-26,EUR_million,EUR,Club/Group summary; metric-specific perimeter,Actual announcement,0
+16,net_equity,1,1,2025-26,2025-26,EUR_million,EUR,Club/Group summary; metric-specific perimeter,Actual announcement,0
+17,net_finance_income_expense,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+18,net_profit_after_tax,11,11,2015-16,2025-26,EUR_million,EUR,"Club standalone, Club/Group summary; metric-sp...","Actual, Actual announcement",0
+19,operating_expenses,1,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0
+20,operating_income_before_disposals,12,11,2015-16,2025-26,"EUR_million, EUR_thousand",EUR,"Club standalone, Club/Group summary; metric-sp...","Actual, Actual announcement, Budget",0
+21,operating_profit,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+22,other_operating_income,10,10,2015-16,2024-25,EUR_thousand,EUR,"Club standalone, Consolidated group",Actual,0
+23,personnel_expenses,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+24,profit_after_tax,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+25,profit_before_tax,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+26,provision_for_uncollectible_receivables_and_li...,1,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0
+27,revenue_total_reported_components,10,10,2015-16,2024-25,EUR_thousand,EUR,"Club standalone, Consolidated group",Actual,0
+28,stadium_membership_revenue,11,11,2015-16,2025-26,EUR_thousand,EUR,"Club standalone, Consolidated group","Actual, Budget",0
+29,total_operating_expenses_before_DA,1,1,2025-26,2025-26,EUR_thousand,EUR,Consolidated group,Budget,0

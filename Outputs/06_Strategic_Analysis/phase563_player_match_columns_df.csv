@@ -1,0 +1,12 @@
+Unnamed: 0,table_schema,table_name,ordinal_position,column_name,data_type
+0,core,fact_player_match_stats,1,match_id,text
+1,core,fact_player_match_stats,2,match_date,date
+2,core,fact_player_match_stats,3,season,text
+3,core,fact_player_match_stats,4,competition,text
+4,core,fact_player_match_stats,5,player_id,text
+...,...,...,...,...,...
+59,raw,real_madrid_player_match_stats,27,source_name,text
+60,raw,real_madrid_player_match_stats,28,source_file,text
+61,raw,real_madrid_player_match_stats,29,source_url,text
+62,raw,real_madrid_player_match_stats,30,source_page,text
+63,raw,real_madrid_player_match_stats,31,notes,text

@@ -1,0 +1,30 @@
+Unnamed: 0,player_name,player_key_candidate,source_row,minutes,nineties,goals,assists,goal_contributions,source_assists_per90,assists_minutes,assists_nineties,source_contributions_per90,stored_contributions_minutes,stored_contributions_nineties,goals_assists_minutes,goals_assists_nineties,assists_match_minutes,assists_match_nineties,contributions_match_stored,contributions_match_goals_assists
+0,Achraf Hakimi,achraf-hakimi,19,1225.0,13.6,2.0,1.0,3.0,0.07,0.07,0.07,0.22,0.22,0.22,0.22,0.22,True,True,True,True
+1,Borja Mayoral,borja-mayoral,22,936.0,10.4,7.0,2.0,9.0,0.19,0.19,0.19,0.87,0.87,0.87,0.87,0.87,True,True,True,True
+2,Casemiro,casemiro,2,3763.0,41.8,7.0,3.0,10.0,0.07,0.07,0.07,0.25,0.24,0.24,0.24,0.24,True,True,False,False
+3,Cristiano Ronaldo,cristiano-ronaldo,6,3487.0,38.7,42.0,7.0,48.0,0.18,0.18,0.18,1.25,1.24,1.24,1.26,1.27,True,True,False,False
+4,Dani Carvajal,dani-carvajal,8,3384.0,37.6,0.0,7.0,7.0,0.2,0.19,0.19,0.2,0.19,0.19,0.19,0.19,False,False,False,False
+5,Dani Ceballos,dani-ceballos,23,903.0,10.0,2.0,0.0,2.0,0.0,0.0,0.0,0.2,0.2,0.2,0.2,0.2,True,True,True,True
+6,Franchu Feuillassier,franchu-feuillassier,27,71.0,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True
+7,Gareth Bale,gareth-bale,15,2338.0,26.0,20.0,6.0,26.0,0.24,0.23,0.23,1.04,1.0,1.0,1.0,1.0,False,False,False,False
+8,Isco,isco,13,2812.0,31.2,9.0,9.0,18.0,0.3,0.29,0.29,0.6,0.58,0.58,0.58,0.58,False,False,False,False
+9,Jaime Seoane,jaime-seoane,29,10.0,0.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True
+10,Jesús Vallejo,jesus-vallejo,21,1002.0,11.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True
+11,Karim Benzema,karim-benzema,11,3069.0,34.1,12.0,10.0,21.0,0.31,0.29,0.29,0.65,0.62,0.62,0.65,0.65,False,False,False,True
+12,Keylor Navas,keylor-navas,1,3780.0,42.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True
+13,Kiko Casilla,kiko-casilla,18,1530.0,17.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True
+14,Luca Zidane,luca-zidane,25,90.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True
+15,Lucas Vázquez,lucas-vazquez,14,2789.0,31.0,8.0,10.0,18.0,0.33,0.32,0.32,0.6,0.58,0.58,0.58,0.58,False,False,False,False
+16,Luismi Quezada,luismi-quezada,28,16.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True
+17,Luka Modrić,luka-modric,10,3154.0,35.0,2.0,7.0,9.0,0.21,0.2,0.2,0.26,0.26,0.26,0.26,0.26,False,False,True,True
+18,Marcelo,marcelo,5,3488.0,38.8,5.0,9.0,14.0,0.24,0.23,0.23,0.38,0.36,0.36,0.36,0.36,False,False,False,False
+19,Marco Asensio,marco-asensio,12,2846.0,31.6,11.0,7.0,16.0,0.23,0.22,0.22,0.52,0.51,0.51,0.57,0.57,False,False,False,False
+20,Marcos Llorente,marcos-llorente,20,1067.0,11.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True
+21,Mateo Kovačić,mateo-kovacic,16,1757.0,19.5,0.0,2.0,2.0,0.11,0.1,0.1,0.11,0.1,0.1,0.1,0.1,False,False,False,False
+22,Nacho,nacho,9,3195.0,35.5,4.0,0.0,4.0,0.0,0.0,0.0,0.11,0.11,0.11,0.11,0.11,True,True,True,True
+23,Raphaël Varane,raphael-varane,4,3620.0,40.2,0.0,2.0,2.0,0.05,0.05,0.05,0.05,0.05,0.05,0.05,0.05,True,True,True,True
+24,Sergio Ramos,sergio-ramos,3,3639.0,40.4,5.0,1.0,6.0,0.03,0.02,0.02,0.16,0.15,0.15,0.15,0.15,False,False,False,False
+25,Theo Hernández,theo-hernandez,17,1650.0,18.3,0.0,1.0,1.0,0.06,0.05,0.05,0.06,0.05,0.05,0.05,0.05,False,False,False,False
+26,Toni Kroos,toni-kroos,7,3472.0,38.6,5.0,8.0,13.0,0.22,0.21,0.21,0.35,0.34,0.34,0.34,0.34,False,False,False,False
+27,Álvaro Tejero,alvaro-tejero,24,180.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True
+28,Óscar Rodríguez Arnaiz,oscar-rodriguez-arnaiz,26,74.0,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,True,True,True

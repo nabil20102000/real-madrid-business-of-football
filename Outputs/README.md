@@ -8,10 +8,10 @@ This directory contains exported analytical results and validation evidence. It 
 |---|---|---|
 | `01_Exploratory_Analysis/` | Phase 5.1 | 13 profiling CSV exports and manifest |
 | `02_Sporting_Performance/` | Phase 5.2 | Sporting KPI/coverage/reconciliation CSVs, charts, methodology and manifest |
-| `03_Player_Analytics/` | Phase 5.3 | Reserved; no standalone export archive supplied |
-| `04_Transfer_Analytics/` | Phase 5.4 | Reserved; no standalone export archive supplied |
-| `05_Financial_Analytics/` | Phase 5.5 | Reserved; no standalone export archive supplied |
-| `06_Strategic_Analysis/` | Phase 5.6 | Reserved; no standalone export archive supplied |
+| `03_Player_Analytics/` | Phase 5.3 | CSV tables extracted from cached notebook outputs |
+| `04_Transfer_Analytics/` | Phase 5.4 | CSV tables extracted from cached notebook outputs |
+| `05_Financial_Analytics/` | Phase 5.5 | CSV tables extracted from cached notebook outputs |
+| `06_Strategic_Analysis/` | Phase 5.6 | CSV tables extracted from cached notebook outputs |
 | `07_Database_Validation/` | Phases 4.11–4.16 | Audit reports, validation outputs, reconciliation evidence and selected remediation audit artefacts |
 
 ## Important phase chronology
@@ -35,6 +35,14 @@ Do not combine or overwrite these phase snapshots. Use the Phase 4.16 release as
 
 ## Reproducibility
 
-The Phase 5.1 and Phase 5.2 exports were supplied as output ZIP archives and are included as exported. This package does not rerun notebooks or query Neon. For Phases 5.3–5.6, standalone export archives were not included in the supplied files, so those folders contain explanatory READMEs rather than fabricated outputs.
+The Phase 5.1 and Phase 5.2 exports were supplied as output ZIP archives and are included as exported. This package does not rerun notebooks or query Neon. For Phases 5.3–5.6, CSV tables were extracted from cached DataFrame outputs embedded in the supplied notebooks. These are saved notebook snapshots, not fresh database extracts.
 
 For database validation, distinguish offline package checks and historical audit evidence from a successful execution against the live Neon database. The presence of validation SQL or a validation report does not by itself prove the current live database state.
+
+
+## Phase 5.3–5.6 cached output extraction
+
+- `Player_Analytics/`: 48 CSV tables extracted from cached notebook display outputs.
+- `Transfer_Analytics/`: 18 CSV tables extracted from cached notebook display outputs.
+- `Financial_Analytics/`: 20 CSV tables extracted from cached notebook display outputs.
+- `Strategic_Analysis/`: 23 CSV tables extracted from cached notebook display outputs.

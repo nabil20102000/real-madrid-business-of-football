@@ -1,0 +1,4 @@
+Unnamed: 0,table_name,total_records
+0,raw.real_madrid_financials,204
+1,core.fact_financials,204
+2,core.v_financial_metrics,204

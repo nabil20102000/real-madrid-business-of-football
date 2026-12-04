@@ -1,0 +1,19 @@
+Unnamed: 0,table_schema,table_name,table_type,relevant_column_count,relevant_columns
+0,audit,data_dictionary,BASE TABLE,2,"distinct_non_null_values (text), sample_values..."
+1,audit,source_register,BASE TABLE,1,source_url_scope (text)
+2,audit,trophy_official_validation,BASE TABLE,1,reference_scope (text)
+3,core,fact_financials,BASE TABLE,9,"reporting_period (text), metric_name (text), s..."
+4,core,fact_matches,BASE TABLE,2,"source_reference_scope (text), source_url_scop..."
+5,core,fact_player_competition_stats,BASE TABLE,1,competition_scope (text)
+6,core,fact_player_season_stats,BASE TABLE,1,competition_scope (text)
+7,core,fact_transfers,BASE TABLE,3,"fee_currency (text), market_value_eur (text), ..."
+8,core,v_financial_metrics,VIEW,8,"reporting_period (text), metric_name (text), s..."
+9,core,v_player_season_summary,VIEW,1,competition_scope (text)
+10,raw,data_dictionary,BASE TABLE,2,"distinct_non_null_values (text), sample_values..."
+11,raw,real_madrid_all_matches,BASE TABLE,2,"source_reference_scope (text), source_url_scop..."
+12,raw,real_madrid_financials,BASE TABLE,8,"reporting_period (text), metric_name (text), s..."
+13,raw,real_madrid_player_competition_stats,BASE TABLE,1,competition_scope (text)
+14,raw,real_madrid_player_season_stats,BASE TABLE,1,competition_scope (text)
+15,raw,real_madrid_transfers,BASE TABLE,3,"fee_currency (text), market_value_eur (text), ..."
+16,raw,source_register,BASE TABLE,1,source_url_scope (text)
+17,raw,trophy_official_validation,BASE TABLE,1,reference_scope (text)

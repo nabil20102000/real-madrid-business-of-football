@@ -1,0 +1,2 @@
+Unnamed: 0,raw_records,fact_records,unique_transfer_ids,duplicate_transfer_id_groups,missing_transfer_ids,missing_player_ids,missing_seasons,classified_records,same_season_id_matches,same_season_key_matches,other_season_matches,no_player_season_matches,raw_fact_key_mismatches
+0,214,214,214,0,0,0,0,214,60,0,95,59,0

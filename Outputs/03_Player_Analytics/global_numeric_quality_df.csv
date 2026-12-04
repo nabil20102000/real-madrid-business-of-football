@@ -1,0 +1,20 @@
+Unnamed: 0,field_name,total_values,missing_values,invalid_numeric_values,negative_values
+0,age,386,0,0,0
+1,appearances,386,0,0,0
+2,assists,386,63,0,0
+3,assists_per90,386,63,0,0
+4,goal_contributions,386,63,0,0
+5,goal_contributions_minus_penalties_per90,386,63,0,0
+6,goal_contributions_per90,386,63,0,0
+7,goals,386,63,0,0
+8,goals_per90,386,63,0,0
+9,minutes,386,63,0,0
+10,nineties,386,63,0,0
+11,non_penalty_goals,386,63,0,0
+12,non_penalty_goals_per90,386,63,0,0
+13,penalties_attempted,386,63,0,0
+14,penalties_scored,386,63,0,0
+15,red_cards,386,63,0,0
+16,source_row,386,0,0,0
+17,starts,386,0,0,0
+18,yellow_cards,386,63,0,0

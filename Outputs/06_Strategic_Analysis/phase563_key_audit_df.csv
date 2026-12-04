@@ -1,0 +1,10 @@
+Unnamed: 0,table_name,candidate_key,total_records,missing_key_records,eligible_records,distinct_keys,duplicate_key_groups,records_in_duplicate_groups
+0,fact_financials,+ .join(key_cols) +,204,0,204,204,0,0.0
+1,fact_match_team_stats,+ .join(key_cols) +,631,0,631,631,0,0.0
+2,fact_matches,+ .join(key_cols) +,631,0,631,631,0,0.0
+3,fact_player_competition_stats,+ .join(key_cols) +,343,0,343,343,0,0.0
+4,fact_player_match_stats,+ .join(key_cols) +,0,0,0,0,0,0.0
+5,fact_player_season_stats,+ .join(key_cols) +,386,0,386,386,0,0.0
+6,fact_transfers,+ .join(key_cols) +,214,0,214,214,0,0.0
+7,v_financial_metrics,+ .join(key_cols) +,204,0,204,204,0,0.0
+8,v_player_season_summary,+ .join(key_cols) +,386,0,386,386,0,0.0

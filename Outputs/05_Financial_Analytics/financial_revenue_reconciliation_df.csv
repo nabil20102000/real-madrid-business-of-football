@@ -1,0 +1,12 @@
+Unnamed: 0,reporting_period,segment,entity_scope,data_type,broadcasting_revenue,international_friendly_revenue,marketing_revenue,stadium_membership_revenue,reported_revenue_total,available_components,calculated_revenue_total,revenue_difference,reconciliation_status
+0,2015-16,,Club standalone,Actual,167.577,86.039,212.364,153.73,619.71,4,619.71,0.0,RECONCILED
+1,2016-17,,Club standalone,Actual,165.299,85.858,254.138,166.569,671.864,4,671.864,0.0,RECONCILED
+2,2017-18,,Club standalone,Actual,178.413,100.2,295.203,174.226,748.042,4,748.042,0.0,RECONCILED
+3,2018-19,,Club standalone,Actual,172.991,113.593,295.172,173.372,755.128,4,755.128,0.0,RECONCILED
+4,2019-20,,Club standalone,Actual,148.57,105.574,312.105,126.297,692.546,4,692.546,0.0,RECONCILED
+5,2020-21,,Club standalone,Actual,207.709,116.163,314.226,10.257,648.355,4,648.355,0.0,RECONCILED
+6,2021-22,,Consolidated group,Actual,178.94,139.492,290.14,104.303,712.875,4,712.875,0.0,RECONCILED
+7,2022-23,,Consolidated group,Actual,186.813,136.03,329.812,151.843,804.498,4,804.498,0.0,RECONCILED
+8,2023-24,,Consolidated group,Actual,179.257,150.784,406.629,306.97,1043.64,4,1043.64,0.0,RECONCILED
+9,2024-25,,Consolidated group,Actual,162.086,189.566,481.164,326.092,1158.908,4,1158.908,0.0,RECONCILED
+10,2025-26,,Consolidated group,Budget,164.39,141.645,539.68,402.453,,4,1248.168,,NO REPORTED TOTAL

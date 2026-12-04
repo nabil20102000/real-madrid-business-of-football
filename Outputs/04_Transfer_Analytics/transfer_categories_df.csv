@@ -1,0 +1,18 @@
+Unnamed: 0,field_name,field_value,records
+0,direction,Outgoing,132
+1,direction,Incoming,82
+2,fee_currency,[NULL/BLANK],111
+3,fee_currency,EUR,103
+4,fee_status,Reported transfer fee,76
+5,fee_status,No fee shown,51
+6,fee_status,No fee shown; internal promotion,27
+7,fee_status,Free transfer,27
+8,fee_status,Reported loan fee,20
+9,fee_status,End of loan; no fee shown,13
+10,transfer_type,Permanent,76
+11,transfer_type,Loan,68
+12,transfer_type,Free,27
+13,transfer_type,Internal promotion,27
+14,transfer_type,Loan return,13
+15,transfer_type,Released,2
+16,transfer_type,Retired,1

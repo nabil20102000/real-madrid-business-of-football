@@ -1,0 +1,7 @@
+Unnamed: 0,entity_scope,data_type,currency,original_unit,total_records,reporting_periods,unique_metrics
+0,Club standalone,Actual,EUR,EUR_million,23,6,4
+1,Club standalone,Actual,EUR,EUR_thousand,78,6,13
+2,Club/Group summary; metric-specific perimeter,Actual announcement,EUR,EUR_million,7,1,7
+3,Consolidated group,Actual,EUR,EUR_million,15,4,4
+4,Consolidated group,Actual,EUR,EUR_thousand,52,4,13
+5,Consolidated group,Budget,EUR,EUR_thousand,29,1,24
