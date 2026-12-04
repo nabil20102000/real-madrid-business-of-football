@@ -1,35 +1,46 @@
-# DATA SOURCES AND COVERAGE
+# Data Sources and Coverage
 
-This document records the external sources considered for the Real Madrid business and sporting performance project.
+This document distinguishes source families used in the delivered project from sources that were considered during early planning. Presence in the initial research plan does not imply that a source populated the final master datasets.
 
-| Source | Intended Use | Initial Assessment |
+## 1. Sources represented in the delivered data
+
+| Source | Project use | Coverage / qualification |
 |---|---|---|
-| OpenFootball | Historical La Liga fixtures and results | Primary historical results source |
-| Real Madrid official website | Annual accounts and financial reports | Primary financial source |
-| API-Football | Fixtures, events, lineups and player statistics | Coverage requires API audit |
-| football-data.org | Fixture and results cross-check | Secondary verification source |
-| FBref | Player and team statistical cross-checks | Manual use subject to data-use policy |
-| StatsBomb Open Data | Event-level tactical analysis | Selected competition coverage only |
-| Transfermarkt | Transfer history and market-value cross-checks | Manual use only; automated scraping excluded |
+| FBref / Sports Reference | Team match logs, player season statistics and supported player competition statistics | Coverage varies by competition and season; team match logs are not player-match data. |
+| Transfermarkt | Transfer transaction overview and reported fee information | Exact dates and numeric fees are incomplete; market values are not populated consistently. |
+| Real Madrid official website and financial reports | Annual management reports, financial statements, budgets and official financial announcements | Preserve reporting period, standalone/consolidated scope, metric, segment and actual/budget/announcement type. |
+| Official competition / league records | Validation and contextual checks for standings and trophy records | Consult the validation fields and source register before treating derived records as verified. |
+| Project-generated crosswalks and audits | Player identity resolution and source reconciliation | IDs are provisional name-derived keys, not official external identifiers. |
 
-## Source Links
+## 2. Sources considered during initial planning
 
-- OpenFootball: https://github.com/openfootball/espana
-- Real Madrid financial archive: https://www.realmadrid.com/en-US/about-real-madrid/the-club/transparency/management-reports-financial-statements-archive
-- API-Football documentation: https://www.api-football.com/documentation-v3
-- API-Football coverage: https://www.api-football.com/coverage/
-- football-data.org: https://www.football-data.org/
+The following sources appeared in the initial source plan. Their inclusion here records project research context, not proof that they were used to populate the final Phase 4.16 master CSVs.
+
+| Source | Initial intended use | Status in this project documentation |
+|---|---|---|
+| OpenFootball | Historical Spanish fixtures/results | Considered during planning; do not assume it is the source of every final match record. |
+| API-Football | Fixtures, events, lineups and player statistics | Coverage was to be audited; not identified as a primary source in the Phase 4.16 master release documentation. |
+| football-data.org | Fixture/result cross-check | Considered as a secondary verification source. |
+| StatsBomb Open Data | Event-level tactical analysis | Selected competition coverage only; not a populated primary master dataset in the Phase 4.16 inventory. |
+
+## 3. Source links
+
 - FBref: https://fbref.com/
-- StatsBomb Open Data: https://github.com/hudl/open-data
 - Transfermarkt: https://www.transfermarkt.com/
+- Real Madrid management reports and financial statements archive: https://www.realmadrid.com/en-US/about-real-madrid/the-club/transparency/management-reports-financial-statements-archive
+- OpenFootball: https://github.com/openfootball/espana
+- API-Football documentation: https://www.api-football.com/documentation-v3
+- football-data.org: https://www.football-data.org/
+- StatsBomb Open Data: https://github.com/statsbomb/open-data
 
-## Data Collection Principles
+## 4. Data collection and governance principles
 
-1. Record the source and retrieval date for every dataset.
-2. Preserve original files before transformation.
-3. Validate match counts, dates, duplicate records and missing values.
-4. Distinguish reported values from estimates.
-5. Respect licensing, terms of use and API restrictions.
-6. Document incomplete coverage and unresolved discrepancies.
+1. Preserve original source files before transformation.
+2. Record source URL, retrieval date, source file and licence/terms where available.
+3. Validate schema, row counts, duplicate keys, date ranges and missingness.
+4. Distinguish reported values, estimates, budgets and actuals.
+5. Retain original financial units and reporting scope.
+6. Respect provider terms, licensing and access restrictions.
+7. Document incomplete coverage and unresolved discrepancies.
 
-**Important:** Inclusion in this register does not mean that a source has been fully audited or that all requested seasons and statistical fields are available.
+For source-level provenance, use `Data_Governance/Source_Register.csv` as the operational register and this document as the human-readable overview.

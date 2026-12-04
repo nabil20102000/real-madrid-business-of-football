@@ -1,26 +1,37 @@
-# Python
+# Python bytecode and environments
 __pycache__/
 *.py[cod]
+.venv/
 venv/
-.env
+env/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# API credentials
+# Secrets and local configuration
 .env
+.env.*
+!.env.example
 secrets.json
 credentials.json
 
-# Raw and external datasets
+# Raw and external datasets (retain folder placeholders)
 Data/Raw/**
 !Data/Raw/.gitkeep
-
 Data/External/**
 !Data/External/.gitkeep
 
-# Temporary files
+# Temporary files and logs
 *.tmp
 *.log
 .DS_Store
 Thumbs.db
+
+# Power BI local/cache/backup artefacts
+**/.pbi/
+*.pbix.autorecovery
+*.tmp
+
+# Editor / OS files
+.vscode/
+.idea/

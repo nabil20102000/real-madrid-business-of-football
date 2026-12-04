@@ -1,181 +1,77 @@
-# Data Dictionary
-## Real Madrid: The Business of Football
+# Real Madrid — The Business of Football
 
-### 1. Project Overview
+An end-to-end football business intelligence project examining Real Madrid's sporting performance, player output, transfer activity and financial context across the 2015–16 baseline and the main 2016–17 to 2025–26 analysis period.
 
-This document defines the datasets, fields, data types, and business meanings used in the Real Madrid Football Analytics project.
+## Project overview
 
-**Project period:**
-- Baseline season: 2015–16
-- Main analysis period: 2016–17 to 2025–26
+The project brings together source-data preparation, data governance, PostgreSQL modelling, Python analysis and an interactive Power BI report. Its purpose is to build a traceable analytical foundation and communicate findings while making data coverage and limitations explicit.
 
-**Scope:** Real Madrid men's first team, including sporting performance, financial performance, player statistics, transfers, and investment analysis.
+## Technology stack
 
-The dictionary will be updated as datasets are collected, validated, and integrated.
+- **Python / Jupyter:** ingestion, profiling, data preparation, validation and domain analysis.
+- **Neon PostgreSQL:** hosted PostgreSQL database with `raw`, `core` and `audit` schemas.
+- **SQL:** schema creation, controlled loading, validation and analytical views.
+- **Power BI:** semantic modelling, measures and interactive reporting.
 
----
+## Project architecture
 
-### 2. Dataset Categories
+Source files → Python ingestion and preparation → governed master datasets → Neon PostgreSQL (`raw` / `core` / `audit`) → Power BI and analytical reports.
 
-| Dataset | Description | Primary Source |
-|---|---|---|
-| Match Results | Match dates, opponents, scores and results | OpenFootball |
-| League Performance | League position, points, wins, draws and losses | OpenFootball / football-data.org |
-| Player Statistics | Appearances, minutes, goals and assists | API-Football / FBref |
-| Team Statistics | Goals, shots, possession and other team metrics | API-Football |
-| Transfer Records | Player transfers, fees and transfer dates | Transfermarkt (manual verification) |
-| Financial Records | Revenue, expenses, profit and financial indicators | Real Madrid official financial reports |
-| Competition Records | Competition participation and trophies | Official competition sources |
-| API Coverage | Availability, completeness and freshness of API data | API-Football |
+See [`Assets/Diagrams/Project_Architecture.png`](Assets/Diagrams/Project_Architecture.png) and [`Assets/Diagrams/Data_Pipeline.png`](Assets/Diagrams/Data_Pipeline.png).
 
----
+## Power BI dashboard
 
-### 3. Match Results Dataset
+The repository's `Assets/Screenshots/Power_BI/` directory contains screenshots of the current report pages:
 
-| Field | Description | Data Type |
-|---|---|---|
-| match_id | Unique match identifier | String |
-| season | Football season, e.g. 2024–25 | String |
-| competition | Competition name | String |
-| match_date | Date of the match | Date |
-| home_team | Home team name | String |
-| away_team | Away team name | String |
-| home_goals | Goals scored by home team | Integer |
-| away_goals | Goals scored by away team | Integer |
-| match_result | Win, draw or loss from Real Madrid's perspective | String |
-| venue | Match venue, if available | String |
-| match_status | Completed, postponed or other status | String |
-| source | Original data provider | String |
+- Club Overview
+- Player Analytics
+- Sporting Performance
+- Transfer Analytics
+- Financial Analytics
 
-### 4. League Performance Dataset
+The editable Power BI project and packaged report are maintained separately in `PowerBI/`.
 
-| Field | Description | Data Type |
-|---|---|---|
-| season | Football season | String |
-| competition | League name | String |
-| position | Final league position | Integer |
-| matches_played | Total matches played | Integer |
-| wins | Total wins | Integer |
-| draws | Total draws | Integer |
-| losses | Total losses | Integer |
-| goals_for | Total goals scored | Integer |
-| goals_against | Total goals conceded | Integer |
-| goal_difference | Goals for minus goals against | Integer |
-| points | Total league points | Integer |
+## Repository guide
 
-### 5. Player Statistics Dataset
-
-| Field | Description | Data Type |
-|---|---|---|
-| player_id | Unique player identifier | String |
-| player_name | Player's full name | String |
-| season | Football season | String |
-| competition | Competition name | String |
-| position | Player's playing position | String |
-| appearances | Number of appearances | Integer |
-| starts | Number of starting appearances | Integer |
-| minutes_played | Total minutes played | Integer |
-| goals | Goals scored | Integer |
-| assists | Assists recorded | Integer |
-| yellow_cards | Yellow cards received | Integer |
-| red_cards | Red cards received | Integer |
-| shots | Total shots, if available | Integer |
-| shots_on_target | Shots on target, if available | Integer |
-| source | Original data provider | String |
-
-### 6. Transfer Dataset
-
-| Field | Description | Data Type |
-|---|---|---|
-| transfer_id | Unique transfer identifier | String |
-| player_id | Player identifier | String |
-| player_name | Player's name | String |
-| transfer_date | Date of transfer | Date |
-| season | Relevant football season | String |
-| transfer_type | Incoming, outgoing, loan or return | String |
-| previous_club | Previous club | String |
-| new_club | New club | String |
-| transfer_fee | Reported transfer fee | Decimal |
-| fee_currency | Currency of reported fee | String |
-| fee_status | Confirmed, reported, undisclosed, free, loan or unknown | String |
-| market_value | Estimated market value, if available | Decimal |
-| source | Original data provider | String |
-
-**Important:** Transfer fees, estimated market values, and accounting amortisation are separate financial concepts. They must not be treated as interchangeable.
-
-### 7. Financial Dataset
-
-| Field | Description | Data Type |
-|---|---|---|
-| financial_id | Unique financial record identifier | String |
-| reporting_period | Financial reporting period | String |
-| season | Related football season, where applicable | String |
-| metric_name | Financial indicator name | String |
-| metric_category | Revenue, expense, profit, debt or investment | String |
-| amount | Reported financial amount | Decimal |
-| currency | Original reporting currency | String |
-| unit | EUR, EUR thousands or EUR millions | String |
-| entity_scope | Football section, club total or consolidated group | String |
-| source_document | Name of financial report | String |
-| source_page | Page containing the reported figure | Integer |
-| notes | Additional scope or methodology notes | String |
-
-### 8. API Coverage Dataset
-
-| Field | Description | Data Type |
-|---|---|---|
-| provider | API provider name | String |
-| competition | Competition name | String |
-| season | Requested season | String |
-| endpoint | API endpoint tested | String |
-| coverage_available | Whether the provider reports coverage | Boolean |
-| records_returned | Number of records returned | Integer |
-| audit_date | Date of coverage audit | Date |
-| limitations | Missing data or known limitations | String |
-
-### 9. Calculated KPIs
-
-| KPI | Calculation |
+| Directory / file | Contents |
 |---|---|
-| Revenue Growth (%) | ((Current Revenue - Previous Revenue) / Previous Revenue) × 100 |
-| Net Profit Margin (%) | (Net Profit / Revenue) × 100 |
-| Personnel Expense Ratio (%) | (Personnel Expenses / Revenue) × 100 |
-| Transfer Net Spend | Transfer Spending - Transfer Income |
-| Points Per Match | League Points / League Matches Played |
-| Goals Per Match | Goals Scored / Matches Played |
-| Goal Difference | Goals Scored - Goals Conceded |
-| Goals Per 90 | (Player Goals / Minutes Played) × 90 |
-| Assists Per 90 | (Player Assists / Minutes Played) × 90 |
-| Goal Contributions Per 90 | ((Goals + Assists) / Minutes Played) × 90 |
-| Shot Conversion (%) | (Goals / Total Shots) × 100 |
+| `Assets/` | Project banner, architecture diagrams and genuine dashboard screenshots |
+| `Data/` | Raw source files and cleaned/master datasets, separated by stage |
+| `Data_Governance/` | Dataset inventory, source register, data quality log and cleaning documentation |
+| `Python/` | Jupyter notebooks and corresponding Python source exports |
+| `SQL/` | PostgreSQL/Neon schema, loading, validation and analytical-view scripts |
+| `PowerBI/` | Power BI Project (PBIP), semantic model and PBIX package |
+| `Reports/` | Technical, analytical, strategic and final project reports |
+| `LICENSE` | MIT License |
+| `requirements.txt` | Python package dependencies |
 
-KPIs will only be calculated when the required source fields are available and validated. Cup competitions will not use league points-per-match calculations.
+## Data scope and interpretation
 
----
+- 2015–16 is treated as the baseline season; the principal analysis period is 2016–17 to 2025–26.
+- The master release used for the Phase 4.16 database design is documented in `README_Master_Datasets.md`.
+- Player-match statistics are not available in the master release; the player-match table is an empty schema/template.
+- Player IDs are provisional name-derived keys, not official external identifiers.
+- Transfer fees and dates are incomplete; missing or undisclosed fees must not be interpreted as zero.
+- Financial reporting changes from standalone club reporting through 2020–21 to consolidated group reporting from 2021–22. Budgets and reported actuals must remain distinct.
+- Detailed team match-log coverage is not complete for every match; result-only rows must not be presented as detailed performance statistics.
 
-### 10. Data Quality and Validation Rules
+## Reproducibility and security
 
-1. Each match must have a unique identifier or a validated composite key.
-2. Match dates must follow a consistent date format.
-3. Scores must be numeric and non-negative.
-4. Duplicate match records must be investigated.
-5. Player statistics must be linked to the correct player, season and competition.
-6. Transfer fees must retain their original currency and reporting status.
-7. Financial records must retain their original reporting unit and entity scope.
-8. Missing values must not automatically be replaced with zero.
-9. API coverage indicators must not be interpreted as proof of complete data.
-10. Every dataset must retain source and retrieval information.
+1. Review the relevant folder README before running scripts or notebooks.
+2. Keep original source files unchanged in `Data/Raw/`.
+3. Use the Phase 4.16 SQL scripts only with an understanding of their load/reset effects.
+4. Store Neon credentials and other secrets in local environment variables or a local `.env` file that is excluded from Git.
+5. Do not commit database passwords, API keys, private connection strings or sensitive credentials.
+6. Treat the published row counts as release-specific; validate the actual files/database before reproducing results.
 
-### 11. Important Limitations
+## Documentation
 
-- Individual player salaries will not be invented or estimated from aggregate personnel expenses.
-- Transfermarkt market values are estimates, not actual transfer fees.
-- Financial reporting periods may not align exactly with football seasons.
-- Historical player and match statistics may have incomplete coverage.
-- Correlation between financial investment and sporting success does not establish causation.
+- [Master dataset inventory and interpretation](README_Master_Datasets.md)
+- [Data dictionary](Data-Dictionary.md)
+- [Data sources and coverage](Data-Sources.md)
+- [Python and Power BI implementation report](Reports/Technical/Python_and_Power_BI_Implementation_Report.md)
+- [Data governance documentation](Data_Governance/README.md)
 
-### 12. Document Maintenance
+## License
 
-This dictionary will be updated as new datasets, fields, sources and analytical requirements are introduced.
-
-**Document status:** Initial version — subject to revision following data collection and validation.
+This repository is distributed under the MIT License. See [`LICENSE`](LICENSE). Third-party data remains subject to the terms and licences of its respective providers.
