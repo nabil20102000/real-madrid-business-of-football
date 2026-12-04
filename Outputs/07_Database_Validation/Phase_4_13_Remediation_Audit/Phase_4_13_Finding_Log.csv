@@ -1,0 +1,9 @@
+﻿finding_id,priority,finding,status,resolution_or_evidence
+F413-01,High,UCL opponent display labels,Resolved in derivative,133/133 UCL opponent labels had a leading country code; removed prefix and preserved raw label + match_id.
+F413-02,High,Copa del Rey six-goal difference,Resolved,Six opponent own goals identified from goal logs/official reports; player goals remain unchanged.
+F413-03,High,Repeated competition-stat header rows,Resolved in harmonized output,Two rows named Player/Pos excluded from analytical output; retained in an audit-only exclusion file.
+F413-04,Medium,Missing Copa del Rey competition edition,Resolved in derivative,29 rows in 2025-26 assigned edition 2025 using the season-start-year convention already present in other Copa seasons.
+F413-05,Medium,Competition-stat schema not harmonized,Resolved in harmonized output,343 player-competition rows mapped into a shared metric schema; missing source metrics remain null.
+F413-06,Medium,Match source URLs missing,Partially resolved,Six source-family landing URLs and one official match retrospective added as explicit references; source_url remains blank where a match-specific URL was not preserved.
+F413-07,Low,Spanish Super Cup 2017 venue/source metadata,Resolved in derivative,Camp Nou and Santiago Bernabéu confirmed by Real Madrid official retrospective and added to clean match copy.
+F413-08,Documented,No player-match statistics,Documented limitation,No individual player-by-match statistics were supplied; no values inferred from team match logs or aggregates.

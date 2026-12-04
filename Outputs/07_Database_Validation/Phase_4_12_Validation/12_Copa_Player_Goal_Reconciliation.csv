@@ -1,0 +1,12 @@
+﻿season,team_match_goals,player_competition_goals,player_goal_shortfall,status,note
+2015-16,3.0,3.0,0.0,PASS,No difference
+2016-17,22.0,20.0,2.0,UNRESOLVED_DIFFERENCE,Player goal sum is lower than team match total; scorer/own-goal evidence not present in supplied source
+2017-18,11.0,11.0,0.0,PASS,No difference
+2018-19,21.0,21.0,0.0,PASS,No difference
+2019-20,10.0,9.0,1.0,UNRESOLVED_DIFFERENCE,Player goal sum is lower than team match total; scorer/own-goal evidence not present in supplied source
+2020-21,1.0,1.0,0.0,PASS,No difference
+2021-22,5.0,4.0,1.0,UNRESOLVED_DIFFERENCE,Player goal sum is lower than team match total; scorer/own-goal evidence not present in supplied source
+2022-23,13.0,13.0,0.0,PASS,No difference
+2023-24,5.0,4.0,1.0,UNRESOLVED_DIFFERENCE,Player goal sum is lower than team match total; scorer/own-goal evidence not present in supplied source
+2024-25,20.0,20.0,0.0,PASS,No difference
+2025-26,5.0,4.0,1.0,UNRESOLVED_DIFFERENCE,Player goal sum is lower than team match total; scorer/own-goal evidence not present in supplied source

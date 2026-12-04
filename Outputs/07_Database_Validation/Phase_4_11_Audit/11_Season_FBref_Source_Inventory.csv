@@ -1,0 +1,12 @@
+﻿season,source_file,extraction_method,source_rows_before_aggregate_filter,player_rows_after_aggregate_filter,unique_player_keys,duplicate_player_keys,blank_player_keys,missing_MP,missing_Min
+2015-16,sportsref_download stats 15-16.xls,HTML table parsed from FBref .xls export,29,29,29,0,0,0,3
+2016-17,sportsref_download stats 16-17.xls,HTML table parsed from FBref .xls export,28,28,28,0,0,0,1
+2017-18,sportsref_download stats 17-18.xls,HTML table parsed from FBref .xls export,32,32,32,0,0,0,3
+2018-19,sportsref_download stats 18-19.xls,HTML table parsed from FBref .xls export,36,36,36,0,0,0,6
+2019-20,sportsref_download stats 19-20.xls,HTML table parsed from FBref .xls export,32,32,32,0,0,0,6
+2020-21,sportsref_download stats 20-21.xls,HTML table parsed from FBref .xls export,37,37,37,0,0,0,6
+2021-22,sportsref_download stats 21-22.xls,HTML table parsed from FBref .xls export,36,36,36,0,0,0,5
+2022-23,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv,Corrected replacement CSV; archive workbook excluded as known incomplete extract,36,36,36,0,0,0,9
+2023-24,sportsref_download stats 23-24.xls,HTML table parsed from FBref .xls export,38,38,38,0,0,0,9
+2024-25,sportsref_download stats 24-25.xls,HTML table parsed from FBref .xls export,38,38,38,0,0,0,7
+2025-26,sportsref_download stats 25-26.xls,HTML table parsed from FBref .xls export,44,44,44,0,0,0,8

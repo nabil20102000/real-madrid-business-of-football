@@ -1,0 +1,15 @@
+﻿check,observed,expected,status,notes
+Match master row count,630,630,PASS,No source match rows added or removed.
+Unique match IDs,630,630,PASS,Stable identifiers preserved.
+Match IDs changed,0,0,PASS,Opponent display normalization does not alter IDs.
+UCL opponent labels cleaned,133,133,PASS,Remaining original country-code tokens at label start: 0; two-letter club prefix 'RB' is not treated as a country code.
+Spanish Super Cup 2017 venues populated,2,2,PASS,Camp Nou and Santiago Bernabéu verified from official retrospective.
+Harmonized player-competition rows,343,343,PASS,Copa del Rey 290; FIFA Club World Cup 53.
+Header artifacts excluded,2,2,PASS,Excluded from harmonized output; preserved in separate audit file.
+Duplicate player-competition keys,0,0,PASS,Key = player candidate + season + competition + edition.
+Missing competition edition values,0,0,PASS,29 Copa del Rey 2025-26 rows assigned edition 2025.
+Zero-appearance rows retained,56,56,PASS,Zero appearances remain zero; missing performance metrics remain null.
+Zero-appearance rows with goals still null,56,56,PASS,No zero-fill applied to unavailable performance values.
+Verified opponent own-goal events,6,6,PASS,All six events link to a played match with matching Real Madrid score.
+Copa del Rey season goal reconciliations,11,11,PASS,Player goals + opponent own goals = team match goals in all seasons.
+Dataset-level source references populated,630,630,PASS,"Reference URL scope is explicitly dataset/competition-level, not match-specific."

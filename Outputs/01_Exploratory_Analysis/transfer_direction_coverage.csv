@@ -1,0 +1,12 @@
+direction,transfer_type,transfer_rows,fee_observed_rows,loan_fee_observed_rows
+Outgoing,Loan,65,0,17
+Outgoing,Permanent,40,40,0
+Incoming,Permanent,36,36,0
+Incoming,Internal promotion,27,0,0
+Outgoing,Free,23,23,0
+Incoming,Loan return,12,0,0
+Incoming,Free,4,4,0
+Incoming,Loan,3,0,3
+Outgoing,Released,2,0,0
+Outgoing,Loan return,1,0,0
+Outgoing,Retired,1,0,0

@@ -1,0 +1,5 @@
+possession_band,matches,wins,draws,losses,win_pct,average_possession_pct,average_goal_difference
+<40%,12,6,2,4,50.0,33.67,0.08
+40–49.9%,105,62,15,28,59.05,45.62,0.54
+50–59.9%,196,139,34,23,70.92,55.25,1.41
+60%+,285,190,49,46,66.67,65.91,1.28

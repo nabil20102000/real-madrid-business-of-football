@@ -1,0 +1,5 @@
+table_schema,table_type,object_count
+audit,BASE TABLE,11
+core,BASE TABLE,14
+core,VIEW,4
+raw,BASE TABLE,21

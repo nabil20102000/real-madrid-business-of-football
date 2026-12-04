@@ -1,0 +1,53 @@
+season,season_role,competition,competition_edition,played_matches,wins,draws,losses,goals_for,goals_against,goal_difference
+2015-16,Baseline,La Liga,[NULL],38,28,6,4,110.0,34.0,76.0
+2015-16,Baseline,UEFA Champions League,[NULL],13,9,3,1,28.0,6.0,22.0
+2015-16,Baseline,Copa del Rey,[NULL],1,1,0,0,3.0,1.0,2.0
+2016-17,Main,La Liga,[NULL],38,29,6,3,106.0,41.0,65.0
+2016-17,Main,UEFA Champions League,[NULL],13,9,3,1,36.0,18.0,18.0
+2016-17,Main,Copa del Rey,[NULL],6,3,2,1,22.0,9.0,13.0
+2016-17,Main,FIFA Club World Cup,2016,2,2,0,0,6.0,2.0,4.0
+2016-17,Main,UEFA Super Cup,2016,1,1,0,0,3.0,2.0,1.0
+2017-18,Main,La Liga,[NULL],38,22,10,6,94.0,44.0,50.0
+2017-18,Main,UEFA Champions League,[NULL],13,9,2,2,33.0,16.0,17.0
+2017-18,Main,Copa del Rey,[NULL],6,3,2,1,11.0,6.0,5.0
+2017-18,Main,FIFA Club World Cup,2017,2,2,0,0,3.0,1.0,2.0
+2017-18,Main,Spanish Super Cup,2017,2,2,0,0,5.0,1.0,4.0
+2017-18,Main,UEFA Super Cup,2017,1,1,0,0,2.0,1.0,1.0
+2018-19,Main,La Liga,[NULL],38,21,5,12,63.0,46.0,17.0
+2018-19,Main,Copa del Rey,[NULL],8,5,1,2,21.0,9.0,12.0
+2018-19,Main,UEFA Champions League,[NULL],8,5,0,3,15.0,10.0,5.0
+2018-19,Main,FIFA Club World Cup,2018,2,2,0,0,7.0,2.0,5.0
+2018-19,Main,UEFA Super Cup,2018,1,0,0,1,2.0,4.0,-2.0
+2019-20,Main,La Liga,[NULL],38,26,9,3,70.0,25.0,45.0
+2019-20,Main,UEFA Champions League,[NULL],8,3,2,3,16.0,12.0,4.0
+2019-20,Main,Copa del Rey,[NULL],3,2,0,1,10.0,5.0,5.0
+2019-20,Main,Spanish Super Cup,2019,2,1,1,0,3.0,1.0,2.0
+2020-21,Main,La Liga,[NULL],38,25,9,4,67.0,28.0,39.0
+2020-21,Main,UEFA Champions League,[NULL],12,6,3,3,19.0,14.0,5.0
+2020-21,Main,Copa del Rey,[NULL],1,0,0,1,1.0,2.0,-1.0
+2020-21,Main,Spanish Super Cup,2020,1,0,0,1,1.0,2.0,-1.0
+2021-22,Main,La Liga,[NULL],38,26,8,4,80.0,31.0,49.0
+2021-22,Main,UEFA Champions League,[NULL],13,9,0,4,29.0,14.0,15.0
+2021-22,Main,Copa del Rey,[NULL],3,2,0,1,5.0,3.0,2.0
+2021-22,Main,Spanish Super Cup,2021,2,2,0,0,5.0,2.0,3.0
+2022-23,Main,La Liga,[NULL],38,24,6,8,75.0,36.0,39.0
+2022-23,Main,UEFA Champions League,[NULL],12,8,2,2,26.0,13.0,13.0
+2022-23,Main,Copa del Rey,[NULL],6,5,0,1,13.0,5.0,8.0
+2022-23,Main,FIFA Club World Cup,2022,2,2,0,0,9.0,4.0,5.0
+2022-23,Main,Spanish Super Cup,2022,2,0,1,1,2.0,4.0,-2.0
+2022-23,Main,UEFA Super Cup,2022,1,1,0,0,2.0,0.0,2.0
+2023-24,Main,La Liga,[NULL],38,29,8,1,87.0,26.0,61.0
+2023-24,Main,UEFA Champions League,[NULL],13,9,4,0,28.0,15.0,13.0
+2023-24,Main,Copa del Rey,[NULL],2,1,0,1,5.0,5.0,0.0
+2023-24,Main,Spanish Super Cup,2023,2,2,0,0,9.0,4.0,5.0
+2024-25,Main,La Liga,[NULL],38,26,6,6,78.0,38.0,40.0
+2024-25,Main,UEFA Champions League,[NULL],14,8,0,6,29.0,22.0,7.0
+2024-25,Main,Copa del Rey,[NULL],6,4,1,1,20.0,11.0,9.0
+2024-25,Main,FIFA Club World Cup,2025,6,4,1,1,11.0,8.0,3.0
+2024-25,Main,Spanish Super Cup,2024,2,1,0,1,5.0,5.0,0.0
+2024-25,Main,FIFA Intercontinental Cup,2024,1,1,0,0,3.0,0.0,3.0
+2024-25,Main,UEFA Super Cup,2024,1,1,0,0,2.0,0.0,2.0
+2025-26,Main,La Liga,[NULL],38,27,5,6,77.0,35.0,42.0
+2025-26,Main,UEFA Champions League,[NULL],14,9,0,5,33.0,20.0,13.0
+2025-26,Main,Copa del Rey,[NULL],2,1,0,1,5.0,5.0,0.0
+2025-26,Main,Spanish Super Cup,2025,2,1,0,1,4.0,4.0,0.0

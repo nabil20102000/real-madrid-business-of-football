@@ -1,0 +1,2 @@
+transfer_rows,rows_with_transfer_date,rows_with_transfer_fee,rows_with_loan_fee,rows_with_market_value,rows_with_market_value_date,distinct_directions,distinct_transfer_types
+214,0,103,20,0,0,2,7

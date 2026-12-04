@@ -1,0 +1,946 @@
+﻿season,player_id,master_player_name,fbref_player_name,metric,master_value,fbref_value,difference_master_minus_fbref,tolerance,status,fbref_source_file
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,minutes,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,nineties,,,,0.051,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,assists,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,non_penalty_goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,penalties_scored,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,penalties_attempted,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,yellow_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,red_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,assists_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,minutes,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,nineties,,,,0.051,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,assists,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,goal_contributions,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,non_penalty_goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,penalties_scored,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,penalties_attempted,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,yellow_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,red_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,assists_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,goal_contributions_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,Carlos Dotor,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,minutes,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,nineties,,,,0.051,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,assists,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goal_contributions,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,non_penalty_goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,penalties_scored,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,penalties_attempted,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,yellow_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,red_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,assists_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goal_contributions_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,minutes,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,nineties,,,,0.051,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,assists,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goal_contributions,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,non_penalty_goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,penalties_scored,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,penalties_attempted,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,yellow_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,red_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,assists_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goal_contributions_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,minutes,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,nineties,,,,0.051,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,assists,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,goal_contributions,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,non_penalty_goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,penalties_scored,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,penalties_attempted,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,yellow_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,red_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,assists_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,goal_contributions_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-fran-gonzalez,Fran González,Fran González,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,minutes,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,nineties,,,,0.051,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,assists,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goal_contributions,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,non_penalty_goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,penalties_scored,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,penalties_attempted,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,yellow_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,red_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,assists_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goal_contributions_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,minutes,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,nineties,,,,0.051,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,assists,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,goal_contributions,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,non_penalty_goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,penalties_scored,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,penalties_attempted,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,yellow_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,red_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,assists_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,goal_contributions_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-nico-paz,Nico Paz,Nico Paz,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,minutes,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,nineties,,,,0.051,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,assists,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,goal_contributions,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,non_penalty_goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,penalties_scored,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,penalties_attempted,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,yellow_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,red_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,assists_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,goal_contributions_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,Vinicius Tobias,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,minutes,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,nineties,,,,0.051,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,assists,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,goal_contributions,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,non_penalty_goals,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,penalties_scored,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,penalties_attempted,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,yellow_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,red_cards,,,,1e-06,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,assists_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,goal_contributions_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2022-23,RMPLR-marvel,Marvel,Marvel,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,Real_Madrid_FBref_2022-23_Standard_Stats_Staging.csv
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-theo-zidane,Theo Zidane,Theo Zidane,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran-gonzalez,Fran González,Fran González,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-fran,Fran,Fran,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-mario-de-luis,Mario de Luis,Mario de Luis,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,Edgar Pujol,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,Jacobo Ramón,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 23-24.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,Victor Valdepeñas,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-mario-rivas,Mario Rivas,Mario Rivas,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-david-jimenez,David Jiménez,David Jiménez,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,Hugo de Llanos,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,Youssef Lekhedim,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 24-25.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-javier-navarro,Javier Navarro,Javier Navarro,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-joan-lozano,Joan Lozano,Joan Lozano,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,Pol Fortuny,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,Sergio Mestre,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,Jesus Fortea,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,Alvaro Gonzalez Pozo,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-lamini-fati,Lamini Fati,Lamini Fati,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2025-26,RMPLR-fran,Fran,Fran,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 25-26.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,Rubén Yáñez,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,José Carlos Lazo,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,Martin Ødegaard,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 15-16.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 16-17.xls
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,Achraf Hakimi,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 16-17.xls
+2017-18,RMPLR-moha,Moha,Moha,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-moha,Moha,Moha,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-manu-hernando,Manu Hernando,Manu Hernando,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2017-18,RMPLR-cristo-gonzalez,Cristo González,Cristo González,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 17-18.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,Kiko Casilla,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,Jaime Seoane,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,Andriy Lunin,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,Franchu Feuillassier,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2018-19,RMPLR-jaume-grau,Jaume Grau,Jaume Grau,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 18-19.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-javi-hernandez,Javi Hernández,Javi Hernández,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-altube,Altube,Altube,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-keylor-navas,Keylor Navas,Keylor Navas,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,Miguel Gutiérrez,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,Adrián de la Fuente,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 19-20.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-sergio-santos,Sergio Santos,Sergio Santos,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-altube,Altube,Altube,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,Lucas Cañizares,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,Pablo Ramon,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,Óscar Aranda,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2020-21,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 20-21.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-rafa-marin,Rafa Marín,Rafa Marín,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-luis-lopez,Luis López,Luis López,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,Toni Fuidias,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,Diego Piñeiro,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,minutes,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,nineties,,,,0.051,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,assists,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goal_contributions,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,non_penalty_goals,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,penalties_scored,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,penalties_attempted,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,yellow_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,red_cards,,,,1e-06,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,assists_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goal_contributions_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,non_penalty_goals_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,Álvaro Odriozola,goal_contributions_minus_penalties_per90,,,,0.011,BOTH_MISSING,sportsref_download stats 21-22.xls

@@ -1,0 +1,51 @@
+table_schema,table_name,table_type
+audit,data_dictionary,BASE TABLE
+audit,data_model_grain_map,BASE TABLE
+audit,data_quality_log,BASE TABLE
+audit,dataset_inventory,BASE TABLE
+audit,laliga_standings_official_validation,BASE TABLE
+audit,load_run,BASE TABLE
+audit,phase_4_14_validation_checks,BASE TABLE
+audit,phase_4_15_validation_checks,BASE TABLE
+audit,player_identity_audit,BASE TABLE
+audit,source_register,BASE TABLE
+audit,trophy_official_validation,BASE TABLE
+core,dim_competition,BASE TABLE
+core,dim_competition_edition,BASE TABLE
+core,dim_player,BASE TABLE
+core,dim_season,BASE TABLE
+core,fact_financials,BASE TABLE
+core,fact_laliga_standings,BASE TABLE
+core,fact_match_team_stats,BASE TABLE
+core,fact_matches,BASE TABLE
+core,fact_player_competition_stats,BASE TABLE
+core,fact_player_match_stats,BASE TABLE
+core,fact_player_season_stats,BASE TABLE
+core,fact_transfers,BASE TABLE
+core,fact_trophies,BASE TABLE
+core,player_name_alias_crosswalk,BASE TABLE
+core,v_financial_metrics,VIEW
+core,v_match_results,VIEW
+core,v_player_season_summary,VIEW
+core,v_trophy_register,VIEW
+raw,data_dictionary,BASE TABLE
+raw,data_model_grain_map,BASE TABLE
+raw,data_quality_log,BASE TABLE
+raw,dataset_inventory,BASE TABLE
+raw,la_liga_standings_official_validation,BASE TABLE
+raw,phase_4_14_validation_checks,BASE TABLE
+raw,phase_4_15_validation_checks,BASE TABLE
+raw,player_identity_audit,BASE TABLE
+raw,player_name_alias_crosswalk,BASE TABLE
+raw,real_madrid_all_matches,BASE TABLE
+raw,real_madrid_financials,BASE TABLE
+raw,real_madrid_la_liga_standings,BASE TABLE
+raw,real_madrid_match_team_stats,BASE TABLE
+raw,real_madrid_player_competition_stats,BASE TABLE
+raw,real_madrid_player_id_crosswalk,BASE TABLE
+raw,real_madrid_player_match_stats,BASE TABLE
+raw,real_madrid_player_season_stats,BASE TABLE
+raw,real_madrid_transfers,BASE TABLE
+raw,real_madrid_trophies,BASE TABLE
+raw,source_register,BASE TABLE
+raw,trophy_official_validation,BASE TABLE

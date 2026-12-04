@@ -1,0 +1,16 @@
+{
+  "archive_rows": 386,
+  "standalone_rows": 386,
+  "same_columns": true,
+  "same_season_player_keys": true,
+  "archive_player_id_non_null": 386,
+  "standalone_player_id_non_null": 0,
+  "archive_player_key_candidate_non_null": 386,
+  "standalone_player_key_candidate_non_null": 386,
+  "fields_with_differences": [
+    "player_id",
+    "player_key_candidate"
+  ],
+  "all_other_fields_equal": true,
+  "recommended_canonical_copy": "Updated master ZIP member; it contains populated player_id values and the canonical player_key_candidate values."
+}

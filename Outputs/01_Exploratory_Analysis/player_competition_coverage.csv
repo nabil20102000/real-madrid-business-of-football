@@ -1,0 +1,14 @@
+season,competition,competition_edition,player_competition_rows,distinct_player_candidates,appearances_sum,minutes_sum,goals_sum,assists_sum
+2015-16,Copa del Rey,2015,16,16,14.0,990.0,3.0,3.0
+2016-17,Copa del Rey,2016,27,27,84.0,5940.0,20.0,6.0
+2017-18,Copa del Rey,2017,29,29,82.0,5938.0,11.0,6.0
+2018-19,Copa del Rey,2018,33,33,112.0,7920.0,21.0,18.0
+2019-20,Copa del Rey,2019,22,22,42.0,2970.0,9.0,8.0
+2020-21,Copa del Rey,2020,19,19,15.0,1320.0,1.0,1.0
+2021-22,Copa del Rey,2021,29,29,46.0,3281.0,4.0,2.0
+2022-23,Copa del Rey,2022,31,31,88.0,6270.0,13.0,10.0
+2022-23,FIFA Club World Cup,2022,23,23,31.0,1980.0,9.0,5.0
+2023-24,Copa del Rey,2023,26,26,32.0,2310.0,4.0,2.0
+2024-25,Copa del Rey,2024,29,29,98.0,6929.0,20.0,17.0
+2024-25,FIFA Club World Cup,2025,30,30,94.0,5855.0,11.0,10.0
+2025-26,Copa del Rey,2025,29,29,31.0,1980.0,4.0,2.0

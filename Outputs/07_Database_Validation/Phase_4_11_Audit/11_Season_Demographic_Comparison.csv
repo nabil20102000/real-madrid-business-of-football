@@ -1,0 +1,1159 @@
+﻿season,player_id,player_name,field,master_value,fbref_value,status
+2022-23,RMPLR-vinicius-junior,Vinicius Júnior,nation,br BRA,br BRA,MATCH
+2022-23,RMPLR-vinicius-junior,Vinicius Júnior,position,FW,FW,MATCH
+2022-23,RMPLR-vinicius-junior,Vinicius Júnior,age,22,22,MATCH
+2022-23,RMPLR-thibaut-courtois,Thibaut Courtois,nation,be BEL,be BEL,MATCH
+2022-23,RMPLR-thibaut-courtois,Thibaut Courtois,position,GK,GK,MATCH
+2022-23,RMPLR-thibaut-courtois,Thibaut Courtois,age,30,30,MATCH
+2022-23,RMPLR-eder-militao,Éder Militão,nation,br BRA,br BRA,MATCH
+2022-23,RMPLR-eder-militao,Éder Militão,position,DF,DF,MATCH
+2022-23,RMPLR-eder-militao,Éder Militão,age,24,24,MATCH
+2022-23,RMPLR-federico-valverde,Federico Valverde,nation,uy URU,uy URU,MATCH
+2022-23,RMPLR-federico-valverde,Federico Valverde,position,"MF,FW","MF,FW",MATCH
+2022-23,RMPLR-federico-valverde,Federico Valverde,age,24,24,MATCH
+2022-23,RMPLR-rodrygo,Rodrygo,nation,br BRA,br BRA,MATCH
+2022-23,RMPLR-rodrygo,Rodrygo,position,FW,FW,MATCH
+2022-23,RMPLR-rodrygo,Rodrygo,age,21,21,MATCH
+2022-23,RMPLR-antonio-rudiger,Antonio Rüdiger,nation,de GER,de GER,MATCH
+2022-23,RMPLR-antonio-rudiger,Antonio Rüdiger,position,DF,DF,MATCH
+2022-23,RMPLR-antonio-rudiger,Antonio Rüdiger,age,29,29,MATCH
+2022-23,RMPLR-toni-kroos,Toni Kroos,nation,de GER,de GER,MATCH
+2022-23,RMPLR-toni-kroos,Toni Kroos,position,MF,MF,MATCH
+2022-23,RMPLR-toni-kroos,Toni Kroos,age,32,32,MATCH
+2022-23,RMPLR-karim-benzema,Karim Benzema,nation,fr FRA,fr FRA,MATCH
+2022-23,RMPLR-karim-benzema,Karim Benzema,position,FW,FW,MATCH
+2022-23,RMPLR-karim-benzema,Karim Benzema,age,34,34,MATCH
+2022-23,RMPLR-eduardo-camavinga,Eduardo Camavinga,nation,fr FRA,fr FRA,MATCH
+2022-23,RMPLR-eduardo-camavinga,Eduardo Camavinga,position,"MF,DF","MF,DF",MATCH
+2022-23,RMPLR-eduardo-camavinga,Eduardo Camavinga,age,19,19,MATCH
+2022-23,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2022-23,RMPLR-dani-carvajal,Dani Carvajal,age,30,30,MATCH
+2022-23,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2022-23,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2022-23,RMPLR-luka-modric,Luka Modrić,age,36,36,MATCH
+2022-23,RMPLR-david-alaba,David Alaba,nation,at AUT,at AUT,MATCH
+2022-23,RMPLR-david-alaba,David Alaba,position,DF,DF,MATCH
+2022-23,RMPLR-david-alaba,David Alaba,age,30,30,MATCH
+2022-23,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,nation,fr FRA,fr FRA,MATCH
+2022-23,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,position,MF,MF,MATCH
+2022-23,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,age,22,22,MATCH
+2022-23,RMPLR-nacho,Nacho,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-nacho,Nacho,position,DF,DF,MATCH
+2022-23,RMPLR-nacho,Nacho,age,32,32,MATCH
+2022-23,RMPLR-ferland-mendy,Ferland Mendy,nation,fr FRA,fr FRA,MATCH
+2022-23,RMPLR-ferland-mendy,Ferland Mendy,position,DF,DF,MATCH
+2022-23,RMPLR-ferland-mendy,Ferland Mendy,age,27,27,MATCH
+2022-23,RMPLR-marco-asensio,Marco Asensio,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-marco-asensio,Marco Asensio,position,FW,FW,MATCH
+2022-23,RMPLR-marco-asensio,Marco Asensio,age,26,26,MATCH
+2022-23,RMPLR-dani-ceballos,Dani Ceballos,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-dani-ceballos,Dani Ceballos,position,MF,MF,MATCH
+2022-23,RMPLR-dani-ceballos,Dani Ceballos,age,25,25,MATCH
+2022-23,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-lucas-vazquez,Lucas Vázquez,position,DF,DF,MATCH
+2022-23,RMPLR-lucas-vazquez,Lucas Vázquez,age,31,31,MATCH
+2022-23,RMPLR-andriy-lunin,Andriy Lunin,nation,ua UKR,ua UKR,MATCH
+2022-23,RMPLR-andriy-lunin,Andriy Lunin,position,GK,GK,MATCH
+2022-23,RMPLR-andriy-lunin,Andriy Lunin,age,23,23,MATCH
+2022-23,RMPLR-eden-hazard,Eden Hazard,nation,be BEL,be BEL,MATCH
+2022-23,RMPLR-eden-hazard,Eden Hazard,position,FW,FW,MATCH
+2022-23,RMPLR-eden-hazard,Eden Hazard,age,31,31,MATCH
+2022-23,RMPLR-mariano,Mariano,nation,do DOM,do DOM,MATCH
+2022-23,RMPLR-mariano,Mariano,position,FW,FW,MATCH
+2022-23,RMPLR-mariano,Mariano,age,28,28,MATCH
+2022-23,RMPLR-alvaro-rodriguez,Álvaro Rodríguez,nation,uy URU,uy URU,MATCH
+2022-23,RMPLR-alvaro-rodriguez,Álvaro Rodríguez,position,FW,FW,MATCH
+2022-23,RMPLR-alvaro-rodriguez,Álvaro Rodríguez,age,18,18,MATCH
+2022-23,RMPLR-casemiro,Casemiro,nation,br BRA,br BRA,MATCH
+2022-23,RMPLR-casemiro,Casemiro,position,"DF,MF","DF,MF",MATCH
+2022-23,RMPLR-casemiro,Casemiro,age,30,30,MATCH
+2022-23,RMPLR-alvaro-odriozola,Álvaro Odriozola,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-alvaro-odriozola,Álvaro Odriozola,position,DF,DF,MATCH
+2022-23,RMPLR-alvaro-odriozola,Álvaro Odriozola,age,26,26,MATCH
+2022-23,RMPLR-jesus-vallejo,Jesús Vallejo,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-jesus-vallejo,Jesús Vallejo,position,DF,DF,MATCH
+2022-23,RMPLR-jesus-vallejo,Jesús Vallejo,age,25,25,MATCH
+2022-23,RMPLR-sergio-arribas,Sergio Arribas,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-sergio-arribas,Sergio Arribas,position,MF,MF,MATCH
+2022-23,RMPLR-sergio-arribas,Sergio Arribas,age,20,20,MATCH
+2022-23,RMPLR-mario-martin,Mario Martín,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-mario-martin,Mario Martín,position,MF,MF,MATCH
+2022-23,RMPLR-mario-martin,Mario Martín,age,18,18,MATCH
+2022-23,RMPLR-luis-lopez,Luis López,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-luis-lopez,Luis López,position,GK,GK,MATCH
+2022-23,RMPLR-luis-lopez,Luis López,age,21,21,MATCH
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,position,MF,MF,MATCH
+2022-23,RMPLR-carlos-dotor,Carlos Dotor,age,21,21,MATCH
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,position,GK,GK,MATCH
+2022-23,RMPLR-lucas-canizares,Lucas Cañizares,age,20,20,MATCH
+2022-23,RMPLR-mario-de-luis,Mario de Luis,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-mario-de-luis,Mario de Luis,position,GK,GK,MATCH
+2022-23,RMPLR-mario-de-luis,Mario de Luis,age,20,20,MATCH
+2022-23,RMPLR-fran-gonzalez,Fran González,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-fran-gonzalez,Fran González,position,DF,DF,MATCH
+2022-23,RMPLR-fran-gonzalez,Fran González,age,23,23,MATCH
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,position,GK,GK,MATCH
+2022-23,RMPLR-diego-pineiro,Diego Piñeiro,age,18,18,MATCH
+2022-23,RMPLR-nico-paz,Nico Paz,nation,ar ARG,ar ARG,MATCH
+2022-23,RMPLR-nico-paz,Nico Paz,position,MF,MF,MATCH
+2022-23,RMPLR-nico-paz,Nico Paz,age,17,17,MATCH
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,nation,br BRA,br BRA,MATCH
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,position,DF,DF,MATCH
+2022-23,RMPLR-vinicius-tobias,Vinicius Tobias,age,18,18,MATCH
+2022-23,RMPLR-marvel,Marvel,nation,es ESP,es ESP,MATCH
+2022-23,RMPLR-marvel,Marvel,position,DF,DF,MATCH
+2022-23,RMPLR-marvel,Marvel,age,19,19,MATCH
+2023-24,RMPLR-federico-valverde,Federico Valverde,nation,uy URU,uy URU,MATCH
+2023-24,RMPLR-federico-valverde,Federico Valverde,position,MF,MF,MATCH
+2023-24,RMPLR-federico-valverde,Federico Valverde,age,25,25,MATCH
+2023-24,RMPLR-antonio-rudiger,Antonio Rüdiger,nation,de GER,de GER,MATCH
+2023-24,RMPLR-antonio-rudiger,Antonio Rüdiger,position,DF,DF,MATCH
+2023-24,RMPLR-antonio-rudiger,Antonio Rüdiger,age,30,30,MATCH
+2023-24,RMPLR-rodrygo,Rodrygo,nation,br BRA,br BRA,MATCH
+2023-24,RMPLR-rodrygo,Rodrygo,position,"FW,MF","FW,MF",MATCH
+2023-24,RMPLR-rodrygo,Rodrygo,age,22,22,MATCH
+2023-24,RMPLR-jude-bellingham,Jude Bellingham,nation,eng ENG,eng ENG,MATCH
+2023-24,RMPLR-jude-bellingham,Jude Bellingham,position,"MF,FW","MF,FW",MATCH
+2023-24,RMPLR-jude-bellingham,Jude Bellingham,age,20,20,MATCH
+2023-24,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2023-24,RMPLR-dani-carvajal,Dani Carvajal,age,31,31,MATCH
+2023-24,RMPLR-toni-kroos,Toni Kroos,nation,de GER,de GER,MATCH
+2023-24,RMPLR-toni-kroos,Toni Kroos,position,MF,MF,MATCH
+2023-24,RMPLR-toni-kroos,Toni Kroos,age,33,33,MATCH
+2023-24,RMPLR-nacho,Nacho,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-nacho,Nacho,position,DF,DF,MATCH
+2023-24,RMPLR-nacho,Nacho,age,33,33,MATCH
+2023-24,RMPLR-vinicius-junior,Vinicius Júnior,nation,br BRA,br BRA,MATCH
+2023-24,RMPLR-vinicius-junior,Vinicius Júnior,position,FW,FW,MATCH
+2023-24,RMPLR-vinicius-junior,Vinicius Júnior,age,23,23,MATCH
+2023-24,RMPLR-andriy-lunin,Andriy Lunin,nation,ua UKR,ua UKR,MATCH
+2023-24,RMPLR-andriy-lunin,Andriy Lunin,position,GK,GK,MATCH
+2023-24,RMPLR-andriy-lunin,Andriy Lunin,age,24,24,MATCH
+2023-24,RMPLR-ferland-mendy,Ferland Mendy,nation,fr FRA,fr FRA,MATCH
+2023-24,RMPLR-ferland-mendy,Ferland Mendy,position,DF,DF,MATCH
+2023-24,RMPLR-ferland-mendy,Ferland Mendy,age,28,28,MATCH
+2023-24,RMPLR-eduardo-camavinga,Eduardo Camavinga,nation,fr FRA,fr FRA,MATCH
+2023-24,RMPLR-eduardo-camavinga,Eduardo Camavinga,position,"MF,DF","MF,DF",MATCH
+2023-24,RMPLR-eduardo-camavinga,Eduardo Camavinga,age,20,20,MATCH
+2023-24,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,nation,fr FRA,fr FRA,MATCH
+2023-24,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,position,"MF,DF","MF,DF",MATCH
+2023-24,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,age,23,23,MATCH
+2023-24,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2023-24,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2023-24,RMPLR-luka-modric,Luka Modrić,age,37,37,MATCH
+2023-24,RMPLR-joselu,Joselu,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-joselu,Joselu,position,FW,FW,MATCH
+2023-24,RMPLR-joselu,Joselu,age,33,33,MATCH
+2023-24,RMPLR-brahim-diaz,Brahim Díaz,nation,ma MAR,ma MAR,MATCH
+2023-24,RMPLR-brahim-diaz,Brahim Díaz,position,"MF,FW","MF,FW",MATCH
+2023-24,RMPLR-brahim-diaz,Brahim Díaz,age,23,23,MATCH
+2023-24,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-lucas-vazquez,Lucas Vázquez,position,DF,DF,MATCH
+2023-24,RMPLR-lucas-vazquez,Lucas Vázquez,age,32,32,MATCH
+2023-24,RMPLR-kepa-arrizabalaga,Kepa Arrizabalaga,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-kepa-arrizabalaga,Kepa Arrizabalaga,position,GK,GK,MATCH
+2023-24,RMPLR-kepa-arrizabalaga,Kepa Arrizabalaga,age,28,28,MATCH
+2023-24,RMPLR-fran-garcia,Fran Garcia,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-fran-garcia,Fran Garcia,position,DF,DF,MATCH
+2023-24,RMPLR-fran-garcia,Fran Garcia,age,23,23,MATCH
+2023-24,RMPLR-david-alaba,David Alaba,nation,at AUT,at AUT,MATCH
+2023-24,RMPLR-david-alaba,David Alaba,position,DF,DF,MATCH
+2023-24,RMPLR-david-alaba,David Alaba,age,31,31,MATCH
+2023-24,RMPLR-dani-ceballos,Dani Ceballos,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-dani-ceballos,Dani Ceballos,position,MF,MF,MATCH
+2023-24,RMPLR-dani-ceballos,Dani Ceballos,age,26,26,MATCH
+2023-24,RMPLR-eder-militao,Éder Militão,nation,br BRA,br BRA,MATCH
+2023-24,RMPLR-eder-militao,Éder Militão,position,"DF,MF","DF,MF",MATCH
+2023-24,RMPLR-eder-militao,Éder Militão,age,25,25,MATCH
+2023-24,RMPLR-arda-guler,Arda Güler,nation,tr TUR,tr TUR,MATCH
+2023-24,RMPLR-arda-guler,Arda Güler,position,MF,MF,MATCH
+2023-24,RMPLR-arda-guler,Arda Güler,age,18,18,MATCH
+2023-24,RMPLR-thibaut-courtois,Thibaut Courtois,nation,be BEL,be BEL,MATCH
+2023-24,RMPLR-thibaut-courtois,Thibaut Courtois,position,GK,GK,MATCH
+2023-24,RMPLR-thibaut-courtois,Thibaut Courtois,age,31,31,MATCH
+2023-24,RMPLR-nico-paz,Nico Paz,nation,ar ARG,ar ARG,MATCH
+2023-24,RMPLR-nico-paz,Nico Paz,position,MF,MF,MATCH
+2023-24,RMPLR-nico-paz,Nico Paz,age,18,18,MATCH
+2023-24,RMPLR-alvaro-carrillo,Álvaro Carrillo,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-alvaro-carrillo,Álvaro Carrillo,position,DF,DF,MATCH
+2023-24,RMPLR-alvaro-carrillo,Álvaro Carrillo,age,21,21,MATCH
+2023-24,RMPLR-vinicius-tobias,Vinicius Tobias,nation,br BRA,br BRA,MATCH
+2023-24,RMPLR-vinicius-tobias,Vinicius Tobias,position,DF,DF,MATCH
+2023-24,RMPLR-vinicius-tobias,Vinicius Tobias,age,19,19,MATCH
+2023-24,RMPLR-mario-martin,Mario Martín,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-mario-martin,Mario Martín,position,MF,MF,MATCH
+2023-24,RMPLR-mario-martin,Mario Martín,age,19,19,MATCH
+2023-24,RMPLR-gonzalo-garcia,Gonzalo García,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-gonzalo-garcia,Gonzalo García,position,FW,FW,MATCH
+2023-24,RMPLR-gonzalo-garcia,Gonzalo García,age,19,19,MATCH
+2023-24,RMPLR-alvaro-rodriguez,Álvaro Rodríguez,nation,uy URU,uy URU,MATCH
+2023-24,RMPLR-alvaro-rodriguez,Álvaro Rodríguez,position,FW,FW,MATCH
+2023-24,RMPLR-alvaro-rodriguez,Álvaro Rodríguez,age,19,19,MATCH
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,position,GK,GK,MATCH
+2023-24,RMPLR-lucas-canizares,Lucas Cañizares,age,21,21,MATCH
+2023-24,RMPLR-theo-zidane,Theo Zidane,nation,fr FRA,fr FRA,MATCH
+2023-24,RMPLR-theo-zidane,Theo Zidane,position,MF,MF,MATCH
+2023-24,RMPLR-theo-zidane,Theo Zidane,age,21,21,MATCH
+2023-24,RMPLR-fran-gonzalez,Fran González,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-fran-gonzalez,Fran González,position,DF,DF,MATCH
+2023-24,RMPLR-fran-gonzalez,Fran González,age,24,24,MATCH
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,position,GK,GK,MATCH
+2023-24,RMPLR-diego-pineiro,Diego Piñeiro,age,19,19,MATCH
+2023-24,RMPLR-fran,Fran,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-fran,Fran,position,GK,GK,MATCH
+2023-24,RMPLR-fran,Fran,age,18,18,MATCH
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,position,DF,DF,MATCH
+2023-24,RMPLR-alvaro-odriozola,Álvaro Odriozola,age,27,27,MATCH
+2023-24,RMPLR-mario-de-luis,Mario de Luis,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-mario-de-luis,Mario de Luis,position,GK,GK,MATCH
+2023-24,RMPLR-mario-de-luis,Mario de Luis,age,21,21,MATCH
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,nation,do DOM,do DOM,MATCH
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,position,DF,DF,MATCH
+2023-24,RMPLR-edgar-pujol,Edgar Pujol,age,18,18,MATCH
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,nation,es ESP,es ESP,MATCH
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,position,DF,DF,MATCH
+2023-24,RMPLR-jacobo-ramon,Jacobo Ramón,age,18,18,MATCH
+2024-25,RMPLR-federico-valverde,Federico Valverde,nation,uy URU,uy URU,MATCH
+2024-25,RMPLR-federico-valverde,Federico Valverde,position,"MF,DF","MF,DF",MATCH
+2024-25,RMPLR-federico-valverde,Federico Valverde,age,26,26,MATCH
+2024-25,RMPLR-kylian-mbappe,Kylian Mbappé,nation,fr FRA,fr FRA,MATCH
+2024-25,RMPLR-kylian-mbappe,Kylian Mbappé,position,FW,FW,MATCH
+2024-25,RMPLR-kylian-mbappe,Kylian Mbappé,age,25,25,MATCH
+2024-25,RMPLR-jude-bellingham,Jude Bellingham,nation,eng ENG,eng ENG,MATCH
+2024-25,RMPLR-jude-bellingham,Jude Bellingham,position,MF,MF,MATCH
+2024-25,RMPLR-jude-bellingham,Jude Bellingham,age,21,21,MATCH
+2024-25,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,nation,fr FRA,fr FRA,MATCH
+2024-25,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,position,"MF,DF","MF,DF",MATCH
+2024-25,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,age,24,24,MATCH
+2024-25,RMPLR-thibaut-courtois,Thibaut Courtois,nation,be BEL,be BEL,MATCH
+2024-25,RMPLR-thibaut-courtois,Thibaut Courtois,position,GK,GK,MATCH
+2024-25,RMPLR-thibaut-courtois,Thibaut Courtois,age,32,32,MATCH
+2024-25,RMPLR-antonio-rudiger,Antonio Rüdiger,nation,de GER,de GER,MATCH
+2024-25,RMPLR-antonio-rudiger,Antonio Rüdiger,position,DF,DF,MATCH
+2024-25,RMPLR-antonio-rudiger,Antonio Rüdiger,age,31,31,MATCH
+2024-25,RMPLR-vinicius-junior,Vinicius Júnior,nation,br BRA,br BRA,MATCH
+2024-25,RMPLR-vinicius-junior,Vinicius Júnior,position,FW,FW,MATCH
+2024-25,RMPLR-vinicius-junior,Vinicius Júnior,age,24,24,MATCH
+2024-25,RMPLR-rodrygo,Rodrygo,nation,br BRA,br BRA,MATCH
+2024-25,RMPLR-rodrygo,Rodrygo,position,"MF,FW","MF,FW",MATCH
+2024-25,RMPLR-rodrygo,Rodrygo,age,23,23,MATCH
+2024-25,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-lucas-vazquez,Lucas Vázquez,position,DF,DF,MATCH
+2024-25,RMPLR-lucas-vazquez,Lucas Vázquez,age,33,33,MATCH
+2024-25,RMPLR-raul-asencio,Raúl Asencio,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-raul-asencio,Raúl Asencio,position,DF,DF,MATCH
+2024-25,RMPLR-raul-asencio,Raúl Asencio,age,21,21,MATCH
+2024-25,RMPLR-fran-garcia,Fran Garcia,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-fran-garcia,Fran Garcia,position,DF,DF,MATCH
+2024-25,RMPLR-fran-garcia,Fran Garcia,age,24,24,MATCH
+2024-25,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2024-25,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2024-25,RMPLR-luka-modric,Luka Modrić,age,38,38,MATCH
+2024-25,RMPLR-ferland-mendy,Ferland Mendy,nation,fr FRA,fr FRA,MATCH
+2024-25,RMPLR-ferland-mendy,Ferland Mendy,position,DF,DF,MATCH
+2024-25,RMPLR-ferland-mendy,Ferland Mendy,age,29,29,MATCH
+2024-25,RMPLR-brahim-diaz,Brahim Díaz,nation,ma MAR,ma MAR,MATCH
+2024-25,RMPLR-brahim-diaz,Brahim Díaz,position,"MF,FW","MF,FW",MATCH
+2024-25,RMPLR-brahim-diaz,Brahim Díaz,age,24,24,MATCH
+2024-25,RMPLR-eduardo-camavinga,Eduardo Camavinga,nation,fr FRA,fr FRA,MATCH
+2024-25,RMPLR-eduardo-camavinga,Eduardo Camavinga,position,MF,MF,MATCH
+2024-25,RMPLR-eduardo-camavinga,Eduardo Camavinga,age,21,21,MATCH
+2024-25,RMPLR-dani-ceballos,Dani Ceballos,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-dani-ceballos,Dani Ceballos,position,MF,MF,MATCH
+2024-25,RMPLR-dani-ceballos,Dani Ceballos,age,27,27,MATCH
+2024-25,RMPLR-arda-guler,Arda Güler,nation,tr TUR,tr TUR,MATCH
+2024-25,RMPLR-arda-guler,Arda Güler,position,MF,MF,MATCH
+2024-25,RMPLR-arda-guler,Arda Güler,age,19,19,MATCH
+2024-25,RMPLR-andriy-lunin,Andriy Lunin,nation,ua UKR,ua UKR,MATCH
+2024-25,RMPLR-andriy-lunin,Andriy Lunin,position,GK,GK,MATCH
+2024-25,RMPLR-andriy-lunin,Andriy Lunin,age,25,25,MATCH
+2024-25,RMPLR-eder-militao,Éder Militão,nation,br BRA,br BRA,MATCH
+2024-25,RMPLR-eder-militao,Éder Militão,position,DF,DF,MATCH
+2024-25,RMPLR-eder-militao,Éder Militão,age,26,26,MATCH
+2024-25,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2024-25,RMPLR-dani-carvajal,Dani Carvajal,age,32,32,MATCH
+2024-25,RMPLR-endrick,Endrick,nation,br BRA,br BRA,MATCH
+2024-25,RMPLR-endrick,Endrick,position,FW,FW,MATCH
+2024-25,RMPLR-endrick,Endrick,age,18,18,MATCH
+2024-25,RMPLR-david-alaba,David Alaba,nation,at AUT,at AUT,MATCH
+2024-25,RMPLR-david-alaba,David Alaba,position,DF,DF,MATCH
+2024-25,RMPLR-david-alaba,David Alaba,age,32,32,MATCH
+2024-25,RMPLR-jacobo-ramon,Jacobo Ramón,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-jacobo-ramon,Jacobo Ramón,position,DF,DF,MATCH
+2024-25,RMPLR-jacobo-ramon,Jacobo Ramón,age,19,19,MATCH
+2024-25,RMPLR-jesus-vallejo,Jesús Vallejo,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-jesus-vallejo,Jesús Vallejo,position,DF,DF,MATCH
+2024-25,RMPLR-jesus-vallejo,Jesús Vallejo,age,27,27,MATCH
+2024-25,RMPLR-diego-aguado,Diego Aguado,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-diego-aguado,Diego Aguado,position,DF,DF,MATCH
+2024-25,RMPLR-diego-aguado,Diego Aguado,age,17,17,MATCH
+2024-25,RMPLR-fran,Fran,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-fran,Fran,position,GK,GK,MATCH
+2024-25,RMPLR-fran,Fran,age,19,19,MATCH
+2024-25,RMPLR-lorenzo-aguado,Lorenzo Aguado,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-lorenzo-aguado,Lorenzo Aguado,position,DF,DF,MATCH
+2024-25,RMPLR-lorenzo-aguado,Lorenzo Aguado,age,21,21,MATCH
+2024-25,RMPLR-gonzalo-garcia,Gonzalo García,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-gonzalo-garcia,Gonzalo García,position,FW,FW,MATCH
+2024-25,RMPLR-gonzalo-garcia,Gonzalo García,age,20,20,MATCH
+2024-25,RMPLR-chema,Chema,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-chema,Chema,position,MF,MF,MATCH
+2024-25,RMPLR-chema,Chema,age,19,19,MATCH
+2024-25,RMPLR-victor-munoz,Víctor Muñoz,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-victor-munoz,Víctor Muñoz,position,MF,MF,MATCH
+2024-25,RMPLR-victor-munoz,Víctor Muñoz,age,21,21,MATCH
+2024-25,RMPLR-daniel-yanez,Daniel Yáñez,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-daniel-yanez,Daniel Yáñez,position,MF,MF,MATCH
+2024-25,RMPLR-daniel-yanez,Daniel Yáñez,age,17,17,MATCH
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,position,DF,DF,MATCH
+2024-25,RMPLR-victor-valdepenas,Victor Valdepeñas,age,17,17,MATCH
+2024-25,RMPLR-mario-rivas,Mario Rivas,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-mario-rivas,Mario Rivas,position,DF,DF,MATCH
+2024-25,RMPLR-mario-rivas,Mario Rivas,age,17,17,MATCH
+2024-25,RMPLR-david-jimenez,David Jiménez,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-david-jimenez,David Jiménez,position,DF,DF,MATCH
+2024-25,RMPLR-david-jimenez,David Jiménez,age,20,20,MATCH
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,position,GK,GK,MATCH
+2024-25,RMPLR-sergio-mestre,Sergio Mestre,age,19,19,MATCH
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,position,MF,MF,MATCH
+2024-25,RMPLR-hugo-de-llanos,Hugo de Llanos,age,19,19,MATCH
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,position,DF,DF,MATCH
+2024-25,RMPLR-youssef-lekhedim,Youssef Lekhedim,age,18,18,MATCH
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,nation,es ESP,es ESP,MATCH
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,position,MF,MF,MATCH
+2024-25,RMPLR-pol-fortuny,Pol Fortuny,age,19,19,MATCH
+2025-26,RMPLR-vinicius-junior,Vinicius Júnior,nation,br BRA,br BRA,MATCH
+2025-26,RMPLR-vinicius-junior,Vinicius Júnior,position,"FW,MF","FW,MF",MATCH
+2025-26,RMPLR-vinicius-junior,Vinicius Júnior,age,25,25,MATCH
+2025-26,RMPLR-federico-valverde,Federico Valverde,nation,uy URU,uy URU,MATCH
+2025-26,RMPLR-federico-valverde,Federico Valverde,position,"MF,DF","MF,DF",MATCH
+2025-26,RMPLR-federico-valverde,Federico Valverde,age,27,27,MATCH
+2025-26,RMPLR-thibaut-courtois,Thibaut Courtois,nation,be BEL,be BEL,MATCH
+2025-26,RMPLR-thibaut-courtois,Thibaut Courtois,position,GK,GK,MATCH
+2025-26,RMPLR-thibaut-courtois,Thibaut Courtois,age,33,33,MATCH
+2025-26,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,nation,fr FRA,fr FRA,MATCH
+2025-26,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,position,MF,MF,MATCH
+2025-26,RMPLR-aurelien-tchouameni,Aurélien Tchouaméni,age,25,25,MATCH
+2025-26,RMPLR-kylian-mbappe,Kylian Mbappé,nation,fr FRA,fr FRA,MATCH
+2025-26,RMPLR-kylian-mbappe,Kylian Mbappé,position,FW,FW,MATCH
+2025-26,RMPLR-kylian-mbappe,Kylian Mbappé,age,26,26,MATCH
+2025-26,RMPLR-alvaro-carreras,Álvaro Carreras,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-alvaro-carreras,Álvaro Carreras,position,DF,DF,MATCH
+2025-26,RMPLR-alvaro-carreras,Álvaro Carreras,age,22,22,MATCH
+2025-26,RMPLR-arda-guler,Arda Güler,nation,tr TUR,tr TUR,MATCH
+2025-26,RMPLR-arda-guler,Arda Güler,position,MF,MF,MATCH
+2025-26,RMPLR-arda-guler,Arda Güler,age,20,20,MATCH
+2025-26,RMPLR-dean-huijsen,Dean Huijsen,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-dean-huijsen,Dean Huijsen,position,DF,DF,MATCH
+2025-26,RMPLR-dean-huijsen,Dean Huijsen,age,20,20,MATCH
+2025-26,RMPLR-jude-bellingham,Jude Bellingham,nation,eng ENG,eng ENG,MATCH
+2025-26,RMPLR-jude-bellingham,Jude Bellingham,position,MF,MF,MATCH
+2025-26,RMPLR-jude-bellingham,Jude Bellingham,age,22,22,MATCH
+2025-26,RMPLR-raul-asencio,Raúl Asencio,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-raul-asencio,Raúl Asencio,position,DF,DF,MATCH
+2025-26,RMPLR-raul-asencio,Raúl Asencio,age,22,22,MATCH
+2025-26,RMPLR-eduardo-camavinga,Eduardo Camavinga,nation,fr FRA,fr FRA,MATCH
+2025-26,RMPLR-eduardo-camavinga,Eduardo Camavinga,position,"MF,DF","MF,DF",MATCH
+2025-26,RMPLR-eduardo-camavinga,Eduardo Camavinga,age,22,22,MATCH
+2025-26,RMPLR-antonio-rudiger,Antonio Rüdiger,nation,de GER,de GER,MATCH
+2025-26,RMPLR-antonio-rudiger,Antonio Rüdiger,position,DF,DF,MATCH
+2025-26,RMPLR-antonio-rudiger,Antonio Rüdiger,age,32,32,MATCH
+2025-26,RMPLR-trent-alexander-arnold,Trent Alexander-Arnold,nation,eng ENG,eng ENG,MATCH
+2025-26,RMPLR-trent-alexander-arnold,Trent Alexander-Arnold,position,DF,DF,MATCH
+2025-26,RMPLR-trent-alexander-arnold,Trent Alexander-Arnold,age,26,26,MATCH
+2025-26,RMPLR-brahim-diaz,Brahim Díaz,nation,ma MAR,ma MAR,MATCH
+2025-26,RMPLR-brahim-diaz,Brahim Díaz,position,"FW,MF","FW,MF",MATCH
+2025-26,RMPLR-brahim-diaz,Brahim Díaz,age,25,25,MATCH
+2025-26,RMPLR-eder-militao,Éder Militão,nation,br BRA,br BRA,MATCH
+2025-26,RMPLR-eder-militao,Éder Militão,position,DF,DF,MATCH
+2025-26,RMPLR-eder-militao,Éder Militão,age,27,27,MATCH
+2025-26,RMPLR-franco-mastantuono,Franco Mastantuono,nation,ar ARG,ar ARG,MATCH
+2025-26,RMPLR-franco-mastantuono,Franco Mastantuono,position,"MF,FW","MF,FW",MATCH
+2025-26,RMPLR-franco-mastantuono,Franco Mastantuono,age,17,17,MATCH
+2025-26,RMPLR-gonzalo-garcia,Gonzalo García,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-gonzalo-garcia,Gonzalo García,position,FW,FW,MATCH
+2025-26,RMPLR-gonzalo-garcia,Gonzalo García,age,21,21,MATCH
+2025-26,RMPLR-fran-garcia,Fran Garcia,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-fran-garcia,Fran Garcia,position,DF,DF,MATCH
+2025-26,RMPLR-fran-garcia,Fran Garcia,age,25,25,MATCH
+2025-26,RMPLR-rodrygo,Rodrygo,nation,br BRA,br BRA,MATCH
+2025-26,RMPLR-rodrygo,Rodrygo,position,MF,MF,MATCH
+2025-26,RMPLR-rodrygo,Rodrygo,age,24,24,MATCH
+2025-26,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2025-26,RMPLR-dani-carvajal,Dani Carvajal,age,33,33,MATCH
+2025-26,RMPLR-andriy-lunin,Andriy Lunin,nation,ua UKR,ua UKR,MATCH
+2025-26,RMPLR-andriy-lunin,Andriy Lunin,position,GK,GK,MATCH
+2025-26,RMPLR-andriy-lunin,Andriy Lunin,age,26,26,MATCH
+2025-26,RMPLR-dani-ceballos,Dani Ceballos,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-dani-ceballos,Dani Ceballos,position,MF,MF,MATCH
+2025-26,RMPLR-dani-ceballos,Dani Ceballos,age,28,28,MATCH
+2025-26,RMPLR-thiago-pinar,Thiago Pinar,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-thiago-pinar,Thiago Pinar,position,MF,MF,MATCH
+2025-26,RMPLR-thiago-pinar,Thiago Pinar,age,17,17,MATCH
+2025-26,RMPLR-david-alaba,David Alaba,nation,at AUT,at AUT,MATCH
+2025-26,RMPLR-david-alaba,David Alaba,position,DF,DF,MATCH
+2025-26,RMPLR-david-alaba,David Alaba,age,33,33,MATCH
+2025-26,RMPLR-ferland-mendy,Ferland Mendy,nation,fr FRA,fr FRA,MATCH
+2025-26,RMPLR-ferland-mendy,Ferland Mendy,position,DF,DF,MATCH
+2025-26,RMPLR-ferland-mendy,Ferland Mendy,age,30,30,MATCH
+2025-26,RMPLR-david-jimenez,David Jiménez,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-david-jimenez,David Jiménez,position,DF,DF,MATCH
+2025-26,RMPLR-david-jimenez,David Jiménez,age,21,21,MATCH
+2025-26,RMPLR-manuel-angel,Manuel Ángel,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-manuel-angel,Manuel Ángel,position,MF,MF,MATCH
+2025-26,RMPLR-manuel-angel,Manuel Ángel,age,21,21,MATCH
+2025-26,RMPLR-jorge-cestero,Jorge Cestero,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-jorge-cestero,Jorge Cestero,position,MF,MF,MATCH
+2025-26,RMPLR-jorge-cestero,Jorge Cestero,age,19,19,MATCH
+2025-26,RMPLR-cesar-palacios,César Palacios,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-cesar-palacios,César Palacios,position,MF,MF,MATCH
+2025-26,RMPLR-cesar-palacios,César Palacios,age,20,20,MATCH
+2025-26,RMPLR-endrick,Endrick,nation,br BRA,br BRA,MATCH
+2025-26,RMPLR-endrick,Endrick,position,FW,FW,MATCH
+2025-26,RMPLR-endrick,Endrick,age,19,19,MATCH
+2025-26,RMPLR-victor-valdepenas,Victor Valdepeñas,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-victor-valdepenas,Victor Valdepeñas,position,DF,DF,MATCH
+2025-26,RMPLR-victor-valdepenas,Victor Valdepeñas,age,18,18,MATCH
+2025-26,RMPLR-daniel-yanez,Daniel Yáñez,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-daniel-yanez,Daniel Yáñez,position,MF,MF,MATCH
+2025-26,RMPLR-daniel-yanez,Daniel Yáñez,age,18,18,MATCH
+2025-26,RMPLR-diego-aguado,Diego Aguado,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-diego-aguado,Diego Aguado,position,DF,DF,MATCH
+2025-26,RMPLR-diego-aguado,Diego Aguado,age,18,18,MATCH
+2025-26,RMPLR-daniel-mesonero,Daniel Mesonero,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-daniel-mesonero,Daniel Mesonero,position,MF,MF,MATCH
+2025-26,RMPLR-daniel-mesonero,Daniel Mesonero,age,19,19,MATCH
+2025-26,RMPLR-manuel-serrano,Manuel Serrano,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-manuel-serrano,Manuel Serrano,position,DF,DF,MATCH
+2025-26,RMPLR-manuel-serrano,Manuel Serrano,age,21,21,MATCH
+2025-26,RMPLR-alvaro-leiva,Álvaro Leiva,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-alvaro-leiva,Álvaro Leiva,position,FW,FW,MATCH
+2025-26,RMPLR-alvaro-leiva,Álvaro Leiva,age,22,22,MATCH
+2025-26,RMPLR-javier-navarro,Javier Navarro,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-javier-navarro,Javier Navarro,position,GK,GK,MATCH
+2025-26,RMPLR-javier-navarro,Javier Navarro,age,18,18,MATCH
+2025-26,RMPLR-joan-lozano,Joan Lozano,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-joan-lozano,Joan Lozano,position,DF,DF,MATCH
+2025-26,RMPLR-joan-lozano,Joan Lozano,age,17,17,MATCH
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,position,MF,MF,MATCH
+2025-26,RMPLR-pol-fortuny,Pol Fortuny,age,20,20,MATCH
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,position,GK,GK,MATCH
+2025-26,RMPLR-sergio-mestre,Sergio Mestre,age,20,20,MATCH
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,position,DF,DF,MATCH
+2025-26,RMPLR-jesus-fortea,Jesus Fortea,age,18,18,MATCH
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,position,GK,GK,MATCH
+2025-26,RMPLR-alvaro-gonzalez-pozo,Alvaro Gonzalez Pozo,age,18,18,MATCH
+2025-26,RMPLR-lamini-fati,Lamini Fati,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-lamini-fati,Lamini Fati,position,DF,DF,MATCH
+2025-26,RMPLR-lamini-fati,Lamini Fati,age,19,19,MATCH
+2025-26,RMPLR-fran,Fran,nation,es ESP,es ESP,MATCH
+2025-26,RMPLR-fran,Fran,position,GK,GK,MATCH
+2025-26,RMPLR-fran,Fran,age,20,20,MATCH
+2015-16,RMPLR-cristiano-ronaldo,Cristiano Ronaldo,nation,pt POR,pt POR,MATCH
+2015-16,RMPLR-cristiano-ronaldo,Cristiano Ronaldo,position,FW,FW,MATCH
+2015-16,RMPLR-cristiano-ronaldo,Cristiano Ronaldo,age,30,30,MATCH
+2015-16,RMPLR-keylor-navas,Keylor Navas,nation,cr CRC,cr CRC,MATCH
+2015-16,RMPLR-keylor-navas,Keylor Navas,position,GK,GK,MATCH
+2015-16,RMPLR-keylor-navas,Keylor Navas,age,28,28,MATCH
+2015-16,RMPLR-toni-kroos,Toni Kroos,nation,de GER,de GER,MATCH
+2015-16,RMPLR-toni-kroos,Toni Kroos,position,MF,MF,MATCH
+2015-16,RMPLR-toni-kroos,Toni Kroos,age,25,25,MATCH
+2015-16,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2015-16,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2015-16,RMPLR-luka-modric,Luka Modrić,age,29,29,MATCH
+2015-16,RMPLR-marcelo,Marcelo,nation,br BRA,br BRA,MATCH
+2015-16,RMPLR-marcelo,Marcelo,position,DF,DF,MATCH
+2015-16,RMPLR-marcelo,Marcelo,age,27,27,MATCH
+2015-16,RMPLR-sergio-ramos,Sergio Ramos,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-sergio-ramos,Sergio Ramos,position,DF,DF,MATCH
+2015-16,RMPLR-sergio-ramos,Sergio Ramos,age,29,29,MATCH
+2015-16,RMPLR-pepe,Pepe,nation,pt POR,pt POR,MATCH
+2015-16,RMPLR-pepe,Pepe,position,DF,DF,MATCH
+2015-16,RMPLR-pepe,Pepe,age,32,32,MATCH
+2015-16,RMPLR-isco,Isco,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-isco,Isco,position,"MF,FW","MF,FW",MATCH
+2015-16,RMPLR-isco,Isco,age,23,23,MATCH
+2015-16,RMPLR-raphael-varane,Raphaël Varane,nation,fr FRA,fr FRA,MATCH
+2015-16,RMPLR-raphael-varane,Raphaël Varane,position,DF,DF,MATCH
+2015-16,RMPLR-raphael-varane,Raphaël Varane,age,22,22,MATCH
+2015-16,RMPLR-danilo,Danilo,nation,br BRA,br BRA,MATCH
+2015-16,RMPLR-danilo,Danilo,position,DF,DF,MATCH
+2015-16,RMPLR-danilo,Danilo,age,24,24,MATCH
+2015-16,RMPLR-karim-benzema,Karim Benzema,nation,fr FRA,fr FRA,MATCH
+2015-16,RMPLR-karim-benzema,Karim Benzema,position,FW,FW,MATCH
+2015-16,RMPLR-karim-benzema,Karim Benzema,age,27,27,MATCH
+2015-16,RMPLR-casemiro,Casemiro,nation,br BRA,br BRA,MATCH
+2015-16,RMPLR-casemiro,Casemiro,position,MF,MF,MATCH
+2015-16,RMPLR-casemiro,Casemiro,age,23,23,MATCH
+2015-16,RMPLR-gareth-bale,Gareth Bale,nation,wls WAL,wls WAL,MATCH
+2015-16,RMPLR-gareth-bale,Gareth Bale,position,"FW,MF","FW,MF",MATCH
+2015-16,RMPLR-gareth-bale,Gareth Bale,age,26,26,MATCH
+2015-16,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2015-16,RMPLR-dani-carvajal,Dani Carvajal,age,23,23,MATCH
+2015-16,RMPLR-james-rodriguez,James Rodríguez,nation,co COL,co COL,MATCH
+2015-16,RMPLR-james-rodriguez,James Rodríguez,position,FW,FW,MATCH
+2015-16,RMPLR-james-rodriguez,James Rodríguez,age,24,24,MATCH
+2015-16,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-lucas-vazquez,Lucas Vázquez,position,"MF,FW","MF,FW",MATCH
+2015-16,RMPLR-lucas-vazquez,Lucas Vázquez,age,24,24,MATCH
+2015-16,RMPLR-nacho,Nacho,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-nacho,Nacho,position,DF,DF,MATCH
+2015-16,RMPLR-nacho,Nacho,age,25,25,MATCH
+2015-16,RMPLR-mateo-kovacic,Mateo Kovačić,nation,hr CRO,hr CRO,MATCH
+2015-16,RMPLR-mateo-kovacic,Mateo Kovačić,position,"MF,FW","MF,FW",MATCH
+2015-16,RMPLR-mateo-kovacic,Mateo Kovačić,age,21,21,MATCH
+2015-16,RMPLR-jese,Jesé,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-jese,Jesé,position,FW,FW,MATCH
+2015-16,RMPLR-jese,Jesé,age,22,22,MATCH
+2015-16,RMPLR-kiko-casilla,Kiko Casilla,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-kiko-casilla,Kiko Casilla,position,GK,GK,MATCH
+2015-16,RMPLR-kiko-casilla,Kiko Casilla,age,28,28,MATCH
+2015-16,RMPLR-alvaro-arbeloa,Álvaro Arbeloa,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-alvaro-arbeloa,Álvaro Arbeloa,position,DF,DF,MATCH
+2015-16,RMPLR-alvaro-arbeloa,Álvaro Arbeloa,age,32,32,MATCH
+2015-16,RMPLR-borja-mayoral,Borja Mayoral,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-borja-mayoral,Borja Mayoral,position,FW,FW,MATCH
+2015-16,RMPLR-borja-mayoral,Borja Mayoral,age,18,18,MATCH
+2015-16,RMPLR-denis-cheryshev,Denis Cheryshev,nation,ru RUS,ru RUS,MATCH
+2015-16,RMPLR-denis-cheryshev,Denis Cheryshev,position,"FW,MF","FW,MF",MATCH
+2015-16,RMPLR-denis-cheryshev,Denis Cheryshev,age,24,24,MATCH
+2015-16,RMPLR-marcos-llorente,Marcos Llorente,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-marcos-llorente,Marcos Llorente,position,"DF,MF","DF,MF",MATCH
+2015-16,RMPLR-marcos-llorente,Marcos Llorente,age,20,20,MATCH
+2015-16,RMPLR-philipp-lienhart,Philipp Lienhart,nation,at AUT,at AUT,MATCH
+2015-16,RMPLR-philipp-lienhart,Philipp Lienhart,position,DF,DF,MATCH
+2015-16,RMPLR-philipp-lienhart,Philipp Lienhart,age,19,19,MATCH
+2015-16,RMPLR-alvaro-tejero,Álvaro Tejero,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-alvaro-tejero,Álvaro Tejero,position,DF,DF,MATCH
+2015-16,RMPLR-alvaro-tejero,Álvaro Tejero,age,19,19,MATCH
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,position,GK,GK,MATCH
+2015-16,RMPLR-ruben-yanez,Rubén Yáñez,age,21,21,MATCH
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,nation,es ESP,es ESP,MATCH
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,position,MF,MF,MATCH
+2015-16,RMPLR-jose-carlos-lazo,José Carlos Lazo,age,19,19,MATCH
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,nation,no NOR,no NOR,MATCH
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,position,"FW,MF","FW,MF",MATCH
+2015-16,RMPLR-martin-degaard,Martin Ødegaard,age,16,16,MATCH
+2016-17,RMPLR-toni-kroos,Toni Kroos,nation,de GER,de GER,MATCH
+2016-17,RMPLR-toni-kroos,Toni Kroos,position,MF,MF,MATCH
+2016-17,RMPLR-toni-kroos,Toni Kroos,age,26,26,MATCH
+2016-17,RMPLR-cristiano-ronaldo,Cristiano Ronaldo,nation,pt POR,pt POR,MATCH
+2016-17,RMPLR-cristiano-ronaldo,Cristiano Ronaldo,position,FW,FW,MATCH
+2016-17,RMPLR-cristiano-ronaldo,Cristiano Ronaldo,age,31,31,MATCH
+2016-17,RMPLR-sergio-ramos,Sergio Ramos,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-sergio-ramos,Sergio Ramos,position,DF,DF,MATCH
+2016-17,RMPLR-sergio-ramos,Sergio Ramos,age,30,30,MATCH
+2016-17,RMPLR-marcelo,Marcelo,nation,br BRA,br BRA,MATCH
+2016-17,RMPLR-marcelo,Marcelo,position,DF,DF,MATCH
+2016-17,RMPLR-marcelo,Marcelo,age,28,28,MATCH
+2016-17,RMPLR-keylor-navas,Keylor Navas,nation,cr CRC,cr CRC,MATCH
+2016-17,RMPLR-keylor-navas,Keylor Navas,position,GK,GK,MATCH
+2016-17,RMPLR-keylor-navas,Keylor Navas,age,29,29,MATCH
+2016-17,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2016-17,RMPLR-dani-carvajal,Dani Carvajal,age,24,24,MATCH
+2016-17,RMPLR-raphael-varane,Raphaël Varane,nation,fr FRA,fr FRA,MATCH
+2016-17,RMPLR-raphael-varane,Raphaël Varane,position,DF,DF,MATCH
+2016-17,RMPLR-raphael-varane,Raphaël Varane,age,23,23,MATCH
+2016-17,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2016-17,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2016-17,RMPLR-luka-modric,Luka Modrić,age,30,30,MATCH
+2016-17,RMPLR-casemiro,Casemiro,nation,br BRA,br BRA,MATCH
+2016-17,RMPLR-casemiro,Casemiro,position,MF,MF,MATCH
+2016-17,RMPLR-casemiro,Casemiro,age,24,24,MATCH
+2016-17,RMPLR-nacho,Nacho,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-nacho,Nacho,position,DF,DF,MATCH
+2016-17,RMPLR-nacho,Nacho,age,26,26,MATCH
+2016-17,RMPLR-karim-benzema,Karim Benzema,nation,fr FRA,fr FRA,MATCH
+2016-17,RMPLR-karim-benzema,Karim Benzema,position,FW,FW,MATCH
+2016-17,RMPLR-karim-benzema,Karim Benzema,age,28,28,MATCH
+2016-17,RMPLR-isco,Isco,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-isco,Isco,position,FW,FW,MATCH
+2016-17,RMPLR-isco,Isco,age,24,24,MATCH
+2016-17,RMPLR-mateo-kovacic,Mateo Kovačić,nation,hr CRO,hr CRO,MATCH
+2016-17,RMPLR-mateo-kovacic,Mateo Kovačić,position,MF,MF,MATCH
+2016-17,RMPLR-mateo-kovacic,Mateo Kovačić,age,22,22,MATCH
+2016-17,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-lucas-vazquez,Lucas Vázquez,position,MF,MF,MATCH
+2016-17,RMPLR-lucas-vazquez,Lucas Vázquez,age,25,25,MATCH
+2016-17,RMPLR-danilo,Danilo,nation,br BRA,br BRA,MATCH
+2016-17,RMPLR-danilo,Danilo,position,DF,DF,MATCH
+2016-17,RMPLR-danilo,Danilo,age,25,25,MATCH
+2016-17,RMPLR-gareth-bale,Gareth Bale,nation,wls WAL,wls WAL,MATCH
+2016-17,RMPLR-gareth-bale,Gareth Bale,position,"FW,MF","FW,MF",MATCH
+2016-17,RMPLR-gareth-bale,Gareth Bale,age,27,27,MATCH
+2016-17,RMPLR-marco-asensio,Marco Asensio,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-marco-asensio,Marco Asensio,position,MF,MF,MATCH
+2016-17,RMPLR-marco-asensio,Marco Asensio,age,20,20,MATCH
+2016-17,RMPLR-alvaro-morata,Álvaro Morata,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-alvaro-morata,Álvaro Morata,position,FW,FW,MATCH
+2016-17,RMPLR-alvaro-morata,Álvaro Morata,age,23,23,MATCH
+2016-17,RMPLR-james-rodriguez,James Rodríguez,nation,co COL,co COL,MATCH
+2016-17,RMPLR-james-rodriguez,James Rodríguez,position,"MF,FW","MF,FW",MATCH
+2016-17,RMPLR-james-rodriguez,James Rodríguez,age,25,25,MATCH
+2016-17,RMPLR-kiko-casilla,Kiko Casilla,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-kiko-casilla,Kiko Casilla,position,GK,GK,MATCH
+2016-17,RMPLR-kiko-casilla,Kiko Casilla,age,29,29,MATCH
+2016-17,RMPLR-pepe,Pepe,nation,pt POR,pt POR,MATCH
+2016-17,RMPLR-pepe,Pepe,position,DF,DF,MATCH
+2016-17,RMPLR-pepe,Pepe,age,33,33,MATCH
+2016-17,RMPLR-mariano,Mariano,nation,do DOM,do DOM,MATCH
+2016-17,RMPLR-mariano,Mariano,position,FW,FW,MATCH
+2016-17,RMPLR-mariano,Mariano,age,22,22,MATCH
+2016-17,RMPLR-fabio-coentrao,Fábio Coentrão,nation,pt POR,pt POR,MATCH
+2016-17,RMPLR-fabio-coentrao,Fábio Coentrão,position,DF,DF,MATCH
+2016-17,RMPLR-fabio-coentrao,Fábio Coentrão,age,28,28,MATCH
+2016-17,RMPLR-alvaro-tejero,Álvaro Tejero,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-alvaro-tejero,Álvaro Tejero,position,DF,DF,MATCH
+2016-17,RMPLR-alvaro-tejero,Álvaro Tejero,age,20,20,MATCH
+2016-17,RMPLR-martin-degaard,Martin Ødegaard,nation,no NOR,no NOR,MATCH
+2016-17,RMPLR-martin-degaard,Martin Ødegaard,position,"FW,MF","FW,MF",MATCH
+2016-17,RMPLR-martin-degaard,Martin Ødegaard,age,17,17,MATCH
+2016-17,RMPLR-enzo-zidane,Enzo Zidane,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-enzo-zidane,Enzo Zidane,position,MF,MF,MATCH
+2016-17,RMPLR-enzo-zidane,Enzo Zidane,age,21,21,MATCH
+2016-17,RMPLR-ruben-yanez,Rubén Yáñez,nation,es ESP,es ESP,MATCH
+2016-17,RMPLR-ruben-yanez,Rubén Yáñez,position,GK,GK,MATCH
+2016-17,RMPLR-ruben-yanez,Rubén Yáñez,age,22,22,MATCH
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,nation,ma MAR,ma MAR,MATCH
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,position,"DF,MF","DF,MF",MATCH
+2016-17,RMPLR-achraf-hakimi,Achraf Hakimi,age,17,17,MATCH
+2017-18,RMPLR-keylor-navas,Keylor Navas,nation,cr CRC,cr CRC,MATCH
+2017-18,RMPLR-keylor-navas,Keylor Navas,position,GK,GK,MATCH
+2017-18,RMPLR-keylor-navas,Keylor Navas,age,30,30,MATCH
+2017-18,RMPLR-casemiro,Casemiro,nation,br BRA,br BRA,MATCH
+2017-18,RMPLR-casemiro,Casemiro,position,MF,MF,MATCH
+2017-18,RMPLR-casemiro,Casemiro,age,25,25,MATCH
+2017-18,RMPLR-sergio-ramos,Sergio Ramos,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-sergio-ramos,Sergio Ramos,position,DF,DF,MATCH
+2017-18,RMPLR-sergio-ramos,Sergio Ramos,age,31,31,MATCH
+2017-18,RMPLR-raphael-varane,Raphaël Varane,nation,fr FRA,fr FRA,MATCH
+2017-18,RMPLR-raphael-varane,Raphaël Varane,position,DF,DF,MATCH
+2017-18,RMPLR-raphael-varane,Raphaël Varane,age,24,24,MATCH
+2017-18,RMPLR-marcelo,Marcelo,nation,br BRA,br BRA,MATCH
+2017-18,RMPLR-marcelo,Marcelo,position,DF,DF,MATCH
+2017-18,RMPLR-marcelo,Marcelo,age,29,29,MATCH
+2017-18,RMPLR-cristiano-ronaldo,Cristiano Ronaldo,nation,pt POR,pt POR,MATCH
+2017-18,RMPLR-cristiano-ronaldo,Cristiano Ronaldo,position,FW,FW,MATCH
+2017-18,RMPLR-cristiano-ronaldo,Cristiano Ronaldo,age,32,32,MATCH
+2017-18,RMPLR-toni-kroos,Toni Kroos,nation,de GER,de GER,MATCH
+2017-18,RMPLR-toni-kroos,Toni Kroos,position,MF,MF,MATCH
+2017-18,RMPLR-toni-kroos,Toni Kroos,age,27,27,MATCH
+2017-18,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2017-18,RMPLR-dani-carvajal,Dani Carvajal,age,25,25,MATCH
+2017-18,RMPLR-nacho,Nacho,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-nacho,Nacho,position,DF,DF,MATCH
+2017-18,RMPLR-nacho,Nacho,age,27,27,MATCH
+2017-18,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2017-18,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2017-18,RMPLR-luka-modric,Luka Modrić,age,31,31,MATCH
+2017-18,RMPLR-karim-benzema,Karim Benzema,nation,fr FRA,fr FRA,MATCH
+2017-18,RMPLR-karim-benzema,Karim Benzema,position,FW,FW,MATCH
+2017-18,RMPLR-karim-benzema,Karim Benzema,age,29,29,MATCH
+2017-18,RMPLR-marco-asensio,Marco Asensio,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-marco-asensio,Marco Asensio,position,MF,MF,MATCH
+2017-18,RMPLR-marco-asensio,Marco Asensio,age,21,21,MATCH
+2017-18,RMPLR-isco,Isco,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-isco,Isco,position,"MF,FW","MF,FW",MATCH
+2017-18,RMPLR-isco,Isco,age,25,25,MATCH
+2017-18,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-lucas-vazquez,Lucas Vázquez,position,"MF,FW","MF,FW",MATCH
+2017-18,RMPLR-lucas-vazquez,Lucas Vázquez,age,26,26,MATCH
+2017-18,RMPLR-gareth-bale,Gareth Bale,nation,wls WAL,wls WAL,MATCH
+2017-18,RMPLR-gareth-bale,Gareth Bale,position,FW,FW,MATCH
+2017-18,RMPLR-gareth-bale,Gareth Bale,age,28,28,MATCH
+2017-18,RMPLR-mateo-kovacic,Mateo Kovačić,nation,hr CRO,hr CRO,MATCH
+2017-18,RMPLR-mateo-kovacic,Mateo Kovačić,position,MF,MF,MATCH
+2017-18,RMPLR-mateo-kovacic,Mateo Kovačić,age,23,23,MATCH
+2017-18,RMPLR-theo-hernandez,Theo Hernández,nation,fr FRA,fr FRA,MATCH
+2017-18,RMPLR-theo-hernandez,Theo Hernández,position,DF,DF,MATCH
+2017-18,RMPLR-theo-hernandez,Theo Hernández,age,19,19,MATCH
+2017-18,RMPLR-kiko-casilla,Kiko Casilla,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-kiko-casilla,Kiko Casilla,position,GK,GK,MATCH
+2017-18,RMPLR-kiko-casilla,Kiko Casilla,age,30,30,MATCH
+2017-18,RMPLR-achraf-hakimi,Achraf Hakimi,nation,ma MAR,ma MAR,MATCH
+2017-18,RMPLR-achraf-hakimi,Achraf Hakimi,position,DF,DF,MATCH
+2017-18,RMPLR-achraf-hakimi,Achraf Hakimi,age,18,18,MATCH
+2017-18,RMPLR-marcos-llorente,Marcos Llorente,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-marcos-llorente,Marcos Llorente,position,"DF,MF","DF,MF",MATCH
+2017-18,RMPLR-marcos-llorente,Marcos Llorente,age,22,22,MATCH
+2017-18,RMPLR-jesus-vallejo,Jesús Vallejo,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-jesus-vallejo,Jesús Vallejo,position,DF,DF,MATCH
+2017-18,RMPLR-jesus-vallejo,Jesús Vallejo,age,20,20,MATCH
+2017-18,RMPLR-borja-mayoral,Borja Mayoral,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-borja-mayoral,Borja Mayoral,position,FW,FW,MATCH
+2017-18,RMPLR-borja-mayoral,Borja Mayoral,age,20,20,MATCH
+2017-18,RMPLR-dani-ceballos,Dani Ceballos,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-dani-ceballos,Dani Ceballos,position,MF,MF,MATCH
+2017-18,RMPLR-dani-ceballos,Dani Ceballos,age,20,20,MATCH
+2017-18,RMPLR-alvaro-tejero,Álvaro Tejero,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-alvaro-tejero,Álvaro Tejero,position,DF,DF,MATCH
+2017-18,RMPLR-alvaro-tejero,Álvaro Tejero,age,21,21,MATCH
+2017-18,RMPLR-luca-zidane,Luca Zidane,nation,dz ALG,dz ALG,MATCH
+2017-18,RMPLR-luca-zidane,Luca Zidane,position,GK,GK,MATCH
+2017-18,RMPLR-luca-zidane,Luca Zidane,age,19,19,MATCH
+2017-18,RMPLR-oscar-rodriguez-arnaiz,Óscar Rodríguez Arnaiz,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-oscar-rodriguez-arnaiz,Óscar Rodríguez Arnaiz,position,MF,MF,MATCH
+2017-18,RMPLR-oscar-rodriguez-arnaiz,Óscar Rodríguez Arnaiz,age,19,19,MATCH
+2017-18,RMPLR-franchu-feuillassier,Franchu Feuillassier,nation,ar ARG,ar ARG,MATCH
+2017-18,RMPLR-franchu-feuillassier,Franchu Feuillassier,position,MF,MF,MATCH
+2017-18,RMPLR-franchu-feuillassier,Franchu Feuillassier,age,19,19,MATCH
+2017-18,RMPLR-luismi-quezada,Luismi Quezada,nation,do DOM,do DOM,MATCH
+2017-18,RMPLR-luismi-quezada,Luismi Quezada,position,DF,DF,MATCH
+2017-18,RMPLR-luismi-quezada,Luismi Quezada,age,21,21,MATCH
+2017-18,RMPLR-jaime-seoane,Jaime Seoane,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-jaime-seoane,Jaime Seoane,position,MF,MF,MATCH
+2017-18,RMPLR-jaime-seoane,Jaime Seoane,age,20,20,MATCH
+2017-18,RMPLR-moha,Moha,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-moha,Moha,position,GK,GK,MATCH
+2017-18,RMPLR-moha,Moha,age,17,17,MATCH
+2017-18,RMPLR-manu-hernando,Manu Hernando,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-manu-hernando,Manu Hernando,position,DF,DF,MATCH
+2017-18,RMPLR-manu-hernando,Manu Hernando,age,19,19,MATCH
+2017-18,RMPLR-cristo-gonzalez,Cristo González,nation,es ESP,es ESP,MATCH
+2017-18,RMPLR-cristo-gonzalez,Cristo González,position,"FW,MF","FW,MF",MATCH
+2017-18,RMPLR-cristo-gonzalez,Cristo González,age,19,19,MATCH
+2018-19,RMPLR-karim-benzema,Karim Benzema,nation,fr FRA,fr FRA,MATCH
+2018-19,RMPLR-karim-benzema,Karim Benzema,position,FW,FW,MATCH
+2018-19,RMPLR-karim-benzema,Karim Benzema,age,30,30,MATCH
+2018-19,RMPLR-raphael-varane,Raphaël Varane,nation,fr FRA,fr FRA,MATCH
+2018-19,RMPLR-raphael-varane,Raphaël Varane,position,DF,DF,MATCH
+2018-19,RMPLR-raphael-varane,Raphaël Varane,age,25,25,MATCH
+2018-19,RMPLR-sergio-ramos,Sergio Ramos,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-sergio-ramos,Sergio Ramos,position,DF,DF,MATCH
+2018-19,RMPLR-sergio-ramos,Sergio Ramos,age,32,32,MATCH
+2018-19,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2018-19,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2018-19,RMPLR-luka-modric,Luka Modrić,age,32,32,MATCH
+2018-19,RMPLR-toni-kroos,Toni Kroos,nation,de GER,de GER,MATCH
+2018-19,RMPLR-toni-kroos,Toni Kroos,position,MF,MF,MATCH
+2018-19,RMPLR-toni-kroos,Toni Kroos,age,28,28,MATCH
+2018-19,RMPLR-casemiro,Casemiro,nation,br BRA,br BRA,MATCH
+2018-19,RMPLR-casemiro,Casemiro,position,MF,MF,MATCH
+2018-19,RMPLR-casemiro,Casemiro,age,26,26,MATCH
+2018-19,RMPLR-thibaut-courtois,Thibaut Courtois,nation,be BEL,be BEL,MATCH
+2018-19,RMPLR-thibaut-courtois,Thibaut Courtois,position,GK,GK,MATCH
+2018-19,RMPLR-thibaut-courtois,Thibaut Courtois,age,26,26,MATCH
+2018-19,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2018-19,RMPLR-dani-carvajal,Dani Carvajal,age,26,26,MATCH
+2018-19,RMPLR-marcelo,Marcelo,nation,br BRA,br BRA,MATCH
+2018-19,RMPLR-marcelo,Marcelo,position,DF,DF,MATCH
+2018-19,RMPLR-marcelo,Marcelo,age,30,30,MATCH
+2018-19,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-lucas-vazquez,Lucas Vázquez,position,"FW,DF","FW,DF",MATCH
+2018-19,RMPLR-lucas-vazquez,Lucas Vázquez,age,27,27,MATCH
+2018-19,RMPLR-nacho,Nacho,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-nacho,Nacho,position,DF,DF,MATCH
+2018-19,RMPLR-nacho,Nacho,age,28,28,MATCH
+2018-19,RMPLR-gareth-bale,Gareth Bale,nation,wls WAL,wls WAL,MATCH
+2018-19,RMPLR-gareth-bale,Gareth Bale,position,FW,FW,MATCH
+2018-19,RMPLR-gareth-bale,Gareth Bale,age,29,29,MATCH
+2018-19,RMPLR-marco-asensio,Marco Asensio,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-marco-asensio,Marco Asensio,position,FW,FW,MATCH
+2018-19,RMPLR-marco-asensio,Marco Asensio,age,22,22,MATCH
+2018-19,RMPLR-keylor-navas,Keylor Navas,nation,cr CRC,cr CRC,MATCH
+2018-19,RMPLR-keylor-navas,Keylor Navas,position,GK,GK,MATCH
+2018-19,RMPLR-keylor-navas,Keylor Navas,age,31,31,MATCH
+2018-19,RMPLR-dani-ceballos,Dani Ceballos,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-dani-ceballos,Dani Ceballos,position,MF,MF,MATCH
+2018-19,RMPLR-dani-ceballos,Dani Ceballos,age,21,21,MATCH
+2018-19,RMPLR-alvaro-odriozola,Álvaro Odriozola,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-alvaro-odriozola,Álvaro Odriozola,position,DF,DF,MATCH
+2018-19,RMPLR-alvaro-odriozola,Álvaro Odriozola,age,22,22,MATCH
+2018-19,RMPLR-sergio-reguilon,Sergio Reguilón,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-sergio-reguilon,Sergio Reguilón,position,DF,DF,MATCH
+2018-19,RMPLR-sergio-reguilon,Sergio Reguilón,age,21,21,MATCH
+2018-19,RMPLR-vinicius-junior,Vinicius Júnior,nation,br BRA,br BRA,MATCH
+2018-19,RMPLR-vinicius-junior,Vinicius Júnior,position,FW,FW,MATCH
+2018-19,RMPLR-vinicius-junior,Vinicius Júnior,age,18,18,MATCH
+2018-19,RMPLR-isco,Isco,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-isco,Isco,position,"FW,MF","FW,MF",MATCH
+2018-19,RMPLR-isco,Isco,age,26,26,MATCH
+2018-19,RMPLR-federico-valverde,Federico Valverde,nation,uy URU,uy URU,MATCH
+2018-19,RMPLR-federico-valverde,Federico Valverde,position,MF,MF,MATCH
+2018-19,RMPLR-federico-valverde,Federico Valverde,age,20,20,MATCH
+2018-19,RMPLR-marcos-llorente,Marcos Llorente,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-marcos-llorente,Marcos Llorente,position,MF,MF,MATCH
+2018-19,RMPLR-marcos-llorente,Marcos Llorente,age,23,23,MATCH
+2018-19,RMPLR-mariano,Mariano,nation,do DOM,do DOM,MATCH
+2018-19,RMPLR-mariano,Mariano,position,FW,FW,MATCH
+2018-19,RMPLR-mariano,Mariano,age,24,24,MATCH
+2018-19,RMPLR-jesus-vallejo,Jesús Vallejo,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-jesus-vallejo,Jesús Vallejo,position,DF,DF,MATCH
+2018-19,RMPLR-jesus-vallejo,Jesús Vallejo,age,21,21,MATCH
+2018-19,RMPLR-brahim-diaz,Brahim Díaz,nation,ma MAR,ma MAR,MATCH
+2018-19,RMPLR-brahim-diaz,Brahim Díaz,position,FW,FW,MATCH
+2018-19,RMPLR-brahim-diaz,Brahim Díaz,age,18,18,MATCH
+2018-19,RMPLR-javi-sanchez,Javi Sánchez,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-javi-sanchez,Javi Sánchez,position,DF,DF,MATCH
+2018-19,RMPLR-javi-sanchez,Javi Sánchez,age,21,21,MATCH
+2018-19,RMPLR-luca-zidane,Luca Zidane,nation,dz ALG,dz ALG,MATCH
+2018-19,RMPLR-luca-zidane,Luca Zidane,position,GK,GK,MATCH
+2018-19,RMPLR-luca-zidane,Luca Zidane,age,20,20,MATCH
+2018-19,RMPLR-cristo-gonzalez,Cristo González,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-cristo-gonzalez,Cristo González,position,"FW,MF","FW,MF",MATCH
+2018-19,RMPLR-cristo-gonzalez,Cristo González,age,20,20,MATCH
+2018-19,RMPLR-fran-garcia,Fran Garcia,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-fran-garcia,Fran Garcia,position,DF,DF,MATCH
+2018-19,RMPLR-fran-garcia,Fran Garcia,age,18,18,MATCH
+2018-19,RMPLR-borja-mayoral,Borja Mayoral,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-borja-mayoral,Borja Mayoral,position,FW,FW,MATCH
+2018-19,RMPLR-borja-mayoral,Borja Mayoral,age,21,21,MATCH
+2018-19,RMPLR-alvaro-fidalgo,Álvaro Fidalgo,nation,mx MEX,mx MEX,MATCH
+2018-19,RMPLR-alvaro-fidalgo,Álvaro Fidalgo,position,MF,MF,MATCH
+2018-19,RMPLR-alvaro-fidalgo,Álvaro Fidalgo,age,21,21,MATCH
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,position,GK,GK,MATCH
+2018-19,RMPLR-kiko-casilla,Kiko Casilla,age,31,31,MATCH
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,position,MF,MF,MATCH
+2018-19,RMPLR-jaime-seoane,Jaime Seoane,age,21,21,MATCH
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,nation,ua UKR,ua UKR,MATCH
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,position,GK,GK,MATCH
+2018-19,RMPLR-andriy-lunin,Andriy Lunin,age,19,19,MATCH
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,position,DF,DF,MATCH
+2018-19,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,age,19,19,MATCH
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,nation,ar ARG,ar ARG,MATCH
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,position,MF,MF,MATCH
+2018-19,RMPLR-franchu-feuillassier,Franchu Feuillassier,age,20,20,MATCH
+2018-19,RMPLR-jaume-grau,Jaume Grau,nation,es ESP,es ESP,MATCH
+2018-19,RMPLR-jaume-grau,Jaume Grau,position,MF,MF,MATCH
+2018-19,RMPLR-jaume-grau,Jaume Grau,age,21,21,MATCH
+2019-20,RMPLR-casemiro,Casemiro,nation,br BRA,br BRA,MATCH
+2019-20,RMPLR-casemiro,Casemiro,position,MF,MF,MATCH
+2019-20,RMPLR-casemiro,Casemiro,age,27,27,MATCH
+2019-20,RMPLR-karim-benzema,Karim Benzema,nation,fr FRA,fr FRA,MATCH
+2019-20,RMPLR-karim-benzema,Karim Benzema,position,FW,FW,MATCH
+2019-20,RMPLR-karim-benzema,Karim Benzema,age,31,31,MATCH
+2019-20,RMPLR-thibaut-courtois,Thibaut Courtois,nation,be BEL,be BEL,MATCH
+2019-20,RMPLR-thibaut-courtois,Thibaut Courtois,position,GK,GK,MATCH
+2019-20,RMPLR-thibaut-courtois,Thibaut Courtois,age,27,27,MATCH
+2019-20,RMPLR-raphael-varane,Raphaël Varane,nation,fr FRA,fr FRA,MATCH
+2019-20,RMPLR-raphael-varane,Raphaël Varane,position,DF,DF,MATCH
+2019-20,RMPLR-raphael-varane,Raphaël Varane,age,26,26,MATCH
+2019-20,RMPLR-sergio-ramos,Sergio Ramos,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-sergio-ramos,Sergio Ramos,position,DF,DF,MATCH
+2019-20,RMPLR-sergio-ramos,Sergio Ramos,age,33,33,MATCH
+2019-20,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2019-20,RMPLR-dani-carvajal,Dani Carvajal,age,27,27,MATCH
+2019-20,RMPLR-toni-kroos,Toni Kroos,nation,de GER,de GER,MATCH
+2019-20,RMPLR-toni-kroos,Toni Kroos,position,MF,MF,MATCH
+2019-20,RMPLR-toni-kroos,Toni Kroos,age,29,29,MATCH
+2019-20,RMPLR-federico-valverde,Federico Valverde,nation,uy URU,uy URU,MATCH
+2019-20,RMPLR-federico-valverde,Federico Valverde,position,MF,MF,MATCH
+2019-20,RMPLR-federico-valverde,Federico Valverde,age,21,21,MATCH
+2019-20,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2019-20,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2019-20,RMPLR-luka-modric,Luka Modrić,age,33,33,MATCH
+2019-20,RMPLR-ferland-mendy,Ferland Mendy,nation,fr FRA,fr FRA,MATCH
+2019-20,RMPLR-ferland-mendy,Ferland Mendy,position,DF,DF,MATCH
+2019-20,RMPLR-ferland-mendy,Ferland Mendy,age,24,24,MATCH
+2019-20,RMPLR-marcelo,Marcelo,nation,br BRA,br BRA,MATCH
+2019-20,RMPLR-marcelo,Marcelo,position,DF,DF,MATCH
+2019-20,RMPLR-marcelo,Marcelo,age,31,31,MATCH
+2019-20,RMPLR-vinicius-junior,Vinicius Júnior,nation,br BRA,br BRA,MATCH
+2019-20,RMPLR-vinicius-junior,Vinicius Júnior,position,"MF,FW","MF,FW",MATCH
+2019-20,RMPLR-vinicius-junior,Vinicius Júnior,age,19,19,MATCH
+2019-20,RMPLR-isco,Isco,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-isco,Isco,position,"MF,FW","MF,FW",MATCH
+2019-20,RMPLR-isco,Isco,age,27,27,MATCH
+2019-20,RMPLR-eden-hazard,Eden Hazard,nation,be BEL,be BEL,MATCH
+2019-20,RMPLR-eden-hazard,Eden Hazard,position,FW,FW,MATCH
+2019-20,RMPLR-eden-hazard,Eden Hazard,age,28,28,MATCH
+2019-20,RMPLR-eder-militao,Éder Militão,nation,br BRA,br BRA,MATCH
+2019-20,RMPLR-eder-militao,Éder Militão,position,DF,DF,MATCH
+2019-20,RMPLR-eder-militao,Éder Militão,age,21,21,MATCH
+2019-20,RMPLR-rodrygo,Rodrygo,nation,br BRA,br BRA,MATCH
+2019-20,RMPLR-rodrygo,Rodrygo,position,"FW,MF","FW,MF",MATCH
+2019-20,RMPLR-rodrygo,Rodrygo,age,18,18,MATCH
+2019-20,RMPLR-gareth-bale,Gareth Bale,nation,wls WAL,wls WAL,MATCH
+2019-20,RMPLR-gareth-bale,Gareth Bale,position,FW,FW,MATCH
+2019-20,RMPLR-gareth-bale,Gareth Bale,age,30,30,MATCH
+2019-20,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-lucas-vazquez,Lucas Vázquez,position,FW,FW,MATCH
+2019-20,RMPLR-lucas-vazquez,Lucas Vázquez,age,28,28,MATCH
+2019-20,RMPLR-luka-jovic,Luka Jović,nation,rs SRB,rs SRB,MATCH
+2019-20,RMPLR-luka-jovic,Luka Jović,position,FW,FW,MATCH
+2019-20,RMPLR-luka-jovic,Luka Jović,age,21,21,MATCH
+2019-20,RMPLR-alphonse-areola,Alphonse Areola,nation,fr FRA,fr FRA,MATCH
+2019-20,RMPLR-alphonse-areola,Alphonse Areola,position,GK,GK,MATCH
+2019-20,RMPLR-alphonse-areola,Alphonse Areola,age,26,26,MATCH
+2019-20,RMPLR-james-rodriguez,James Rodríguez,nation,co COL,co COL,MATCH
+2019-20,RMPLR-james-rodriguez,James Rodríguez,position,MF,MF,MATCH
+2019-20,RMPLR-james-rodriguez,James Rodríguez,age,28,28,MATCH
+2019-20,RMPLR-nacho,Nacho,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-nacho,Nacho,position,DF,DF,MATCH
+2019-20,RMPLR-nacho,Nacho,age,29,29,MATCH
+2019-20,RMPLR-alvaro-odriozola,Álvaro Odriozola,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-alvaro-odriozola,Álvaro Odriozola,position,DF,DF,MATCH
+2019-20,RMPLR-alvaro-odriozola,Álvaro Odriozola,age,23,23,MATCH
+2019-20,RMPLR-marco-asensio,Marco Asensio,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-marco-asensio,Marco Asensio,position,"FW,MF","FW,MF",MATCH
+2019-20,RMPLR-marco-asensio,Marco Asensio,age,23,23,MATCH
+2019-20,RMPLR-brahim-diaz,Brahim Díaz,nation,ma MAR,ma MAR,MATCH
+2019-20,RMPLR-brahim-diaz,Brahim Díaz,position,"FW,MF","FW,MF",MATCH
+2019-20,RMPLR-brahim-diaz,Brahim Díaz,age,19,19,MATCH
+2019-20,RMPLR-mariano,Mariano,nation,do DOM,do DOM,MATCH
+2019-20,RMPLR-mariano,Mariano,position,FW,FW,MATCH
+2019-20,RMPLR-mariano,Mariano,age,25,25,MATCH
+2019-20,RMPLR-javi-hernandez,Javi Hernández,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-javi-hernandez,Javi Hernández,position,DF,DF,MATCH
+2019-20,RMPLR-javi-hernandez,Javi Hernández,age,21,21,MATCH
+2019-20,RMPLR-altube,Altube,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-altube,Altube,position,GK,GK,MATCH
+2019-20,RMPLR-altube,Altube,age,19,19,MATCH
+2019-20,RMPLR-keylor-navas,Keylor Navas,nation,cr CRC,cr CRC,MATCH
+2019-20,RMPLR-keylor-navas,Keylor Navas,position,GK,GK,MATCH
+2019-20,RMPLR-keylor-navas,Keylor Navas,age,32,32,MATCH
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,position,"DF,MF","DF,MF",MATCH
+2019-20,RMPLR-miguel-gutierrez,Miguel Gutiérrez,age,18,18,MATCH
+2019-20,RMPLR-luis-lopez,Luis López,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-luis-lopez,Luis López,position,GK,GK,MATCH
+2019-20,RMPLR-luis-lopez,Luis López,age,18,18,MATCH
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,nation,es ESP,es ESP,MATCH
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,position,DF,DF,MATCH
+2019-20,RMPLR-adrian-de-la-fuente,Adrián de la Fuente,age,20,20,MATCH
+2020-21,RMPLR-thibaut-courtois,Thibaut Courtois,nation,be BEL,be BEL,MATCH
+2020-21,RMPLR-thibaut-courtois,Thibaut Courtois,position,GK,GK,MATCH
+2020-21,RMPLR-thibaut-courtois,Thibaut Courtois,age,28,28,MATCH
+2020-21,RMPLR-casemiro,Casemiro,nation,br BRA,br BRA,MATCH
+2020-21,RMPLR-casemiro,Casemiro,position,MF,MF,MATCH
+2020-21,RMPLR-casemiro,Casemiro,age,28,28,MATCH
+2020-21,RMPLR-karim-benzema,Karim Benzema,nation,fr FRA,fr FRA,MATCH
+2020-21,RMPLR-karim-benzema,Karim Benzema,position,FW,FW,MATCH
+2020-21,RMPLR-karim-benzema,Karim Benzema,age,32,32,MATCH
+2020-21,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2020-21,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2020-21,RMPLR-luka-modric,Luka Modrić,age,34,34,MATCH
+2020-21,RMPLR-raphael-varane,Raphaël Varane,nation,fr FRA,fr FRA,MATCH
+2020-21,RMPLR-raphael-varane,Raphaël Varane,position,DF,DF,MATCH
+2020-21,RMPLR-raphael-varane,Raphaël Varane,age,27,27,MATCH
+2020-21,RMPLR-ferland-mendy,Ferland Mendy,nation,fr FRA,fr FRA,MATCH
+2020-21,RMPLR-ferland-mendy,Ferland Mendy,position,"DF,MF","DF,MF",MATCH
+2020-21,RMPLR-ferland-mendy,Ferland Mendy,age,25,25,MATCH
+2020-21,RMPLR-toni-kroos,Toni Kroos,nation,de GER,de GER,MATCH
+2020-21,RMPLR-toni-kroos,Toni Kroos,position,MF,MF,MATCH
+2020-21,RMPLR-toni-kroos,Toni Kroos,age,30,30,MATCH
+2020-21,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-lucas-vazquez,Lucas Vázquez,position,"DF,MF","DF,MF",MATCH
+2020-21,RMPLR-lucas-vazquez,Lucas Vázquez,age,29,29,MATCH
+2020-21,RMPLR-nacho,Nacho,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-nacho,Nacho,position,DF,DF,MATCH
+2020-21,RMPLR-nacho,Nacho,age,30,30,MATCH
+2020-21,RMPLR-vinicius-junior,Vinicius Júnior,nation,br BRA,br BRA,MATCH
+2020-21,RMPLR-vinicius-junior,Vinicius Júnior,position,"FW,MF","FW,MF",MATCH
+2020-21,RMPLR-vinicius-junior,Vinicius Júnior,age,20,20,MATCH
+2020-21,RMPLR-marco-asensio,Marco Asensio,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-marco-asensio,Marco Asensio,position,"FW,MF","FW,MF",MATCH
+2020-21,RMPLR-marco-asensio,Marco Asensio,age,24,24,MATCH
+2020-21,RMPLR-federico-valverde,Federico Valverde,nation,uy URU,uy URU,MATCH
+2020-21,RMPLR-federico-valverde,Federico Valverde,position,"MF,DF","MF,DF",MATCH
+2020-21,RMPLR-federico-valverde,Federico Valverde,age,22,22,MATCH
+2020-21,RMPLR-sergio-ramos,Sergio Ramos,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-sergio-ramos,Sergio Ramos,position,DF,DF,MATCH
+2020-21,RMPLR-sergio-ramos,Sergio Ramos,age,34,34,MATCH
+2020-21,RMPLR-eder-militao,Éder Militão,nation,br BRA,br BRA,MATCH
+2020-21,RMPLR-eder-militao,Éder Militão,position,DF,DF,MATCH
+2020-21,RMPLR-eder-militao,Éder Militão,age,22,22,MATCH
+2020-21,RMPLR-marcelo,Marcelo,nation,br BRA,br BRA,MATCH
+2020-21,RMPLR-marcelo,Marcelo,position,"MF,DF","MF,DF",MATCH
+2020-21,RMPLR-marcelo,Marcelo,age,32,32,MATCH
+2020-21,RMPLR-rodrygo,Rodrygo,nation,br BRA,br BRA,MATCH
+2020-21,RMPLR-rodrygo,Rodrygo,position,"FW,MF","FW,MF",MATCH
+2020-21,RMPLR-rodrygo,Rodrygo,age,19,19,MATCH
+2020-21,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-dani-carvajal,Dani Carvajal,position,"MF,DF","MF,DF",MATCH
+2020-21,RMPLR-dani-carvajal,Dani Carvajal,age,28,28,MATCH
+2020-21,RMPLR-isco,Isco,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-isco,Isco,position,FW,FW,MATCH
+2020-21,RMPLR-isco,Isco,age,28,28,MATCH
+2020-21,RMPLR-alvaro-odriozola,Álvaro Odriozola,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-alvaro-odriozola,Álvaro Odriozola,position,DF,DF,MATCH
+2020-21,RMPLR-alvaro-odriozola,Álvaro Odriozola,age,24,24,MATCH
+2020-21,RMPLR-eden-hazard,Eden Hazard,nation,be BEL,be BEL,MATCH
+2020-21,RMPLR-eden-hazard,Eden Hazard,position,"FW,MF","FW,MF",MATCH
+2020-21,RMPLR-eden-hazard,Eden Hazard,age,29,29,MATCH
+2020-21,RMPLR-mariano,Mariano,nation,do DOM,do DOM,MATCH
+2020-21,RMPLR-mariano,Mariano,position,FW,FW,MATCH
+2020-21,RMPLR-mariano,Mariano,age,26,26,MATCH
+2020-21,RMPLR-martin-degaard,Martin Ødegaard,nation,no NOR,no NOR,MATCH
+2020-21,RMPLR-martin-degaard,Martin Ødegaard,position,MF,MF,MATCH
+2020-21,RMPLR-martin-degaard,Martin Ødegaard,age,21,21,MATCH
+2020-21,RMPLR-miguel-gutierrez,Miguel Gutiérrez,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-miguel-gutierrez,Miguel Gutiérrez,position,"DF,MF","DF,MF",MATCH
+2020-21,RMPLR-miguel-gutierrez,Miguel Gutiérrez,age,19,19,MATCH
+2020-21,RMPLR-antonio-blanco,Antonio Blanco,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-antonio-blanco,Antonio Blanco,position,MF,MF,MATCH
+2020-21,RMPLR-antonio-blanco,Antonio Blanco,age,20,20,MATCH
+2020-21,RMPLR-victor-chust,Víctor Chust,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-victor-chust,Víctor Chust,position,DF,DF,MATCH
+2020-21,RMPLR-victor-chust,Víctor Chust,age,20,20,MATCH
+2020-21,RMPLR-luka-jovic,Luka Jović,nation,rs SRB,rs SRB,MATCH
+2020-21,RMPLR-luka-jovic,Luka Jović,position,FW,FW,MATCH
+2020-21,RMPLR-luka-jovic,Luka Jović,age,22,22,MATCH
+2020-21,RMPLR-sergio-arribas,Sergio Arribas,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-sergio-arribas,Sergio Arribas,position,MF,MF,MATCH
+2020-21,RMPLR-sergio-arribas,Sergio Arribas,age,18,18,MATCH
+2020-21,RMPLR-marvin,Marvin,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-marvin,Marvin,position,DF,DF,MATCH
+2020-21,RMPLR-marvin,Marvin,age,20,20,MATCH
+2020-21,RMPLR-andriy-lunin,Andriy Lunin,nation,ua UKR,ua UKR,MATCH
+2020-21,RMPLR-andriy-lunin,Andriy Lunin,position,GK,GK,MATCH
+2020-21,RMPLR-andriy-lunin,Andriy Lunin,age,21,21,MATCH
+2020-21,RMPLR-hugo-duro,Hugo Duro,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-hugo-duro,Hugo Duro,position,FW,FW,MATCH
+2020-21,RMPLR-hugo-duro,Hugo Duro,age,20,20,MATCH
+2020-21,RMPLR-borja-mayoral,Borja Mayoral,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-borja-mayoral,Borja Mayoral,position,FW,FW,MATCH
+2020-21,RMPLR-borja-mayoral,Borja Mayoral,age,23,23,MATCH
+2020-21,RMPLR-sergio-santos,Sergio Santos,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-sergio-santos,Sergio Santos,position,DF,DF,MATCH
+2020-21,RMPLR-sergio-santos,Sergio Santos,age,19,19,MATCH
+2020-21,RMPLR-altube,Altube,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-altube,Altube,position,GK,GK,MATCH
+2020-21,RMPLR-altube,Altube,age,20,20,MATCH
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,position,GK,GK,MATCH
+2020-21,RMPLR-lucas-canizares,Lucas Cañizares,age,18,18,MATCH
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,position,DF,DF,MATCH
+2020-21,RMPLR-pablo-ramon,Pablo Ramon,age,19,19,MATCH
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,position,MF,MF,MATCH
+2020-21,RMPLR-oscar-aranda,Óscar Aranda,age,18,18,MATCH
+2020-21,RMPLR-luis-lopez,Luis López,nation,es ESP,es ESP,MATCH
+2020-21,RMPLR-luis-lopez,Luis López,position,GK,GK,MATCH
+2020-21,RMPLR-luis-lopez,Luis López,age,19,19,MATCH
+2021-22,RMPLR-thibaut-courtois,Thibaut Courtois,nation,be BEL,be BEL,MATCH
+2021-22,RMPLR-thibaut-courtois,Thibaut Courtois,position,GK,GK,MATCH
+2021-22,RMPLR-thibaut-courtois,Thibaut Courtois,age,29,29,MATCH
+2021-22,RMPLR-eder-militao,Éder Militão,nation,br BRA,br BRA,MATCH
+2021-22,RMPLR-eder-militao,Éder Militão,position,DF,DF,MATCH
+2021-22,RMPLR-eder-militao,Éder Militão,age,23,23,MATCH
+2021-22,RMPLR-vinicius-junior,Vinicius Júnior,nation,br BRA,br BRA,MATCH
+2021-22,RMPLR-vinicius-junior,Vinicius Júnior,position,FW,FW,MATCH
+2021-22,RMPLR-vinicius-junior,Vinicius Júnior,age,21,21,MATCH
+2021-22,RMPLR-david-alaba,David Alaba,nation,at AUT,at AUT,MATCH
+2021-22,RMPLR-david-alaba,David Alaba,position,DF,DF,MATCH
+2021-22,RMPLR-david-alaba,David Alaba,age,29,29,MATCH
+2021-22,RMPLR-casemiro,Casemiro,nation,br BRA,br BRA,MATCH
+2021-22,RMPLR-casemiro,Casemiro,position,MF,MF,MATCH
+2021-22,RMPLR-casemiro,Casemiro,age,29,29,MATCH
+2021-22,RMPLR-karim-benzema,Karim Benzema,nation,fr FRA,fr FRA,MATCH
+2021-22,RMPLR-karim-benzema,Karim Benzema,position,FW,FW,MATCH
+2021-22,RMPLR-karim-benzema,Karim Benzema,age,33,33,MATCH
+2021-22,RMPLR-luka-modric,Luka Modrić,nation,hr CRO,hr CRO,MATCH
+2021-22,RMPLR-luka-modric,Luka Modrić,position,MF,MF,MATCH
+2021-22,RMPLR-luka-modric,Luka Modrić,age,35,35,MATCH
+2021-22,RMPLR-toni-kroos,Toni Kroos,nation,de GER,de GER,MATCH
+2021-22,RMPLR-toni-kroos,Toni Kroos,position,MF,MF,MATCH
+2021-22,RMPLR-toni-kroos,Toni Kroos,age,31,31,MATCH
+2021-22,RMPLR-federico-valverde,Federico Valverde,nation,uy URU,uy URU,MATCH
+2021-22,RMPLR-federico-valverde,Federico Valverde,position,"MF,FW","MF,FW",MATCH
+2021-22,RMPLR-federico-valverde,Federico Valverde,age,23,23,MATCH
+2021-22,RMPLR-ferland-mendy,Ferland Mendy,nation,fr FRA,fr FRA,MATCH
+2021-22,RMPLR-ferland-mendy,Ferland Mendy,position,DF,DF,MATCH
+2021-22,RMPLR-ferland-mendy,Ferland Mendy,age,26,26,MATCH
+2021-22,RMPLR-dani-carvajal,Dani Carvajal,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-dani-carvajal,Dani Carvajal,position,DF,DF,MATCH
+2021-22,RMPLR-dani-carvajal,Dani Carvajal,age,29,29,MATCH
+2021-22,RMPLR-nacho,Nacho,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-nacho,Nacho,position,DF,DF,MATCH
+2021-22,RMPLR-nacho,Nacho,age,31,31,MATCH
+2021-22,RMPLR-lucas-vazquez,Lucas Vázquez,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-lucas-vazquez,Lucas Vázquez,position,"FW,DF","FW,DF",MATCH
+2021-22,RMPLR-lucas-vazquez,Lucas Vázquez,age,30,30,MATCH
+2021-22,RMPLR-rodrygo,Rodrygo,nation,br BRA,br BRA,MATCH
+2021-22,RMPLR-rodrygo,Rodrygo,position,FW,FW,MATCH
+2021-22,RMPLR-rodrygo,Rodrygo,age,20,20,MATCH
+2021-22,RMPLR-marco-asensio,Marco Asensio,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-marco-asensio,Marco Asensio,position,FW,FW,MATCH
+2021-22,RMPLR-marco-asensio,Marco Asensio,age,25,25,MATCH
+2021-22,RMPLR-eduardo-camavinga,Eduardo Camavinga,nation,fr FRA,fr FRA,MATCH
+2021-22,RMPLR-eduardo-camavinga,Eduardo Camavinga,position,MF,MF,MATCH
+2021-22,RMPLR-eduardo-camavinga,Eduardo Camavinga,age,18,18,MATCH
+2021-22,RMPLR-eden-hazard,Eden Hazard,nation,be BEL,be BEL,MATCH
+2021-22,RMPLR-eden-hazard,Eden Hazard,position,FW,FW,MATCH
+2021-22,RMPLR-eden-hazard,Eden Hazard,age,30,30,MATCH
+2021-22,RMPLR-marcelo,Marcelo,nation,br BRA,br BRA,MATCH
+2021-22,RMPLR-marcelo,Marcelo,position,"DF,MF","DF,MF",MATCH
+2021-22,RMPLR-marcelo,Marcelo,age,33,33,MATCH
+2021-22,RMPLR-luka-jovic,Luka Jović,nation,rs SRB,rs SRB,MATCH
+2021-22,RMPLR-luka-jovic,Luka Jović,position,FW,FW,MATCH
+2021-22,RMPLR-luka-jovic,Luka Jović,age,23,23,MATCH
+2021-22,RMPLR-isco,Isco,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-isco,Isco,position,"FW,MF","FW,MF",MATCH
+2021-22,RMPLR-isco,Isco,age,29,29,MATCH
+2021-22,RMPLR-mariano,Mariano,nation,do DOM,do DOM,MATCH
+2021-22,RMPLR-mariano,Mariano,position,FW,FW,MATCH
+2021-22,RMPLR-mariano,Mariano,age,27,27,MATCH
+2021-22,RMPLR-andriy-lunin,Andriy Lunin,nation,ua UKR,ua UKR,MATCH
+2021-22,RMPLR-andriy-lunin,Andriy Lunin,position,GK,GK,MATCH
+2021-22,RMPLR-andriy-lunin,Andriy Lunin,age,22,22,MATCH
+2021-22,RMPLR-jesus-vallejo,Jesús Vallejo,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-jesus-vallejo,Jesús Vallejo,position,DF,DF,MATCH
+2021-22,RMPLR-jesus-vallejo,Jesús Vallejo,age,24,24,MATCH
+2021-22,RMPLR-dani-ceballos,Dani Ceballos,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-dani-ceballos,Dani Ceballos,position,MF,MF,MATCH
+2021-22,RMPLR-dani-ceballos,Dani Ceballos,age,24,24,MATCH
+2021-22,RMPLR-miguel-gutierrez,Miguel Gutiérrez,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-miguel-gutierrez,Miguel Gutiérrez,position,DF,DF,MATCH
+2021-22,RMPLR-miguel-gutierrez,Miguel Gutiérrez,age,20,20,MATCH
+2021-22,RMPLR-gareth-bale,Gareth Bale,nation,wls WAL,wls WAL,MATCH
+2021-22,RMPLR-gareth-bale,Gareth Bale,position,"FW,MF","FW,MF",MATCH
+2021-22,RMPLR-gareth-bale,Gareth Bale,age,32,32,MATCH
+2021-22,RMPLR-antonio-blanco,Antonio Blanco,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-antonio-blanco,Antonio Blanco,position,MF,MF,MATCH
+2021-22,RMPLR-antonio-blanco,Antonio Blanco,age,21,21,MATCH
+2021-22,RMPLR-peter-gonzalez,Peter González,nation,do DOM,do DOM,MATCH
+2021-22,RMPLR-peter-gonzalez,Peter González,position,MF,MF,MATCH
+2021-22,RMPLR-peter-gonzalez,Peter González,age,19,19,MATCH
+2021-22,RMPLR-mario-gila,Mario Gila,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-mario-gila,Mario Gila,position,DF,DF,MATCH
+2021-22,RMPLR-mario-gila,Mario Gila,age,20,20,MATCH
+2021-22,RMPLR-sergio-santos,Sergio Santos,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-sergio-santos,Sergio Santos,position,DF,DF,MATCH
+2021-22,RMPLR-sergio-santos,Sergio Santos,age,20,20,MATCH
+2021-22,RMPLR-juanmi-latasa,Juanmi Latasa,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-juanmi-latasa,Juanmi Latasa,position,FW,FW,MATCH
+2021-22,RMPLR-juanmi-latasa,Juanmi Latasa,age,20,20,MATCH
+2021-22,RMPLR-rafa-marin,Rafa Marín,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-rafa-marin,Rafa Marín,position,DF,DF,MATCH
+2021-22,RMPLR-rafa-marin,Rafa Marín,age,19,19,MATCH
+2021-22,RMPLR-luis-lopez,Luis López,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-luis-lopez,Luis López,position,GK,GK,MATCH
+2021-22,RMPLR-luis-lopez,Luis López,age,20,20,MATCH
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,position,GK,GK,MATCH
+2021-22,RMPLR-toni-fuidias,Toni Fuidias,age,20,20,MATCH
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,position,GK,GK,MATCH
+2021-22,RMPLR-diego-pineiro,Diego Piñeiro,age,17,17,MATCH
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,nation,es ESP,es ESP,MATCH
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,position,DF,DF,MATCH
+2021-22,RMPLR-alvaro-odriozola,Álvaro Odriozola,age,25,25,MATCH

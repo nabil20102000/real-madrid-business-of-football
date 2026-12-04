@@ -1,0 +1,24 @@
+﻿check,observed_value,expected_value,status,notes
+Match master row count,630,630,PASS,All match/event records in the supplied master
+Unique match IDs,630,630,PASS,No duplicate match IDs
+Duplicate match IDs,0,0,PASS,
+Duplicate date-competition-opponent keys,0,0,PASS,
+Missing/invalid match dates,0,0,PASS,
+Played rows missing scores,0,0,PASS,
+Cancelled rows with score,0,0,PASS,
+Result-code inconsistencies,0,0,PASS,
+Match-team rows joined one-to-one,630,630,PASS,
+Match-team key field mismatches,0,0,PASS,"{'season_vs_season': 0, 'match_date_vs_match_date': 0, 'competition_vs_competition': 0, 'opponent_vs_opponent': 0, 'real_madrid_goals_for_vs_goals_for': 0, 'real_madrid_goals_against_vs_goals_against': 0, 'match_status_vs_match_status': 0}"
+Sports Reference match logs available,616,616,PASS,
+Result-only CWC rows,14,14,PASS,All 14 are FIFA Club World Cup
+Date-derived season exceptions,10,10,DOCUMENTED,7 COVID-delayed 2019-20 matches; 3 2025 CWC July matches
+UCL opponent labels with country prefix,133,0,ACTION,133 display labels need normalization candidates
+Source URLs missing in match master,630,0,ACTION,Local source_file provenance exists; source_url missing in all rows
+La Liga standings rows reconciled,11,11,PASS,"All 11 seasons agree on position, points, GF, GA and played"
+Trophy references internally validated,22,22,PASS,22/22 references point to a decisive win or title table
+CWC results reconciled,14,14,PASS,All 14 match results match the supplied fixture archive
+UEFA Super Cup official records reconciled,5,5,PASS,"All five scores, attendances and referees agree with UEFA"
+Copa del Rey player-goal aggregate shortfall,6,0,ACTION,Six-goal shortfall across five seasons; no scorer/own-goal evidence supplied
+Competition-stat header artifacts,2,0,ACTION,Two rows named Player / Pos must be excluded from derived analysis
+Copa del Rey missing edition values,29,0,ACTION,29 rows in 2025-26 have blank competition_edition; candidate year 2025
+Player-match-stat records,0,0,DOCUMENTED,Player match stats CSV is header-only; no player-match rows supplied

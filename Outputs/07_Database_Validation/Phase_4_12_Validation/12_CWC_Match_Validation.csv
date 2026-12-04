@@ -1,0 +1,15 @@
+﻿match_id,season,competition_edition,match_date,source_opponent,source_goals_for,source_goals_against,master_opponent,real_madrid_goals_for,real_madrid_goals_against,validation,coverage_type
+RM-2016-17-fifa-club-world-cup-2016-12-15-cf-america-away,2016-17,2016,2016-12-15,CF América,2,0,CF América,2.0,0.0,PASS,Result only; no Sports Reference team match log
+RM-2016-17-fifa-club-world-cup-2016-12-18-kashima-antlers-home,2016-17,2016,2016-12-18,Kashima Antlers,4,2,Kashima Antlers,4.0,2.0,PASS,Result only; no Sports Reference team match log
+RM-2017-18-fifa-club-world-cup-2017-12-13-al-jazira-club-away,2017-18,2017,2017-12-13,Al Jazira Club,2,1,Al Jazira Club,2.0,1.0,PASS,Result only; no Sports Reference team match log
+RM-2017-18-fifa-club-world-cup-2017-12-16-gremio-porto-alegre-away,2017-18,2017,2017-12-16,Grêmio Porto Alegre,1,0,Grêmio Porto Alegre,1.0,0.0,PASS,Result only; no Sports Reference team match log
+RM-2018-19-fifa-club-world-cup-2018-12-19-kashima-antlers-away,2018-19,2018,2018-12-19,Kashima Antlers,3,1,Kashima Antlers,3.0,1.0,PASS,Result only; no Sports Reference team match log
+RM-2018-19-fifa-club-world-cup-2018-12-22-al-ain-fc-home,2018-19,2018,2018-12-22,Al Ain FC,4,1,Al Ain FC,4.0,1.0,PASS,Result only; no Sports Reference team match log
+RM-2022-23-fifa-club-world-cup-2023-02-08-al-ahly-sc-away,2022-23,2022,2023-02-08,Al Ahly SC,4,1,Al Ahly SC,4.0,1.0,PASS,Result only; no Sports Reference team match log
+RM-2022-23-fifa-club-world-cup-2023-02-11-al-hilal-away,2022-23,2022,2023-02-11,Al Hilal,5,3,Al Hilal,5.0,3.0,PASS,Result only; no Sports Reference team match log
+RM-2024-25-fifa-club-world-cup-2025-06-18-al-hilal-home,2024-25,2025,2025-06-18,Al Hilal,1,1,Al Hilal,1.0,1.0,PASS,Result only; no Sports Reference team match log
+RM-2024-25-fifa-club-world-cup-2025-06-22-cf-pachuca-home,2024-25,2025,2025-06-22,CF Pachuca,3,1,CF Pachuca,3.0,1.0,PASS,Result only; no Sports Reference team match log
+RM-2024-25-fifa-club-world-cup-2025-06-26-rb-salzburg-away,2024-25,2025,2025-06-26,RB Salzburg,3,0,RB Salzburg,3.0,0.0,PASS,Result only; no Sports Reference team match log
+RM-2024-25-fifa-club-world-cup-2025-07-01-juventus-home,2024-25,2025,2025-07-01,Juventus,1,0,Juventus,1.0,0.0,PASS,Result only; no Sports Reference team match log
+RM-2024-25-fifa-club-world-cup-2025-07-05-borussia-dortmund-home,2024-25,2025,2025-07-05,Borussia Dortmund,3,2,Borussia Dortmund,3.0,2.0,PASS,Result only; no Sports Reference team match log
+RM-2024-25-fifa-club-world-cup-2025-07-09-paris-saint-germain-away,2024-25,2025,2025-07-09,Paris Saint-Germain,0,4,Paris Saint-Germain,0.0,4.0,PASS,Result only; no Sports Reference team match log

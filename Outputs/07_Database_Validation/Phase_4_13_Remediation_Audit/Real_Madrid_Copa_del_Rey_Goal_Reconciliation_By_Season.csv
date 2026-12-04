@@ -1,0 +1,12 @@
+﻿season,team_match_goals,player_attributed_goals,opponent_own_goals_credited_to_real_madrid,reconciled_team_goals,difference,status,interpretation
+2015-16,3.0,3.0,0.0,3.0,0.0,PASS,Player goals equal team match goals
+2016-17,22.0,20.0,2.0,22.0,0.0,PASS,Player goals plus opponent own goals equal team match goals
+2017-18,11.0,11.0,0.0,11.0,0.0,PASS,Player goals equal team match goals
+2018-19,21.0,21.0,0.0,21.0,0.0,PASS,Player goals equal team match goals
+2019-20,10.0,9.0,1.0,10.0,0.0,PASS,Player goals plus opponent own goals equal team match goals
+2020-21,1.0,1.0,0.0,1.0,0.0,PASS,Player goals equal team match goals
+2021-22,5.0,4.0,1.0,5.0,0.0,PASS,Player goals plus opponent own goals equal team match goals
+2022-23,13.0,13.0,0.0,13.0,0.0,PASS,Player goals equal team match goals
+2023-24,5.0,4.0,1.0,5.0,0.0,PASS,Player goals plus opponent own goals equal team match goals
+2024-25,20.0,20.0,0.0,20.0,0.0,PASS,Player goals equal team match goals
+2025-26,5.0,4.0,1.0,5.0,0.0,PASS,Player goals plus opponent own goals equal team match goals

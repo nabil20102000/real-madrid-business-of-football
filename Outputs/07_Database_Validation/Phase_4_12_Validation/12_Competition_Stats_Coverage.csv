@@ -1,0 +1,3 @@
+﻿competition,rows,actual_player_rows_excluding_header,unique_player_keys,duplicate_player_season_keys,header_artifact_rows,zero_appearance_player_rows,normalized_standard_MP_nonmissing,source_specific_MP_numeric_coverage,source_specific_Gls_numeric_coverage,missing_competition_edition_rows,match_goal_total,player_goal_total,goal_total_difference
+Copa del Rey,292,290,111,0,2,44,0,290,246,29,116,110,6
+FIFA Club World Cup,53,53,41,0,0,12,53,53,41,0,36,20,16

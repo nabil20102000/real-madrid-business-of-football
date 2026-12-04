@@ -1,0 +1,36 @@
+﻿check,observed,expected,status,notes
+row_count:Real_Madrid_All_Matches.csv,631,631,PASS,52 columns
+row_count:Real_Madrid_Match_Team_Stats.csv,631,631,PASS,30 columns
+row_count:Real_Madrid_Player_Season_Stats.csv,386,386,PASS,29 columns
+row_count:Real_Madrid_Player_Competition_Stats.csv,343,343,PASS,46 columns
+row_count:Real_Madrid_Player_Match_Stats.csv,0,0,PASS,31 columns
+row_count:Real_Madrid_Transfers.csv,214,214,PASS,25 columns
+row_count:Real_Madrid_Financials.csv,204,204,PASS,14 columns
+row_count:Real_Madrid_Trophies.csv,23,23,PASS,15 columns
+row_count:Real_Madrid_La_Liga_Standings.csv,11,11,PASS,20 columns
+row_count:Real_Madrid_Player_ID_Crosswalk.csv,157,157,PASS,6 columns
+row_count:Player_Name_Alias_Crosswalk.csv,159,159,PASS,7 columns
+row_count:Player_Identity_Audit.csv,157,157,PASS,9 columns
+row_count:Trophy_Official_Validation.csv,23,23,PASS,9 columns
+row_count:LaLiga_Standings_Official_Validation.csv,11,11,PASS,20 columns
+row_count:Source_Register.csv,41,41,PASS,14 columns
+row_count:Data_Quality_Log.csv,47,47,PASS,6 columns
+row_count:Data_Dictionary.csv,313,313,PASS,8 columns
+row_count:Dataset_Inventory.csv,32,32,PASS,5 columns
+row_count:Data_Model_Grain_Map.csv,11,11,PASS,5 columns
+row_count:Phase_4_14_Validation_Checks.csv,27,27,PASS,5 columns
+row_count:Phase_4_15_Validation_Checks.csv,27,27,PASS,5 columns
+typed_column_casts,0 errors,0 errors,PASS,370 schema map rows reviewed
+declared_source_key_uniqueness,0 errors,0 errors,PASS,Financial and data-quality tables use generated surrogate keys.
+match_team_match_id_set_equality,631,631,PASS,0 match-only; 0 team-only
+player_key_coverage:Real_Madrid_Player_Season_Stats.csv,0,0,PASS,136 distinct referenced keys
+player_key_coverage:Real_Madrid_Player_Competition_Stats.csv,0,0,PASS,114 distinct referenced keys
+player_key_coverage:Real_Madrid_Transfers.csv,0,0,PASS,92 distinct referenced keys
+dim_season_coverage,11,11,PASS,
+dim_competition_coverage,7,7,PASS,
+dim_competition_edition_coverage,39,39,PASS,Trailing .0 removed from numeric-looking edition labels
+match_status_counts,630 played / 1 cancelled,630 played / 1 cancelled,PASS,
+result_only_team_match_rows,15,15,PASS,
+intercontinental_cup_final,1,1,PASS,"Pachuca 0-3 Real Madrid, 18 December 2024"
+deployment_sql_scripts,9,9,PASS,
+postgresql_live_deployment,Not executed,Target server required,NOT RUN,No local PostgreSQL server/client or user target connection available.

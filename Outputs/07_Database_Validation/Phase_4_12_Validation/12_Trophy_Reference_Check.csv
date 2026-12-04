@@ -1,0 +1,23 @@
+﻿trophy_id,evidence_match_id,reference_exists,winner_confirmed,competition,match_date,validation
+TROPHY-2015-16-uefa-champions-league-2016-05-28,RM-2015-16-uefa-champions-league-2016-05-28-es-atletico-madrid-neutral,True,True,UEFA Champions League,2016-05-28,PASS
+TROPHY-2016-17-fifa-club-world-cup-2016.0,RM-2016-17-fifa-club-world-cup-2016-12-18-kashima-antlers-home,True,True,FIFA Club World Cup,2016-12-18,PASS
+TROPHY-2016-17-la-liga,League table,True,True,La Liga,,PASS
+TROPHY-2016-17-uefa-champions-league-2017-06-03,RM-2016-17-uefa-champions-league-2017-06-03-it-juventus-neutral,True,True,UEFA Champions League,2017-06-03,PASS
+TROPHY-2016-17-uefa-super-cup-2016.0,RM-2016-17-uefa-super-cup-2016-08-09-es-sevilla-home,True,True,UEFA Super Cup,2016-08-09,PASS
+TROPHY-2017-18-fifa-club-world-cup-2017.0,RM-2017-18-fifa-club-world-cup-2017-12-16-gremio-porto-alegre-away,True,True,FIFA Club World Cup,2017-12-16,PASS
+TROPHY-2017-18-spanish-super-cup-2017.0,RM-2017-18-spanish-super-cup-2017-08-16-barcelona-home,True,True,Spanish Super Cup,2017-08-16,PASS
+TROPHY-2017-18-uefa-champions-league-2018-05-26,RM-2017-18-uefa-champions-league-2018-05-26-eng-liverpool-neutral,True,True,UEFA Champions League,2018-05-26,PASS
+TROPHY-2017-18-uefa-super-cup-2017.0,RM-2017-18-uefa-super-cup-2017-08-08-eng-manchester-utd-neutral,True,True,UEFA Super Cup,2017-08-08,PASS
+TROPHY-2018-19-fifa-club-world-cup-2018.0,RM-2018-19-fifa-club-world-cup-2018-12-22-al-ain-fc-home,True,True,FIFA Club World Cup,2018-12-22,PASS
+TROPHY-2019-20-la-liga,League table,True,True,La Liga,,PASS
+TROPHY-2019-20-spanish-super-cup-2019.0,RM-2019-20-spanish-super-cup-2020-01-12-atletico-madrid-home,True,True,Spanish Super Cup,2020-01-12,PASS
+TROPHY-2021-22-la-liga,League table,True,True,La Liga,,PASS
+TROPHY-2021-22-spanish-super-cup-2021.0,RM-2021-22-spanish-super-cup-2022-01-16-athletic-club-away,True,True,Spanish Super Cup,2022-01-16,PASS
+TROPHY-2021-22-uefa-champions-league-2022-05-28,RM-2021-22-uefa-champions-league-2022-05-28-eng-liverpool-neutral,True,True,UEFA Champions League,2022-05-28,PASS
+TROPHY-2022-23-copa-del-rey-2023-05-06,RM-2022-23-copa-del-rey-2023-05-06-osasuna-home,True,True,Copa del Rey,2023-05-06,PASS
+TROPHY-2022-23-fifa-club-world-cup-2022.0,RM-2022-23-fifa-club-world-cup-2023-02-11-al-hilal-away,True,True,FIFA Club World Cup,2023-02-11,PASS
+TROPHY-2022-23-uefa-super-cup-2022.0,RM-2022-23-uefa-super-cup-2022-08-10-de-frankfurt-home,True,True,UEFA Super Cup,2022-08-10,PASS
+TROPHY-2023-24-la-liga,League table,True,True,La Liga,,PASS
+TROPHY-2023-24-spanish-super-cup-2023.0,RM-2023-24-spanish-super-cup-2024-01-14-barcelona-home,True,True,Spanish Super Cup,2024-01-14,PASS
+TROPHY-2023-24-uefa-champions-league-2024-06-01,RM-2023-24-uefa-champions-league-2024-06-01-de-dortmund-away,True,True,UEFA Champions League,2024-06-01,PASS
+TROPHY-2024-25-uefa-super-cup-2024.0,RM-2024-25-uefa-super-cup-2024-08-14-it-atalanta-home,True,True,UEFA Super Cup,2024-08-14,PASS

@@ -1,0 +1,13 @@
+﻿reference_topic,url,url_scope,publisher,use_in_phase_4_13
+La Liga full-season results,https://www.football-data.co.uk/spainm.php,Dataset landing page,Football-Data.co.uk,Used as source family for the supplied La Liga CSV files
+UEFA Champions League fixtures/results,https://github.com/openfootball/champions-league,Repository landing page,OpenFootball,Supplied Football.TXT archive; source repository/version commit not preserved
+FIFA Club World Cup fixtures/results,https://github.com/openfootball/club-worldcup,Repository landing page,OpenFootball,Supplied Football.TXT archive for the editions used in the match master
+Copa del Rey player/match statistics,https://fbref.com/en/comps/569/Copa-del-Rey-Stats,Competition landing page,FBref,Used as reference for supplied season-specific Copa del Rey tables
+Spanish Super Cup history,https://www.rsssf.org/tabless/spansupcuphist.html,Historical competition page,RSSSF,Cross-check of supplied Spanish Super Cup result records
+Spanish Super Cup 2017 venues,https://www.realmadrid.com/en-US/news/football/first-team/latest-news/septimo-aniversario-de-la-10-supercopa-de-espana-16-08-2024,Official retrospective covering both legs,Real Madrid,Confirms Camp Nou and Santiago Bernabéu
+UEFA Super Cup history,https://www.uefa.com/uefasupercup/history/,Official competition history,UEFA,Cross-check for the five supplied Real Madrid editions
+Copa del Rey own goals 2016-17,https://fbref.com/en/squads/53a2f082/2016-2017/goallogs/c569/Real-Madrid-Goal-Logs-Copa-del-Rey,Season goal log,FBref,Identifies Gianni Zuiverloon and César Morgado own goals
+Copa del Rey own goal 2019-20,https://www.realmadrid.com/StaticFiles/RealMadridOAS/pdf/AnnualReportRealMadrid2020.pdf,Official annual report PDF,Real Madrid,Copa del Rey table identifies Góngora own goal vs Unionistas
+Copa del Rey own goal 2021-22,https://www.laliga.com/en-GB/match/temporada-2021-2022-copa-del-rey-alcoyano-real-madrid-3,Official match page,LALIGA,Identifies José Juan Figueras own goal vs Real Madrid
+Copa del Rey own goal 2023-24,https://fbref.com/en/squads/53a2f082/2023-2024/goallogs/c569/Real-Madrid-Goal-Logs-Copa-del-Rey,Season goal log,FBref,Identifies Jan Oblak own goal vs Real Madrid
+Copa del Rey own goal 2025-26,https://www.realmadrid.com/en-US/news/football/first-team/reports/talavera-real-madrid-17-12-2025,Official match report,Real Madrid,Identifies Manu Farrando own goal vs Real Madrid

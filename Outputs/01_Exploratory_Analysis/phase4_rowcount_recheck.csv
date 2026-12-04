@@ -1,0 +1,12 @@
+table_name,actual_rows,expected_rows,status
+dim_player,157,157,PASS
+fact_financials,204,204,PASS
+fact_laliga_standings,11,11,PASS
+fact_match_team_stats,631,631,PASS
+fact_matches,631,631,PASS
+fact_player_competition_stats,343,343,PASS
+fact_player_match_stats,0,0,PASS
+fact_player_season_stats,386,386,PASS
+fact_transfers,214,214,PASS
+fact_trophies,23,23,PASS
+player_name_alias_crosswalk,159,159,PASS

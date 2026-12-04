@@ -1,0 +1,41 @@
+{
+  "phase": "5.2",
+  "title": "Sporting Performance Analytics",
+  "database": "real_madrid_analytics",
+  "server": "PostgreSQL 18.7 (84da7d8) on aarch64-unknown-linux-gnu",
+  "read_only": "on",
+  "source_tables": [
+    "core.fact_matches",
+    "core.fact_match_team_stats",
+    "core.fact_laliga_standings"
+  ],
+  "exported_csv_files": [
+    "schema_check.csv",
+    "database_integrity.csv",
+    "match_status_distribution.csv",
+    "score_reconciliation.csv",
+    "eligible_played_matches.csv",
+    "overall_match_kpis.csv",
+    "season_performance.csv",
+    "competition_performance.csv",
+    "venue_performance.csv",
+    "season_competition_performance.csv",
+    "monthly_scoring_trend.csv",
+    "team_stats_coverage.csv",
+    "team_stats_by_season.csv",
+    "team_stats_by_competition.csv",
+    "possession_bands.csv",
+    "penalty_shootout_summary.csv",
+    "penalty_shootout_details.csv",
+    "laliga_standings.csv",
+    "laliga_match_standings_reconciliation.csv"
+  ],
+  "interpretation_controls": [
+    "Played status and both scores required for W/D/L",
+    "Baseline season role retained",
+    "Penalty shootouts reported separately",
+    "Detailed team stats filtered to match_log_available = TRUE",
+    "Competition editions retained separately",
+    "La Liga standings analysed separately"
+  ]
+}

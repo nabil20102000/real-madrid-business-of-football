@@ -1,0 +1,18 @@
+﻿field,data_type,definition_or_mapping,handling_note
+player_competition_key,Text,player_key_candidate + season + competition + competition_edition,Derived unique analytical row key; provisional player identity remains provisional.
+competition_edition,Integer,Source edition value; for 29 Copa del Rey 2025-26 rows set to 2025,Edition year follows tournament start-year convention; original source row remains in the source master.
+appearances,Integer,FBref MP field,Zero retained as zero; missing values remain null.
+starts,Integer,FBref Starts field,Source value; null if unavailable.
+minutes,Number,FBref Min field,Source value; null for zero-appearance rows where source is blank.
+nineties,Number,FBref 90s field,Source value; null where unavailable.
+goals,Number,FBref standard Gls; shooting Gls fallback for Copa del Rey,Player-attributed goals only; opponent own goals are reconciled separately.
+assists,Number,FBref Ast,Source value; null where unavailable.
+goal_contributions,Number,FBref G+A; goals + assists fallback only if both are available,Derived fallback is only used when the source G+A value is missing.
+non_penalty_goals,Number,FBref G-PK,Source value; null where unavailable.
+penalties_scored,Number,FBref PK,Source value; null where unavailable.
+penalties_attempted,Number,FBref PKatt,Source value; null where unavailable.
+yellow_cards,Number,FBref CrdY,Source value; source-specific fallback used for Copa del Rey.
+red_cards,Number,FBref CrdR,Source value; source-specific fallback used for Copa del Rey.
+own_goals_by_real_madrid_player,Number,FBref miscellaneous own-goal field,Own goals by Real Madrid players; distinct from opponent own goals credited to Real Madrid.
+source_schema,Text,Source family/table,Identifies the source-specific table schema used for harmonization.
+data_status,Text,Derived from appearances and source metric availability,Zero-appearance rows are retained with blank performance metrics.
