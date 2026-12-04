@@ -1,0 +1,191 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 1253.3333333333333,
+        "y": 593.33333333333337
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 956.48443148481329,
+            "y": 658.56663847366531
+          },
+          "nodeIndex": "core dim_competition",
+          "nodeLineageTag": "9b547d1f-2fd1-41f6-821b-35676b6bbe55",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1287.5194697529842,
+            "y": 601.05224273849944
+          },
+          "nodeIndex": "core dim_competition_edition",
+          "nodeLineageTag": "3abf61dd-64fc-4a73-934b-69216ba30b6e",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 104.87836214308561,
+            "y": 255.16347534705028
+          },
+          "nodeIndex": "core dim_player",
+          "nodeLineageTag": "f449e1c6-7360-4a04-b63a-1deea82db9a9",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 392.49727190465194,
+            "y": 561.72064743305054
+          },
+          "nodeIndex": "core dim_season",
+          "nodeLineageTag": "954e7742-dc30-433f-ab03-8f24308dab64",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1521.5194697529842,
+            "y": 495.71208178445613
+          },
+          "nodeIndex": "core fact_financials",
+          "nodeLineageTag": "1fef1d49-e362-465a-a358-ec615dc7c45c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 247.54648550825073,
+            "y": 941.42416356891249
+          },
+          "nodeIndex": "core fact_laliga_standings",
+          "nodeLineageTag": "af8d3812-0751-4dfd-a488-17bea834f74b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 667.11808840330673,
+            "y": 766.45700616969782
+          },
+          "nodeIndex": "core fact_match_team_stats",
+          "nodeLineageTag": "691450fd-b233-4278-9093-27f6a6f7037a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 688.12554661495074,
+            "y": -50
+          },
+          "nodeIndex": "core fact_matches",
+          "nodeLineageTag": "cf93aeca-ed83-442b-9490-e23dbdfd1a1d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 684.57289874615356,
+            "y": 303.65809330998695
+          },
+          "nodeIndex": "core fact_player_competition_stats",
+          "nodeLineageTag": "5298d974-aab8-41ea-96a0-5c45ef4f881b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 394.70348050351026,
+            "y": 56.70383807600615
+          },
+          "nodeIndex": "core fact_player_season_stats",
+          "nodeLineageTag": "6467081b-49bc-43e9-89e8-b439cad3a641",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 584.11577502170121
+          },
+          "nodeIndex": "core fact_transfers",
+          "nodeLineageTag": "68846a1a-2214-4ccd-a43d-c73d8038f695",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1000.7430240752251,
+            "y": 304.05888991958693
+          },
+          "nodeIndex": "core fact_trophies",
+          "nodeLineageTag": "57a1e8d5-39f6-49c5-9df6-c6a48da6836b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1755.5194697529842,
+            "y": 593.71208178445625
+          },
+          "nodeIndex": "Measures (2)",
+          "nodeLineageTag": "fee20c83-5547-438e-969e-759db91d78dc",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 90,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

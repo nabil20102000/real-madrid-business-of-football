@@ -1,14 +1,22 @@
-# Real Madrid Reports Package
+# Reports
 
-This package contains six evidence-based reports in Markdown (GitHub source) and PDF (reading/share format).
+This directory contains the project's technical, analytical, strategic and final narrative reports.
 
-1. Sporting Performance
-2. Player Performance
-3. Transfer Analysis
-4. Financial Performance
-5. Strategic Analysis
-6. Final Project Report
+- `Data_Cleaning_Report.md`
+- `Financial_Performance_Report.md`
+- `Financial_Performance_Report.pdf`
+- `Player_Performance_Report.md`
+- `Player_Performance_Report.pdf`
+- `Python_and_Power_BI_Implementation_Report.md`
+- `Python_and_Power_BI_Implementation_Report.pdf`
+- `README.md`
+- `Real_Madrid_Analytics_Final_Report.md`
+- `Real_Madrid_Analytics_Final_Report.pdf`
+- `Sporting_Performance_Report.md`
+- `Sporting_Performance_Report.pdf`
+- `Strategic_Analysis_Report.md`
+- `Strategic_Analysis_Report.pdf`
+- `Transfer_Analysis_Report.md`
+- `Transfer_Analysis_Report.pdf`
 
-The reports distinguish documented results from limitations and planned dashboard work. The Power BI page status is based on the Phase 5.7 handoff; the PBIX binary was not independently rendered during report preparation. Source-derived values should be read with the stated population, reporting-scope and coverage notes.
-
-Recommended repository location: `Reports/`.
+Markdown files are the editable documentation sources; PDFs are reading/distribution copies. The data cleaning report is also referenced from Data Governance.

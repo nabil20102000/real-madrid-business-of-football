@@ -1,11 +1,9 @@
-# Python bytecode and environments
+# Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 env/
-
-# Jupyter
 .ipynb_checkpoints/
 
 # Secrets and local configuration
@@ -15,23 +13,20 @@ env/
 secrets.json
 credentials.json
 
-# Raw and external datasets (retain folder placeholders)
-Data/Raw/**
-!Data/Raw/.gitkeep
-Data/External/**
-!Data/External/.gitkeep
-
-# Temporary files and logs
-*.tmp
-*.log
-.DS_Store
-Thumbs.db
-
-# Power BI local/cache/backup artefacts
+# Power BI local/cache settings
 **/.pbi/
 *.pbix.autorecovery
 *.tmp
 
-# Editor / OS files
+# Temporary/editor/OS files
+*.log
+.DS_Store
+Thumbs.db
 .vscode/
 .idea/
+
+# Large raw-data policy:
+# Review source redistribution terms before publishing Data/Raw.
+# If raw source files should remain local, uncomment:
+# Data/Raw/**
+# !Data/Raw/.gitkeep

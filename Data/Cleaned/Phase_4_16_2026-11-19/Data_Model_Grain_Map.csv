@@ -1,0 +1,12 @@
+﻿proposed_table,source_csv,grain,candidate_key,integration_notes
+FactMatches,Real_Madrid_All_Matches.csv,One row per Real Madrid match/event,match_id,631 event rows after Phase 4.15; includes 2024 FIFA Intercontinental Cup result-only event; preserve cancelled event and official event source URLs.
+FactMatchTeamStats,Real_Madrid_Match_Team_Stats.csv,One row per match_id,match_id,631 rows; 616 detailed team logs + 15 result-only rows; do not treat result-only rows as detailed performance logs.
+FactPlayerSeasonStats,Real_Madrid_Player_Season_Stats.csv,One row per player candidate per football season,player_key_candidate + season,Player IDs are provisional; aggregate covers all competitions
+FactPlayerCompetitionStats,Real_Madrid_Player_Competition_Stats.csv,"One row per player candidate, season, competition and edition",player_competition_key,"343 rows; Copa del Rey and FIFA Club World Cup 2022/2025 only; FIFA Intercontinental Cup 2024 is match/trophy evidence only, not player aggregate coverage."
+FactTransfers,Real_Madrid_Transfers.csv,One row per transfer transaction,transfer_id,Do not collapse loan return and permanent transfer; null fees are not zero
+FactFinancials,Real_Madrid_Financials.csv,"One row per reporting period, metric, segment, data type and entity scope",Composite natural key,Reporting entity scope and source unit must be preserved
+FactTrophies,Real_Madrid_Trophies.csv,One row per trophy/title record,trophy_id,Derived records; official honours cross-check still open
+FactLaLigaStandings,Real_Madrid_La_Liga_Standings.csv,One row per Real Madrid season final table,season,Calculated standings; official table check recommended
+DimPlayer,Real_Madrid_Player_ID_Crosswalk.csv,One row per provisional player identity candidate,player_key_candidate,157 provisional name-based candidates; alias crosswalk and identity audit supplied; do not treat as permanent external IDs.
+DimSeason,Derived from season fields in fact tables,One row per football season,season,Keep 2015-16 baseline separate; distinguish season from competition edition
+DimCompetition,Derived from competition fields in fact tables,One row per competition name,competition,Competition edition should be a separate attribute/dimension where needed

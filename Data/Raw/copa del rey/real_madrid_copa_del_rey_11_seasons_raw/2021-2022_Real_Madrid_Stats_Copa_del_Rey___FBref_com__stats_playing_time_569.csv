@@ -1,0 +1,33 @@
+﻿Unnamed: 0_level_0,Unnamed: 1_level_0,Unnamed: 2_level_0,Unnamed: 3_level_0,Unnamed: 4_level_0,Playing Time,Playing Time,Playing Time,Playing Time,Starts,Starts,Starts,Subs,Subs,Subs,Team Success,Team Success,Team Success,Team Success,Team Success,Team Success,Unnamed: 21_level_0
+Player,Nation,Pos,Age,MP,Min,Mn/MP,Min%,90s,Starts,Mn/Start,Compl,Subs,Mn/Sub,unSub,PPM,onG,onGA,+/-,+/-90,On-Off,Matches
+Nacho,es ESP,DF,31.0,3,300.0,100.0,100.0,3.3,3,100.0,3,0,,0,2.0,5.0,3.0,2.0,0.6,,Matches
+David Alaba,at AUT,DF,29.0,3,295.0,98.0,98.3,3.3,3,98.0,2,0,,0,2.0,5.0,3.0,2.0,0.61,0.61,Matches
+Rodrygo,br BRA,FW,20.0,3,265.0,88.0,88.3,2.9,3,88.0,1,0,,0,2.0,3.0,2.0,1.0,0.34,-2.23,Matches
+Casemiro,br BRA,MF,29.0,3,229.0,76.0,76.3,2.5,2,90.0,2,1,49.0,0,2.0,5.0,3.0,2.0,0.79,0.79,Matches
+Andriy Lunin,ua UKR,GK,22.0,2,210.0,105.0,70.0,2.3,2,105.0,2,0,,1,3.0,5.0,2.0,3.0,1.29,2.29,Matches
+Lucas Vázquez,es ESP,DF,30.0,2,210.0,105.0,70.0,2.3,2,105.0,2,0,,1,1.5,2.0,2.0,0.0,0.0,-2.0,Matches
+Marcelo,br BRA,DF,33.0,2,191.0,96.0,63.7,2.1,2,96.0,1,0,,0,3.0,3.0,1.0,2.0,0.94,0.94,Matches
+Éder Militão,br BRA,DF,23.0,2,180.0,90.0,60.0,2.0,2,90.0,2,0,,0,1.5,3.0,2.0,1.0,0.5,-0.25,Matches
+Toni Kroos,de GER,MF,31.0,3,178.0,59.0,59.3,2.0,2,83.0,0,1,13.0,0,2.0,0.0,0.0,0.0,0.0,-1.48,Matches
+Vinicius Júnior,br BRA,FW,21.0,2,176.0,88.0,58.7,2.0,2,88.0,0,0,,0,1.5,2.0,1.0,1.0,0.51,-0.21,Matches
+Eduardo Camavinga,fr FRA,MF,18.0,3,163.0,54.0,54.3,1.8,2,74.0,0,1,15.0,0,2.0,3.0,2.0,1.0,0.55,-0.1,Matches
+Federico Valverde,uy URU,MF,23.0,2,161.0,81.0,53.7,1.8,2,81.0,1,0,,1,3.0,3.0,1.0,2.0,1.12,1.12,Matches
+Luka Modrić,hr CRO,MF,35.0,2,139.0,70.0,46.3,1.5,1,90.0,1,1,49.0,0,1.5,2.0,2.0,0.0,0.0,-1.12,Matches
+Marco Asensio,es ESP,FW,25.0,2,133.0,67.0,44.3,1.5,1,90.0,1,1,43.0,0,1.5,2.0,2.0,0.0,0.0,-1.08,Matches
+Eden Hazard,be BEL,FW,30.0,2,107.0,54.0,35.7,1.2,1,77.0,0,1,30.0,1,3.0,5.0,2.0,3.0,2.52,2.99,Matches
+Thibaut Courtois,be BEL,GK,29.0,1,90.0,90.0,30.0,1.0,1,90.0,1,0,,0,0.0,0.0,1.0,-1.0,-1.0,-2.29,Matches
+Luka Jović,rs SRB,FW,23.0,1,78.0,78.0,26.0,0.9,1,78.0,0,0,,1,3.0,0.0,0.0,0.0,0.0,-0.81,Matches
+Mariano,do DOM,FW,27.0,1,47.0,47.0,15.7,0.5,1,47.0,0,0,,0,3.0,1.0,0.0,1.0,1.91,1.56,Matches
+Isco,es ESP,"FW,MF",29.0,3,86.0,29.0,28.7,1.0,0,,0,3,29.0,0,2.0,2.0,2.0,0.0,0.0,-0.84,Matches
+Dani Ceballos,es ESP,MF,24.0,2,35.0,18.0,11.7,0.4,0,,0,2,18.0,1,3.0,2.0,1.0,1.0,2.57,2.23,Matches
+Jesús Vallejo,es ESP,DF,24.0,1,5.0,5.0,1.7,0.1,0,,0,1,5.0,1,3.0,0.0,0.0,0.0,0.0,-0.61,Matches
+Ferland Mendy,fr FRA,DF,26.0,1,3.0,3.0,1.0,0.0,0,,0,1,3.0,0,3.0,0.0,0.0,0.0,0.0,-0.61,Matches
+Gareth Bale,wls WAL,"FW,MF",32.0,0,,,,,0,,0,0,,2,,,,,,,Matches
+Dani Carvajal,es ESP,DF,29.0,0,,,,,0,,0,0,,1,,,,,,,Matches
+Toni Fuidias,es ESP,GK,20.0,0,,,,,0,,0,0,,3,,,,,,,Matches
+Mario Gila,es ESP,DF,20.0,0,,,,,0,,0,0,,1,,,,,,,Matches
+Peter González,do DOM,MF,19.0,0,,,,,0,,0,0,,1,,,,,,,Matches
+Rafa Marín,es ESP,DF,19.0,0,,,,,0,,0,0,,1,,,,,,,Matches
+Diego Piñeiro,es ESP,GK,17.0,0,,,,,0,,0,0,,2,,,,,,,Matches
+Squad Total,,,27.1,3,300.0,100.0,100.0,3.3,33,89.0,19,13,25.0,18,2.0,5.0,3.0,2.0,0.6,,
+Opponent Total,,,28.1,3,300.0,100.0,100.0,3.3,33,89.0,21,12,28.0,19,1.0,3.0,5.0,-2.0,-0.6,,

@@ -4,7 +4,7 @@ An end-to-end football business intelligence project examining Real Madrid's spo
 
 ## Project overview
 
-The project brings together source-data preparation, data governance, PostgreSQL modelling, Python analysis and an interactive Power BI report. Its purpose is to build a traceable analytical foundation and communicate findings while making data coverage and limitations explicit.
+The project combines source-data preparation, data governance, PostgreSQL modelling, Python analysis and an interactive Power BI report. Its purpose is to build a traceable analytical foundation and communicate findings while making data coverage and limitations explicit.
 
 ## Technology stack
 
@@ -21,35 +21,26 @@ See [`Assets/Diagrams/Project_Architecture.png`](Assets/Diagrams/Project_Archite
 
 ## Power BI dashboard
 
-The repository's `Assets/Screenshots/Power_BI/` directory contains screenshots of the current report pages:
-
-- Club Overview
-- Player Analytics
-- Sporting Performance
-- Transfer Analytics
-- Financial Analytics
-
-The editable Power BI project and packaged report are maintained separately in `PowerBI/`.
+The current report contains five pages: Club Overview, Player Analytics, Sporting Performance, Transfer Analytics and Financial Analytics. Screenshots are available in `Assets/Screenshots/Power_BI/`. The editable PBIP project is in `PowerBI/Project/`.
 
 ## Repository guide
 
 | Directory / file | Contents |
 |---|---|
 | `Assets/` | Project banner, architecture diagrams and genuine dashboard screenshots |
-| `Data/` | Raw source files and cleaned/master datasets, separated by stage |
+| `Data/` | Raw source files, historical packages and the extracted Phase 4.16 cleaned master release |
 | `Data_Governance/` | Dataset inventory, source register, data quality log and cleaning documentation |
-| `Python/` | Jupyter notebooks and corresponding Python source exports |
+| `Python/` | Original notebooks and Python source exports |
 | `SQL/` | PostgreSQL/Neon schema, loading, validation and analytical-view scripts |
-| `PowerBI/` | Power BI Project (PBIP), semantic model and PBIX package |
+| `PowerBI/` | Editable Power BI Project (PBIP) and semantic model |
 | `Reports/` | Technical, analytical, strategic and final project reports |
-| `LICENSE` | MIT License |
-| `requirements.txt` | Python package dependencies |
+| `Outputs/` | Exported analytical tables, charts and historical validation evidence |
 
 ## Data scope and interpretation
 
 - 2015–16 is treated as the baseline season; the principal analysis period is 2016–17 to 2025–26.
-- The master release used for the Phase 4.16 database design is documented in `README_Master_Datasets.md`.
-- Player-match statistics are not available in the master release; the player-match table is an empty schema/template.
+- The extracted Phase 4.16 master release is in `Data/Cleaned/Phase_4_16_2026-11-19/`; historical releases remain in `Data/Processed/`.
+- Player-match statistics are not available in the Phase 4.16 master release; the player-match table is a header-only template.
 - Player IDs are provisional name-derived keys, not official external identifiers.
 - Transfer fees and dates are incomplete; missing or undisclosed fees must not be interpreted as zero.
 - Financial reporting changes from standalone club reporting through 2020–21 to consolidated group reporting from 2021–22. Budgets and reported actuals must remain distinct.
@@ -60,17 +51,20 @@ The editable Power BI project and packaged report are maintained separately in `
 1. Review the relevant folder README before running scripts or notebooks.
 2. Keep original source files unchanged in `Data/Raw/`.
 3. Use the Phase 4.16 SQL scripts only with an understanding of their load/reset effects.
-4. Store Neon credentials and other secrets in local environment variables or a local `.env` file that is excluded from Git.
-5. Do not commit database passwords, API keys, private connection strings or sensitive credentials.
-6. Treat the published row counts as release-specific; validate the actual files/database before reproducing results.
+4. Store Neon credentials and other secrets in local environment variables or a local `.env` file excluded from Git.
+5. Do not commit database passwords, API keys, private connection strings or credentials.
+6. Validate the actual database before claiming successful live deployment; saved notebook outputs and offline checks are not proof of current live state.
 
 ## Documentation
 
 - [Master dataset inventory and interpretation](README_Master_Datasets.md)
 - [Data dictionary](Data-Dictionary.md)
 - [Data sources and coverage](Data-Sources.md)
-- [Python and Power BI implementation report](Reports/Technical/Python_and_Power_BI_Implementation_Report.md)
-- [Data governance documentation](Data_Governance/README.md)
+- [Data governance](Data_Governance/README.md)
+- [Python notebooks and scripts](Python/README.md)
+- [SQL deployment documentation](SQL/README.md)
+- [Reports index](Reports/README.md)
+- [Outputs index](Outputs/README.md)
 
 ## License
 

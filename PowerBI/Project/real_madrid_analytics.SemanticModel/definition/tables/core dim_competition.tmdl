@@ -1,0 +1,22 @@
+table 'core dim_competition'
+	lineageTag: 9b547d1f-2fd1-41f6-821b-35676b6bbe55
+
+	column competition_name
+		dataType: string
+		lineageTag: 2c633655-a330-402c-8e36-a54a436e0580
+		summarizeBy: none
+		sourceColumn: competition_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core dim_competition' = m
+		mode: import
+		source =
+				let
+				    Source = PostgreSQL.Database("ep-rapid-voice-az4ehb2b.c-3.ap-southeast-1.aws.neon.tech:5432", "real_madrid_analytics"),
+				    core_dim_competition = Source{[Schema="core",Item="dim_competition"]}[Data]
+				in
+				    core_dim_competition
+
+	annotation PBI_ResultType = Table
+

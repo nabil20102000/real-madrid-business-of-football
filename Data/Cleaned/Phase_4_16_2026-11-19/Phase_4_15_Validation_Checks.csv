@@ -1,0 +1,28 @@
+﻿check,observed,expected,status,notes
+Canonical match rows,631,631,PASS,Includes the official 2024 FIFA Intercontinental Cup final as a result-only event.
+Unique match IDs,631,631,PASS,No duplicate match identifiers.
+Match-team statistics rows,631,631,PASS,616 detailed team match logs plus 15 result-only event rows.
+Match ID set equality: match master vs match-team stats,631,631,PASS,Only in match master: 0; only in match-team stats: 0.
+Played and cancelled event counts,630 played / 1 cancelled,630 played / 1 cancelled,PASS,Cancelled Cádiz event remains separate from played-match totals.
+2024 Intercontinental Cup official result row,1 row; 3-0 vs Pachuca,1 row; 3-0 vs Pachuca,PASS,Event is sourced from official FIFA and Real Madrid match reports; no detailed team log is claimed.
+Result-only event rows,15,15,PASS,14 supplied CWC result-only rows plus the newly verified Intercontinental Cup final.
+Official trophy records,23,23,PASS,Includes 2024 FIFA Intercontinental Cup as a distinct competition.
+Official trophy reference checks,23,23,PASS,All title/edition rows mapped to an official competition or club reference.
+Spanish Super Cup official edition corrections,3,3,PASS,"Three records corrected to RFEF calendar-year editions 2020, 2022 and 2024; the 2017 edition was already correct."
+FIFA Club World Cup Morocco 2022 edition/date,2023-02-11,2023-02-11,PASS,FIFA tournament name is Morocco 2022; final was played in February 2023.
+La Liga seasons with 380 supplied fixtures,11,11,PASS,"11 seasons × 380 fixture rows = 4,180 supplied fixture records."
+La Liga fixture team coverage,11,11,PASS,Each season file includes 20 distinct teams.
+La Liga missing final scores,0,0,PASS,"No missing full-time score values in the 4,180 supplied fixture rows."
+Real Madrid standings full-line recalculation,11,11,PASS,"All nine numeric fields (position, played, W-D-L, GF, GA, GD, points) match the recomputation."
+Official La Liga champion verification,11,11,PASS,Official LALIGA sources confirm champion identity for all 11 seasons; not a claim that every archived full table was accessed.
+Real Madrid points-total ties,0,0,PASS,No other club shares Real Madrid's points total in any of the 11 seasons.
+Player crosswalk identities,157,157,PASS,Orphan header artifact 'Player' removed.
+Player crosswalk unique keys,157,157,PASS,One row per provisional candidate key.
+Player alias rows,159,159,PASS,Two accent/Unicode alias groups are represented as separate alias rows.
+Accent/Unicode alias groups,2,2,PASS,Fran Garcia/Fran García and Vinicius Júnior/Vinícius Júnior normalize to shared candidate keys.
+Single-token identity candidates flagged,20,20,DOCUMENTED,Twenty mononym/nickname-only display names remain provisional and need manual identity review.
+Player-season key coverage,0,0,PASS,All player-season keys map to the cleaned crosswalk.
+Player-competition key coverage,0,0,PASS,All player-competition keys map to the cleaned crosswalk.
+Transfer player key coverage,0,0,PASS,All transfer player keys map to the cleaned crosswalk.
+Source register entries,41,41,PASS,Official validation references added; source reuse/licensing gaps remain documented.
+Source licensing completeness,Several source licences remain unverified,All licences confirmed,DOCUMENTED,"No open licence is inferred for official website content, FBref, Transfermarkt or supplied financial PDFs."

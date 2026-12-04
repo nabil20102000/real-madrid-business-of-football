@@ -1,0 +1,31 @@
+﻿Unnamed: 0_level_0,Unnamed: 1_level_0,Unnamed: 2_level_0,Unnamed: 3_level_0,Unnamed: 4_level_0,Playing Time,Playing Time,Playing Time,Playing Time,Starts,Starts,Starts,Subs,Subs,Subs,Team Success,Team Success,Team Success,Team Success,Team Success,Team Success,Unnamed: 21_level_0
+Player,Nation,Pos,Age,MP,Min,Mn/MP,Min%,90s,Starts,Mn/Start,Compl,Subs,Mn/Sub,unSub,PPM,onG,onGA,+/-,+/-90,On-Off,Matches
+Kiko Casilla,es ESP,GK,29.0,6,525.0,88.0,97.2,5.8,6,88.0,5,0,,0,1.83,20.0,9.0,11.0,1.89,-10.11,Matches
+Marco Asensio,es ESP,"FW,MF",20.0,6,463.0,77.0,85.7,5.1,6,77.0,3,0,,0,1.83,20.0,6.0,14.0,2.72,3.89,Matches
+Toni Kroos,de GER,MF,26.0,5,450.0,90.0,83.3,5.0,5,90.0,5,0,,0,1.6,16.0,8.0,8.0,1.6,-3.4,Matches
+Nacho,es ESP,DF,26.0,5,450.0,90.0,83.3,5.0,5,90.0,5,0,,1,2.2,21.0,7.0,14.0,2.8,3.8,Matches
+Casemiro,br BRA,"DF,MF",24.0,5,448.0,90.0,83.0,5.0,5,90.0,4,0,,0,1.6,14.0,8.0,6.0,1.21,-5.64,Matches
+Danilo,br BRA,"DF,MF",25.0,5,328.0,66.0,60.7,3.6,4,79.0,2,1,12.0,0,1.6,11.0,7.0,4.0,1.1,-2.72,Matches
+Álvaro Morata,es ESP,FW,23.0,5,297.0,59.0,55.0,3.3,3,83.0,1,2,25.0,0,1.6,13.0,6.0,7.0,2.12,-0.1,Matches
+Marcelo,br BRA,"DF,MF",28.0,3,270.0,90.0,50.0,3.0,3,90.0,3,0,,0,1.33,7.0,5.0,2.0,0.67,-3.0,Matches
+Sergio Ramos,es ESP,DF,30.0,3,270.0,90.0,50.0,3.0,3,90.0,3,0,,0,0.67,6.0,7.0,-1.0,-0.33,-5.0,Matches
+James Rodríguez,co COL,"FW,MF",25.0,3,258.0,86.0,47.8,2.9,3,86.0,2,0,,0,3.0,16.0,2.0,14.0,4.88,5.2,Matches
+Lucas Vázquez,es ESP,"DF,FW",25.0,4,238.0,60.0,44.1,2.6,3,74.0,1,1,15.0,1,1.25,10.0,6.0,4.0,1.51,-1.17,Matches
+Dani Carvajal,es ESP,DF,24.0,4,230.0,58.0,42.6,2.6,3,68.0,1,1,27.0,0,2.5,14.0,2.0,12.0,4.7,4.41,Matches
+Isco,es ESP,"FW,MF",24.0,4,210.0,53.0,38.9,2.3,3,62.0,0,1,24.0,1,2.5,9.0,2.0,7.0,3.0,1.36,Matches
+Raphaël Varane,fr FRA,"DF,MF",23.0,3,225.0,75.0,41.7,2.5,2,90.0,2,1,45.0,2,2.0,7.0,2.0,5.0,2.0,-0.29,Matches
+Mariano,do DOM,FW,22.0,5,185.0,37.0,34.3,2.1,2,74.0,1,3,13.0,1,2.2,10.0,4.0,6.0,2.92,1.14,Matches
+Luka Modrić,hr CRO,MF,30.0,2,180.0,90.0,33.3,2.0,2,90.0,2,0,,0,1.5,4.0,2.0,2.0,1.0,-1.75,Matches
+Pepe,pt POR,"DF,MF",33.0,2,180.0,90.0,33.3,2.0,2,90.0,2,0,,0,3.0,13.0,2.0,11.0,5.5,5.0,Matches
+Cristiano Ronaldo,pt POR,"FW,MF",31.0,2,180.0,90.0,33.3,2.0,2,90.0,2,0,,0,0.5,3.0,4.0,-1.0,-0.5,-4.0,Matches
+Mateo Kovačić,hr CRO,MF,22.0,4,165.0,41.0,30.6,1.8,1,90.0,1,3,25.0,1,1.25,5.0,4.0,1.0,0.55,-2.33,Matches
+Karim Benzema,fr FRA,FW,28.0,3,115.0,38.0,21.3,1.3,1,90.0,1,2,13.0,1,0.67,4.0,3.0,1.0,0.78,-1.76,Matches
+Álvaro Tejero,es ESP,DF,20.0,1,90.0,90.0,16.7,1.0,1,90.0,1,0,,0,3.0,6.0,1.0,5.0,5.0,3.4,Matches
+Martin Ødegaard,no NOR,"FW,MF",17.0,1,90.0,90.0,16.7,1.0,1,90.0,1,0,,1,3.0,6.0,1.0,5.0,5.0,3.4,Matches
+Enzo Zidane,es ESP,MF,21.0,1,45.0,45.0,8.3,0.5,0,,0,1,45.0,2,3.0,3.0,0.0,3.0,6.0,4.18,Matches
+Fábio Coentrão,pt POR,DF,28.0,1,33.0,33.0,6.1,0.4,0,,0,1,33.0,3,3.0,2.0,1.0,1.0,2.73,0.6,Matches
+Rubén Yáñez,es ESP,GK,22.0,1,15.0,15.0,2.8,0.2,0,,0,1,15.0,1,3.0,2.0,0.0,2.0,12.0,10.11,Matches
+Achraf Hakimi,ma MAR,"DF,MF",17.0,0,,,,,0,,0,0,,1,,,,,,,Matches
+Keylor Navas,cr CRC,GK,29.0,0,,,,,0,,0,0,,4,,,,,,,Matches
+Squad Total,,,25.9,6,540.0,90.0,100.0,6.0,66,84.0,48,18,22.0,20,1.83,22.0,9.0,13.0,2.17,,
+Opponent Total,,,26.2,6,540.0,90.0,100.0,6.0,66,84.0,49,18,22.0,20,0.83,9.0,22.0,-13.0,-2.17,,

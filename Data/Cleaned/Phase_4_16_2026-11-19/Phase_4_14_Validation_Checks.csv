@@ -1,0 +1,28 @@
+﻿check,observed,expected,status,notes
+Canonical match rows,630,630,PASS,Phase 4.13 clean match master integrated.
+Unique match IDs,630,630,PASS,No duplicate match identifiers.
+Match-team stats rows,630,630,PASS,Preserved unchanged from Phase 4.12 master.
+Match ID set equality: match master vs match-team stats,630,630,PASS,Only in match master: 0; only in match-team stats: 0.
+Played vs cancelled event counts,629 played / 1 cancelled,629 played / 1 cancelled,PASS,Cancelled Cádiz return fixture remains excluded from played-match KPIs.
+UCL opponent country-code prefix check,0,0,PASS,Legitimate club prefixes such as RB are not treated as country codes.
+Spanish Super Cup 2017 verified venues,2,2,PASS,Camp Nou and Santiago Bernabéu; official retrospective reference retained.
+Copa del Rey season goal reconciliation,11,11,PASS,110 player goals + 6 opponent own goals = 116 team goals.
+Own-goal event match verification,6,6,PASS,Each event links to a played Copa del Rey match with matching Real Madrid score.
+Harmonized player-competition rows,343,343,PASS,290 Copa del Rey + 53 FIFA Club World Cup player-competition rows.
+Unique player-competition keys,343,343,PASS,"Composite key includes player candidate, season, competition and edition."
+Missing competition edition values,0,0,PASS,29 Copa del Rey 2025-26 rows assigned edition 2025.
+Competition-stat season_role values restored,343,343,PASS,Mapped from the immutable Phase 4.12 source rows by season; baseline remains labelled Baseline.
+Repeated header artifacts preserved in audit,2,2,PASS,Excluded from canonical analytical table; evidence retained in Phase 4.13 audit archive.
+Player-season row count,386,386,PASS,Season-level all-competitions aggregates preserved.
+Player-season composite key duplicates,0,0,PASS,Provisional player key + season; player identifiers remain name-derived.
+Player ID crosswalk key duplicates,0,0,PASS,"Crosswalk remains provisional, not an authoritative external ID registry."
+Season-stat player keys missing from crosswalk,0,0,PASS,All player season candidates map to the current crosswalk.
+Transfer player keys missing from crosswalk,0,0,PASS,All transfer player candidates map to the current crosswalk.
+Transfer transaction rows / unique IDs,214 / 214,214 / 214,PASS,82 incoming; 132 outgoing; 91 rows have neither a numeric transfer fee nor a numeric loan fee. 20 rows have a reported loan fee while transfer_fee is blank; fee fields must remain distinct.
+Financial fact natural-key duplicates,0,0,PASS,"Natural key includes reporting period, metric, segment, data type and reporting entity scope."
+Trophy records / unique IDs,22 / 22,22 / 22,PASS,Trophy records remain derived and still require official honours cross-check before final publication.
+La Liga standings rows / unique seasons,11 / 11,11 / 11,PASS,Calculated standings; official final-table cross-check remains recommended.
+Player-match statistics records,0,0,DOCUMENTED,Header-only schema is intentional; no player-by-match source records were supplied.
+Source register rows / unique source IDs,20 / 20,20 / 20,PASS,Adds five event-level source references; unknown original URLs/licensing remain blank.
+Source snapshot integrity,Original Phase 4.12 match and competition CSV bytes retained,Exact source bytes,PASS,Immutable source snapshots are stored separately under Source_Snapshots/Phase_4_12.
+Unchanged canonical dataset tables,8 tables byte-for-byte preserved,8 tables,PASS,"Match-team stats, season stats, player crosswalk, player-match schema, transfers, financials, trophies and standings are unchanged."
